@@ -1,0 +1,319 @@
+{
+  "id": "career-psychology-digest-hiring-selection-2026-11-30",
+  "filename": "Career Psychology Digest — Hiring & Selection — 2026-11-30.md",
+  "title": "Career Psychology Digest — Hiring & Selection — 2026-11-30",
+  "run_date": "2026-11-30",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-01",
+  "window_to": "2026-11-30",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "14",
+  "articles_found": 29,
+  "screening": {
+    "found": 29,
+    "not_research": 0,
+    "no_abstract": 2,
+    "off_topic": 0,
+    "already_covered": 13,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 14
+  },
+  "focus": "Hiring & Selection",
+  "topic": "hiring & selection",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 6,
+  "studies": [
+    {
+      "number": 1,
+      "title": "Want more women in the hiring pipeline? Ask employees for four names instead of two",
+      "paper_title": "Setting higher referral targets increases the number of women recommended: Evidence from the field and lab.",
+      "journal": "Journal of Applied Psychology",
+      "published": "2026-11-01",
+      "work_id": "W7155445120",
+      "doi": "10.1037/apl0001373",
+      "source_id": "S166002381",
+      "the_study": "Across six preregistered studies — two field experiments and four online experiments, total N=12,615 — researchers tested a one-line change to employee referral requests: asking people to name at least four candidates rather than at least two. Doubling the requested number of referrals increased the number of women referred by 17% to 88%, particularly in male-dominated contexts. Mediation analyses supported a goal-setting mechanism (people simply set and met a more ambitious target); evidence for the idea that longer lists push people past the male \"prototype\" was inconsistent.",
+      "why_it_matters": "Referral hiring is one of the biggest informal channels into good jobs and one where women are systematically disadvantaged, and this intervention costs nothing but a changed number in an email.",
+      "story_angle_primary": "Audit how your company words its referral asks. The study suggests a near-free A/B test for any talent team: raise the requested number of names and track the gender composition of the resulting pipeline, while also watching whether candidate quality holds up as lists get longer.",
+      "story_angle_secondary": "A reminder of how much of hiring runs on who your colleagues happen to think of first — and how easily the top of that mental list skews. If you're job-hunting, it's worth being the name a contact remembers when asked for four, not just two.",
+      "caveats": "Mechanism evidence was mixed; effect sizes vary widely across studies (17%–88%); the research tests pipeline representation, not whether more women were ultimately hired or how referral quality changed.",
+      "score": 93,
+      "band": "Strong",
+      "evidence_type": "field experiment",
+      "sample_size": 12615,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 5,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 5,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Study design, N and effect range are reported accurately; one unsupported qualifier about where the effect was strongest.",
+      "tags": [
+        "hiring & selection"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 2,
+      "title": "The first 12 weeks decide it: men entering female-dominated jobs hit the roughest patch",
+      "paper_title": "Breaking Gender Norms: A Dynamic Perspective on Entering Gender-Atypical Occupations",
+      "journal": "Journal of Management",
+      "published": "2026-11-25",
+      "work_id": "W7239748487",
+      "doi": "10.1177/01492063261506258",
+      "source_id": "S122767448",
+      "the_study": "Researchers tracked 673 newcomers across 88 occupations with repeated measures over their first 12 weeks on the job. Workers whose gender was underrepresented in their occupation reported a steadily intensifying stream of negative work events — and the escalation was significantly steeper for men entering female-dominated occupations than for women entering male-dominated ones. Steeper negative-event trajectories predicted lower task mastery and higher intentions to quit.",
+      "why_it_matters": "Recruitment campaigns aimed at breaking occupational gender segregation often fail not at the hiring stage but in the first weeks after entry, and this pinpoints when and how the damage accumulates.",
+      "story_angle_primary": "If you recruit into a strongly gender-skewed occupation — nursing, early-years teaching, construction, engineering — the onboarding window is where the investment is lost. Consider tracking negative-event reports weekly for underrepresented newcomers rather than waiting for a 90-day check-in.",
+      "story_angle_secondary": "For anyone considering a career switch into a field dominated by the other gender: the hardest part may not be getting in or doing the work, but an accumulating drip of small bad experiences in the first three months. Knowing the pattern is temporary and structural may help people ride it out.",
+      "caveats": "Outcomes (task mastery, turnover intention) are self-reported, and intentions are not actual quitting; the trajectory–outcome link is correlational within a longitudinal design; 12-week horizon only.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample, design and direction of effects are faithful, but one story-angle claim that the pattern is \"temporary\" runs against the abstract's emphasis on lasting influence; headline is a little deterministic.",
+      "tags": [
+        "hiring & selection"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 3,
+      "title": "Should employers screen applicants for happiness? A forceful case against",
+      "paper_title": "Selecting the Happy: Why Well‐Being Is a Criterion Personnel Selection Cannot—and Should Not—Target",
+      "journal": "International Journal of Selection and Assessment",
+      "published": "2026-11-01",
+      "work_id": "W7235464908",
+      "doi": "10.1111/ijsa.70087",
+      "source_id": "S148368070",
+      "the_study": "This is a critical rebuttal to a proposal that employee well-being become an explicit criterion in personnel selection. The authors advance five objections: selection sorts people rather than improving conditions, so a firm screening for well-being improves its metrics compositionally without changing a single working condition; selecting for predicted well-being means selecting against predicted suffering, pushing psychologically vulnerable applicants toward worse jobs or unemployment; equality, disability and data-protection law would block most workable implementations; the predictor evidence comes from low-stakes, same-source designs with an unstable, largely post-hire criterion; and no evidence of incremental validity exists over current test batteries, while such a composite would likely load on emotional stability and create adverse impact.",
+      "why_it_matters": "As vendors market well-being and \"thriving\" assessments to employers, this lays out concretely why a happiness filter would be legally exposed, psychometrically weak and discriminatory in effect.",
+      "story_angle_primary": "Ask any assessment vendor pitching well-being or resilience screening for incremental validity evidence over your existing battery and for adverse-impact data. The authors' argument is that well-being belongs to job design, leadership and post-hire support — not to the hire/no-hire decision.",
+      "story_angle_secondary": "Personality-adjacent questions already creep into hiring tests. This explains why screening for who will probably be happy quietly punishes people who have struggled, without making any job better.",
+      "caveats": "A commentary and conceptual argument, not new empirical evidence; it is one side of an ongoing scholarly exchange.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "large-sample survey",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 3,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "All five objections are represented faithfully and the caveat correctly flags that this is commentary rather than new data.",
+      "tags": [
+        "diversity, equity & inclusion at work",
+        "hiring & selection",
+        "wellbeing & work-life balance"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 4,
+      "title": "Firms with workers on the board promote from within far more often",
+      "paper_title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?",
+      "journal": "Organization Science",
+      "published": "2026-11-26",
+      "work_id": "W7240091232",
+      "doi": "10.1287/orsc.2024.19538",
+      "source_id": "S206124708",
+      "the_study": "Using linked longitudinal employer-employee data covering Danish firms from 2001 to 2017, plus interviews with worker directors and HR professionals, researchers compared how firms fill management positions. Firms with worker board representation were significantly more likely to promote internally rather than hire externally. The effect was stronger where worker representatives had broader intra-firm experience and where more managers and professionals had peers serving as representatives — patterns consistent with better internal information flow rather than with powerful workers distorting hiring decisions.",
+      "why_it_matters": "It suggests that governance structures, not just HR policy, shape whether a company has a real internal career ladder — a question that matters to anyone deciding whether to stay or move.",
+      "story_angle_primary": "If you're trying to rebuild internal mobility, the finding points at information: internal promotion survives when someone in the room genuinely knows the candidates. Consider who in your governance and review processes actually has cross-departmental knowledge of talent.",
+      "story_angle_secondary": "Where you work may determine whether loyalty pays. Companies structured to listen to employees appear more likely to promote the people already there, rather than parachuting in outsiders.",
+      "caveats": "Observational, not causal — firms that adopt worker board representation may differ in unmeasured ways; single country (Denmark) with distinctive labor institutions that may not generalize to the US or UK.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Data source, period, moderators and mechanism framing match the abstract; only the headline's magnitude claim overreaches.",
+      "tags": [
+        "career development & mobility",
+        "hiring & selection",
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 5,
+      "title": "How junior staff — not bosses — normalized corruption at a recruitment firm",
+      "paper_title": "Influence Without Authority: Bottom-Up Normalization of Organizational Corruption",
+      "journal": "Organization Science",
+      "published": "2026-11-18",
+      "work_id": "W7236217495",
+      "doi": "10.1287/orsc.2023.18274",
+      "source_id": "S206124708",
+      "the_study": "A qualitative case study of a German recruitment firm during the COVID-19 pandemic traces how employees with little formal authority drove wrongdoing from isolated acts to accepted practice. The authors describe three phases: tolerated rule-bending to demonstrate competence and build informal network influence; abrupt escalation to more serious wrongdoing when disruption threatened that standing and legitimate alternatives disappeared; and normalization sustained by building a cohesive coalition, securing cover from people with formal authority, and containing dissent. Notably, participants experienced the wrongdoing as accomplishment rather than guilt.",
+      "why_it_matters": "Most compliance thinking assumes misconduct flows downward from leadership, but this shows how informally well-connected junior staff can escalate it upward and outward — especially during a crisis.",
+      "story_angle_primary": "Watch for the early signal: tolerated rule-bending that gets rewarded as resourcefulness. The pattern suggests that compliance monitoring aimed at managers can miss the people whose informal influence actually sets norms, and that crises that threaten someone's standing are the escalation trigger.",
+      "story_angle_secondary": "A portrait of how ordinary people slide into wrongdoing without feeling like wrongdoers — the rule-bending becomes part of being the person who gets things done.",
+      "caveats": "Single firm, single country, single crisis period; qualitative and interpretive, so no claim about how common this pathway is.",
+      "score": 73,
+      "band": "Strong",
+      "evidence_type": "qualitative",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 2,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "The three-phase model, setting and the \"accomplishment rather than guilt\" point are all represented accurately, with appropriate qualitative caveats.",
+      "tags": [
+        "hiring & selection",
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 6,
+      "title": "Hiring experts were no better than novices — and both ignored their own algorithms",
+      "paper_title": "Novices Outperform Hiring Experts With Their Own Algorithmic Advice",
+      "journal": "International Journal of Selection and Assessment",
+      "published": "2026-11-01",
+      "work_id": "W7226060492",
+      "doi": "10.1111/ijsa.70089",
+      "source_id": "S148368070",
+      "the_study": "Researchers had 530 people — including psychologists, HR professionals and executives with extensive hiring experience, plus novices — predict the job performance of 30 real applicants from three pieces of information. Half built and then received advice from their own personally designed algorithm; half judged unaided. Novices were slightly more accurate than the experts both with and without algorithmic help, and 71% of algorithm-aided novices beat the average unaided expert. Advice from one's own algorithm was well received and modestly improved accuracy, but participants routinely overrode it even though they had no extra information about candidates — following the algorithm strictly would have produced the most accurate decisions.",
+      "why_it_matters": "Years of interviewing experience don't appear to buy better prediction of who will perform, and the main thing standing between recruiters and more accurate hiring is their willingness to stop second-guessing a simple decision rule they built themselves.",
+      "story_angle_primary": "A prompt for hiring managers to audit their own track record: write down the handful of cues you actually weight, turn them into a consistent scoring rule, and see how often you override it — and whether those overrides ever pay off. The study was a controlled prediction task, so it shows what can happen when judgment meets a simple model, not that a formula should run your next hire.",
+      "story_angle_secondary": "For candidates, it punctures the aura of the seasoned interviewer who 'just knows' talent — the person deciding your future may be no more accurate than a stranger pulled off the internet, which is an argument for making your measurable credentials easy to score.",
+      "caveats": "Participants predicted performance for pre-existing applicant files using only three cues — a simplified task, not a live hiring decision with interviews, references or negotiation. Accuracy differences between experts and novices were described as slight. Expertise was self-defined by professional background rather than verified hiring success.",
+      "score": 60,
+      "band": "Background",
+      "evidence_type": "qualitative",
+      "sample_size": 530,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 2,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 3,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "N, task and key statistics are correct; wording around how often advice was discounted, and the \"main thing standing between\" claim, run slightly ahead of the abstract.",
+      "tags": [
+        "ai & the future of work",
+        "hiring & selection",
+        "motivation & engagement"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7155445120",
+      "journal": "Journal of Applied Psychology",
+      "date": "2026-11-01",
+      "doi": "10.1037/apl0001373"
+    },
+    {
+      "work_id": "W7239748487",
+      "journal": "Journal of Management",
+      "date": "2026-11-25",
+      "doi": "10.1177/01492063261506258"
+    },
+    {
+      "work_id": "W7235464908",
+      "journal": "International Journal of Selection and Assessment",
+      "date": "2026-11-01",
+      "doi": "10.1111/ijsa.70087"
+    },
+    {
+      "work_id": "W7240091232",
+      "journal": "Organization Science",
+      "date": "2026-11-26",
+      "doi": "10.1287/orsc.2024.19538"
+    },
+    {
+      "work_id": "W7236217495",
+      "journal": "Organization Science",
+      "date": "2026-11-18",
+      "doi": "10.1287/orsc.2023.18274"
+    },
+    {
+      "work_id": "W7226060492",
+      "journal": "International Journal of Selection and Assessment",
+      "date": "2026-11-01",
+      "doi": "10.1111/ijsa.70089"
+    }
+  ],
+  "trends_raw": "**Convergent findings**\n- Small wording and information details keep outperforming formal policy as levers on who gets in. Last run located gaps in item phrasing (\"Making personality tests more 'work-related' widened the gap for autistic candidates,\" W7231573809) and in how thin an applicant file is (\"Transgender applicants were rated less hireable — until the resume said more about them,\" W7225306551). This run's \"Want more women in the hiring pipeline? Ask employees for four names instead of two\" (W7155445120) is the same logic applied upstream: one number in a referral email moved the gender composition of the pipeline by 17% to 88%.\n- The adverse-impact worry about traits that proxy emotional stability recurs. W7231573809 found contextualized items widened score gaps on socially oriented traits; \"Should employers screen applicants for happiness? A forceful case against\" (W7235464908) predicts a well-being composite would load heavily on emotional stability and create adverse impact by the same route.\n\n**Advances**\n- The validity debate moves from the instrument to the person using it. Last run argued about what predictors predict (\"The quietly powerful hiring test most employers underuse,\" W7225104062) and how to weight them (\"A long-recommended fix for racial gaps in hiring probably doesn't work,\" W7225329342). \"Hiring experts were no better than novices — and both ignored their own algorithms\" (W7226060492) shows the bottleneck has shifted downstream: even a decision rule participants designed themselves got overridden, and following it strictly would have been most accurate. It also reframes last run's explainable-scoring finding (W7225331132) — transparency may win trust without winning compliance.\n\n**Counterpoints**\n- Last run's criterion-side study (W7225329342) proposed re-tuning what counts as good performance, jointly optimizing predictor and criterion weights. W7235464908 pushes the opposite way on a different criterion: adding well-being to the selection objective is argued to be legally exposed, psychometrically weak and discriminatory in effect, because \"selection sorts people rather than improving conditions.\" Taken together, the two make a sharper point than either alone — the criterion side of selection is now openly contested territory.\n\n**New themes**\n- Everything after the offer letter enters the topic for the first time. \"The first 12 weeks decide it\" (W7239748487) shows recruitment into gender-skewed occupations fails post-entry, not at screening; \"Firms with workers on the board promote from within far more often\" (W7240091232) makes governance structure a determinant of whether internal hiring exists at all. Nothing in the previous run looked past the hire/no-hire decision.\n- Hiring firms as a setting for misconduct research is new: \"How junior staff — not bosses — normalized corruption at a recruitment firm\" (W7236217495) studies the recruitment industry itself rather than its outputs.",
+  "feature_pitch_raw": "**The pattern:** This batch keeps finding that the hire/no-hire moment is a weaker lever than almost everything around it. W7235464908 argues outright that selection sorts people instead of improving conditions; W7226060492 shows decades of interviewing expertise buys no extra accuracy at that moment; and the real movement shows up elsewhere — in how a referral request is worded (W7155445120), in whether anyone in the governance room actually knows internal candidates (W7240091232), and in the first 12 weeks after entry, where underrepresented newcomers accumulate negative events and start planning their exit (W7239748487).\n\n**Why pitch this now:** Employers have spent three years buying screening technology and, more recently, well-being and resilience assessments, while quietly shrinking internal mobility programs and shortening onboarding — a spending pattern this evidence says is pointed at the least productive part of the process.\n\n**Angle:** A reported feature arguing that companies have over-invested in the gate and under-invested in the corridor — what the evidence says you actually gain from better screening versus better referral design, internal information flow and the first three months. Written for HR and hiring leaders, with a general-reader cut for anyone weighing a career switch into a field where they will be the exception.\n\n**Potential headlines:**\n- What actually changes who gets hired, according to six new studies\n- Your best interviewer is no better than a stranger — and that's not the expensive problem\n- The job you win in week one and lose by week twelve\n\n**Potential outlets:**\n- **MIT Sloan Management Review** — built for the \"your governance structure, not your HR policy, determines internal mobility\" argument, and comfortable with Danish linked employer-employee evidence.\n- **Business Insider** — its workplace desk can carry the expert-versus-novice prediction result and the referral-wording experiment as concrete, testable things readers' employers are getting wrong.\n- **The Atlantic** — the broader claim that selection sorts people rather than improving jobs, and what that means for applicants screened on predicted happiness, is an ideas-length argument.\n- **Fortune** — covers talent strategy and internal promotion for executives, and would run the stay-or-leave implication of the worker-board finding straight.",
+  "pitch_ideas_raw": "- **Want more women in the hiring pipeline? Ask employees for four names instead of two (Work ID W7155445120):** A zero-cost A/B test any talent team can run next week — change the number in the referral email, track pipeline gender composition and watch whether referral quality holds — for a manager-audience column or a hiring/HR explainer, with a job-seeker version on being the name a contact recalls fourth.\n- **The first 12 weeks decide it: men entering female-dominated jobs hit the roughest patch (Work ID W7239748487):** The surprise is directional — escalation of negative events was steeper for men entering female-dominated occupations than the reverse — making this both an onboarding-design story for employers recruiting into nursing, teaching, construction or engineering and a general-interest piece on surviving the first three months as the exception, for a workplace feature or a general-interest/lifestyle work-psychology slot.\n- **Should employers screen applicants for happiness? A forceful case against (Work ID W7235464908):** Hand readers the two procurement questions that stop a well-being or resilience assessment pitch cold — incremental validity over the existing battery, and adverse-impact data — plus the legal exposure under equality, disability and data-protection law, for an HR explainer or a buyer-beware column on assessment vendors.\n- **Firms with workers on the board promote from within far more often (Work ID W7240091232):** Internal career ladders appear to survive where someone in the governance room actually knows the candidates, which reframes internal mobility as an information problem rather than a policy one, for a manager-audience or corporate-governance column, with a general-reader cut on whether loyalty pays where you work.\n- **How junior staff — not bosses — normalized corruption at a recruitment firm (Work ID W7236217495):** Compliance aimed at managers misses the informally influential junior employees who set norms — and the escalation trigger is a crisis that threatens their standing, with participants experiencing wrongdoing as accomplishment, for a risk-and-compliance feature or a general-interest piece on how ordinary people slide into misconduct.\n- **Hiring experts were no better than novices — and both ignored their own algorithms (Work ID W7226060492):** 71% of algorithm-aided novices beat the average unaided expert, and people overrode rules they had built themselves with no extra information — a prompt for hiring managers to write down the cues they weight and count their own overrides, for a manager-audience column or a decision-making explainer, with a candidate-facing angle on making credentials easy to score.",
+  "fact_check": {
+    "studies_reviewed": 6,
+    "verdicts_by_work": {
+      "W7155445120": "⚠️ Minor issues",
+      "W7239748487": "⚠️ Minor issues",
+      "W7235464908": "✅ Accurate",
+      "W7240091232": "⚠️ Minor issues",
+      "W7236217495": "✅ Accurate",
+      "W7226060492": "⚠️ Minor issues"
+    },
+    "summary": {
+      "total_issues": "6 (5 Minor, 1 Moderate, 0 Major)",
+      "entries_requiring_revision": "4",
+      "entries_cleared": "2"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — Hiring & Selection — 2026-11-30\n**Checked:** 2026-11-30 | **Studies reviewed:** 6\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: Want more women in the hiring pipeline? Ask employees for four names instead of two\n**Work ID:** W7155445120 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Moderator implied but not stated** — Severity: Minor\n\n- **As written:** \"Doubling the requested number of referrals increased the number of women referred by 17% to 88%, particularly in male-dominated contexts.\"\n- **Abstract says:** \"requesting double the number of referrals increased the number of women referred by 17%-88% ... Our work establishes a theoretically motivated intervention organizations can use to bolster women's representation in recruitment pipelines in male-dominated settings\"\n- **Problem:** The abstract frames male-dominated settings as the application context (and as where prototype divergence was hypothesized), not as a tested moderator showing larger effects there. The digest reads as if the effect was demonstrably stronger in male-dominated contexts.\n- **Suggested fix:** \"Rephrase to \"increased the number of women referred by 17% to 88%; the authors position the intervention for male-dominated settings\".\"\n\n### Study 2: The first 12 weeks decide it: men entering female-dominated jobs hit the roughest patch\n**Work ID:** W7239748487 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. \"Temporary\" contradicts abstract** — Severity: Moderate\n\n- **As written:** \"Knowing the pattern is temporary and structural may help people ride it out.\"\n- **Abstract says:** \"contribute to the anchoring events literature by demonstrating the disproportionate and lasting influence of early negative experiences at the very outset of a professional career\"\n- **Problem:** The study ran only 12 weeks and the authors stress that early negative experiences have lasting influence; nothing supports telling readers the difficult patch is temporary, and the advice to \"ride it out\" is not evidence-based.\n- **Suggested fix:** \"Drop \"temporary\" — e.g., \"Knowing the pattern is structural rather than personal may help, though the authors stress these early experiences can have lasting effects.\"\"\n\n**Issue B. Deterministic headline** — Severity: Minor\n\n- **As written:** \"The first 12 weeks decide it: men entering female-dominated jobs hit the roughest patch\"\n- **Abstract says:** \"Results from a longitudinal field study applying a repeated-measures design to 673 newcomers across 88 occupations over 12 weeks support these predictions ... steeper negative work event trajectories were associated with lower task mastery and higher turnover intentions\"\n- **Problem:** \"Decide it\" implies a causal/determinative result; the abstract reports associations between event trajectories and self-reported outcomes within a 12-week observation window.\n- **Suggested fix:** \"Soften to something like \"The first 12 weeks matter most: ...\".\"\n\n### Study 3: Should employers screen applicants for happiness? A forceful case against\n**Work ID:** W7235464908 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 4: Firms with workers on the board promote from within far more often\n**Work ID:** W7240091232 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Unquantified magnitude in headline** — Severity: Minor\n\n- **As written:** \"Firms with workers on the board promote from within far more often\"\n- **Abstract says:** \"firms with worker board representation (WBR) ... are more likely than firms without WBR to fill management positions through internal promotion rather than external hiring\"\n- **Problem:** The abstract reports a directional association with no effect size; \"far more often\" asserts a magnitude the abstract does not support.\n- **Suggested fix:** \"Change to \"Firms with workers on the board promote from within more often\".\"\n\n### Study 5: How junior staff — not bosses — normalized corruption at a recruitment firm\n**Work ID:** W7236217495 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 6: Hiring experts were no better than novices — and both ignored their own algorithms\n**Work ID:** W7226060492 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. \"Ignored\"/\"routinely overrode\" overstates discounting** — Severity: Minor\n\n- **As written:** \"participants routinely overrode it even though they had no extra information about candidates\"\n- **Abstract says:** \"both experts and novices often discounted their own advice, despite having no additional information about the applicants that was not included in their own algorithm\"\n- **Problem:** \"Discounted\" means they weighted the advice less than fully, not that they routinely overrode or ignored it; the headline's \"ignored\" is stronger still.\n- **Suggested fix:** \"Use \"often discounted their own algorithm's advice\" in both headline and body.\"\n\n**Issue B. Generalizing a lab prediction task to hiring practice** — Severity: Minor\n\n- **As written:** \"the main thing standing between recruiters and more accurate hiring is their willingness to stop second-guessing a simple decision rule they built themselves\"\n- **Abstract says:** \"Hiring experts and novices (total N = 530) predicted the performance of 30 real job applicants based on three cues, either with or without algorithmic advice ... Strict algorithm use would have resulted in the most accurate decisions.\"\n- **Problem:** The study is a controlled three-cue prediction task, so declaring algorithm discounting \"the main thing\" limiting real-world hiring accuracy goes beyond the evidence (the story angle and caveats hedge this, but the Why-it-matters line does not).\n- **Suggested fix:** \"Qualify: \"In this controlled prediction task, sticking to a self-built decision rule would have produced the most accurate judgments.\"\"\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | Want more women in the hiring pipeline? Ask employees for four names instead of two | ⚠️ Minor issues | Study design, N and effect range are reported accurately; one unsupported qualifier about where the effect was strongest. |\n| 2 | The first 12 weeks decide it: men entering female-dominated jobs hit the roughest patch | ⚠️ Minor issues | Sample, design and direction of effects are faithful, but one story-angle claim that the pattern is \"temporary\" runs against the abstract's emphasis on lasting influence; headline is a little deterministic. |\n| 3 | Should employers screen applicants for happiness? A forceful case against | ✅ Accurate | All five objections are represented faithfully and the caveat correctly flags that this is commentary rather than new data. |\n| 4 | Firms with workers on the board promote from within far more often | ⚠️ Minor issues | Data source, period, moderators and mechanism framing match the abstract; only the headline's magnitude claim overreaches. |\n| 5 | How junior staff — not bosses — normalized corruption at a recruitment firm | ✅ Accurate | The three-phase model, setting and the \"accomplishment rather than guilt\" point are all represented accurately, with appropriate qualitative caveats. |\n| 6 | Hiring experts were no better than novices — and both ignored their own algorithms | ⚠️ Minor issues | N, task and key statistics are correct; wording around how often advice was discounted, and the \"main thing standing between\" claim, run slightly ahead of the abstract. |\n\n**Total issues:** 6 (5 Minor, 1 Moderate, 0 Major)\n**Entries requiring revision:** 4\n**Entries cleared:** 2\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 6,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}
