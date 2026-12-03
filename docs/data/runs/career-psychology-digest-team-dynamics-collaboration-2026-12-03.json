@@ -1,0 +1,364 @@
+{
+  "id": "career-psychology-digest-team-dynamics-collaboration-2026-12-03",
+  "filename": "Career Psychology Digest — Team Dynamics & Collaboration — 2026-12-03.md",
+  "title": "Career Psychology Digest — Team Dynamics & Collaboration — 2026-12-03",
+  "run_date": "2026-12-03",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-04",
+  "window_to": "2026-12-03",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "10",
+  "articles_found": 25,
+  "screening": {
+    "found": 25,
+    "not_research": 2,
+    "no_abstract": 1,
+    "off_topic": 0,
+    "already_covered": 12,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 10
+  },
+  "focus": "Team Dynamics & Collaboration",
+  "topic": "team dynamics & collaboration",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 7,
+  "studies": [
+    {
+      "number": 1,
+      "title": "Hybrid teams don't break from going remote — they break from not knowing who'll be there",
+      "paper_title": "When shifts matter for hybrid teams: The moderating role of location predictability.",
+      "journal": "Journal of Applied Psychology",
+      "published": "2026-11-12",
+      "work_id": "W7225863107",
+      "doi": "10.1037/apl0001440",
+      "source_id": "S166002381",
+      "the_study": "Researchers tracked 164 hybrid sales teams and their supervisors at a large alcohol distributor in China over six weeks, collecting 648 team-level weekly observations on where team members worked, how engaged the team was, and how it performed. Weeks in which face-to-face interaction dropped relative to the previous week were followed by lower team engagement and performance — but only in teams with low location predictability. Where members' work locations followed a predictable pattern, the same drop in in-person time did no measurable damage.",
+      "why_it_matters": "It suggests the common managerial instinct to mandate more office days may be aimed at the wrong variable: stability and predictability of the schedule, not sheer quantity of face time, is what protects weekly team functioning.",
+      "story_angle_primary": "Managers debating return-to-office quotas could test a cheaper alternative first — fixing anchor days and publishing team location schedules so members know in advance who will be where, then watching whether weekly engagement dips disappear even when in-person time stays low.",
+      "story_angle_secondary": "For anyone on a hybrid team, the frustrating weeks may not be the remote ones but the unpredictable ones — the study offers a language for why an erratically scattered team feels harder to work in than a consistently distributed one.",
+      "caveats": "Single company, single industry (alcohol distribution sales) and single country (China); six-week horizon; survey-based measures of shifts and engagement, with performance rated by supervisors; observational design cannot fully establish causation.",
+      "score": 67,
+      "band": "Worth a look",
+      "evidence_type": "survey",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 2,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample, design and moderator all match the abstract; one interpretive overreach about \"quantity\" of face time and an unverifiable detail about who rated performance.",
+      "tags": [
+        "leadership & management",
+        "motivation & engagement",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 2,
+      "title": "Mixed signals hurt: a kind boss and a hostile team may be worse than consistent treatment",
+      "paper_title": "Multiple Sources, Mixed Signals: How Supervisor and Coworker Undermining (In)congruence Affects Employee Deviance",
+      "journal": "Journal of Organizational Behavior",
+      "published": "2026-11-20",
+      "work_id": "W7237042072",
+      "doi": "10.1002/job.70137",
+      "source_id": "S160573970",
+      "the_study": "Two field studies, using within-person and between-person designs, examined what happens when the level of social undermining employees get from their supervisor diverges from what they get from coworkers. Incongruence across the two sources predicted higher counterproductive work behavior, transmitted through reduced thriving (Study 1) and, in a constructive replication, through felt ambivalence — the uncomfortable state of holding conflicting evaluations of one's work environment (Study 2).",
+      "why_it_matters": "Organizations usually tally mistreatment source by source, but this suggests the mismatch itself is a stressor: an employee caught between a supportive manager and a hostile peer group is at elevated risk of acting out.",
+      "story_angle_primary": "Managers who think a good one-on-one relationship insulates an employee from a toxic team should reconsider — worth asking directly about peer treatment rather than assuming your own rapport is sufficient protection.",
+      "story_angle_secondary": "Explains a confusing lived experience: why a job where some people treat you well and others badly can feel more corrosive and destabilizing than one that is uniformly unpleasant.",
+      "caveats": "Field surveys rather than experiments, so causal direction is uncertain; abstract does not report sample sizes, occupations or countries; outcomes include self-reported counterproductive behavior, raising common-method concerns.",
+      "score": 76,
+      "band": "Strong",
+      "evidence_type": "experience sampling",
+      "sample_size": null,
+      "journal_tier": "A",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Design, mediators and outcome match. The headline and \"Why it matters\" pick one direction of incongruence that the abstract does not single out.",
+      "tags": [
+        "leadership & management",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 3,
+      "title": "Watching a colleague go the extra mile helps you switch off at home",
+      "paper_title": "When sacrifice inspires recovery: Moral elevation as a pathway from observing coworkers' self‐sacrifice to recovery experiences",
+      "journal": "Applied Psychology",
+      "published": "2026-11-18",
+      "work_id": "W7236592661",
+      "doi": "10.1111/apps.70154",
+      "source_id": "S47864991",
+      "the_study": "A three-wave experience sampling study collected 1,529 daily observations from 154 Chinese construction workers. On days when workers observed coworkers making self-sacrifices on the job, they reported moral elevation, which in turn predicted better recovery that evening — with distinct pathways: elevated emotions predicted relaxation, a warmer view of humanity predicted psychological detachment, and the desire to become a better person predicted mastery activities. The effects on elevated emotions and self-improvement motivation were stronger when team workload was high.",
+      "why_it_matters": "It links a team's everyday moral climate to whether employees recover off the clock, suggesting recovery is not purely an individual habit but partly a byproduct of what people witness at work.",
+      "story_angle_primary": "Managers often treat recovery as a personal responsibility (unplug, don't email at night); this points to a team-level lever — making genuine acts of sacrifice visible and recognized, especially during crunch periods, and watching whether people return less depleted.",
+      "story_angle_secondary": "A counterintuitive note on burnout: feeling uplifted by what others do at work can follow you home in a good way, shaping whether you relax, switch off, or take up something challenging in your evening.",
+      "caveats": "Single occupation (construction) in a single country; all variables self-reported by the same workers, within a daily diary design that reduces but does not eliminate common-method bias; daily associations, not an intervention.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": 1529,
+      "journal_tier": "core",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 4,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Numbers, three mediating pathways and the team-workload moderator are all correct; the nationality of the sample is not in the abstract.",
+      "tags": [
+        "motivation & engagement",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 4,
+      "title": "Flattery works better when you also tell the boss hard truths",
+      "paper_title": "Nice Words, or True Words as Well? The Interaction Effect Between Upward Ingratiation and Speak-Up Behavior",
+      "journal": "Journal of Personnel Psychology",
+      "published": "2026-11-20",
+      "work_id": "W7237017457",
+      "doi": "10.1027/1866-5888/a000398",
+      "source_id": "S29210485",
+      "the_study": "A round-robin, two-wave, multisource survey of employees, leaders and coworkers across 119 teams in a large metro operating company in China tested how two influence tactics interact. Ingratiation toward the boss paid off in leader trust and coworker respect — and those payoffs were significantly stronger when the same employee also engaged in speak-up behavior. The indirect routes from ingratiation to leader-rated promotability (via trust) and to help received from coworkers (via respect) were likewise strongest among employees who did both.",
+      "why_it_matters": "It suggests ingratiation alone reads as warmth without substance, while pairing it with candid voice supplies the competence and authenticity signals that convert likeability into promotions and practical support.",
+      "story_angle_primary": "For managers, a caution about how you read your team: the employee who only agrees with you may be giving you less useful information than the one who also pushes back — and your trust judgments may be tracking that combination without your noticing.",
+      "story_angle_secondary": "For anyone navigating office politics, this reframes the old dilemma between being liked and being respected: the data suggest the two tactics are complements rather than substitutes.",
+      "caveats": "Single company and country (a Chinese metro operator); survey-based and correlational despite multisource, two-wave design, so causation is not established; influence tactics measured by perception rather than observed behavior.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "longitudinal",
+      "sample_size": 119,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample, design and moderation results reported accurately; \"promotions\" should be \"promotability ratings\".",
+      "tags": [
+        "career development & mobility",
+        "leadership & management",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 5,
+      "title": "When a mistreated colleague stands up to the boss, bystanders end up helping both of them",
+      "paper_title": "Observers’ Moral Elevation and Helping Behavior Following a Leader's Mistreatment of a Coworker",
+      "journal": "Journal of Leadership & Organizational Studies",
+      "published": "2026-10-07",
+      "work_id": "W7220857274",
+      "doi": "10.1177/15480518261490799",
+      "source_id": "S64831726",
+      "the_study": "Combining a retrospective critical incident survey with an experimental vignette study, researchers examined how observers react when a leader mistreats a coworker. Beyond the expected moral outrage, observers reported moral elevation — admiration for virtue — when the victim stood up for themselves and opposed the leader. That elevation predicted benevolent behavior directed not just at the victim but also at the perpetrating leader.",
+      "why_it_matters": "It identifies a mechanism by which a team can respond to abuse constructively rather than splitting into factions, and shows that a victim's self-assertion changes the behavior of everyone watching.",
+      "story_angle_primary": "Leaders and HR should note that how a mistreatment episode resolves in front of an audience shapes the team's subsequent helping behavior — and that encouraging people to voice objections in the moment may have team-level benefits beyond the individual case.",
+      "story_angle_secondary": "Most workplace advice treats standing up to a bad boss as a purely personal risk calculation; this suggests colleagues watching may come away admiring, not avoiding, the person who did it.",
+      "caveats": "Retrospective recall in one study and hypothetical vignettes in the other, rather than observed workplace behavior; sample sizes and populations not reported in the abstract; vignette responses show what can happen, not what will happen in real teams.",
+      "score": 60,
+      "band": "Background",
+      "evidence_type": "experimental vignette",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 3,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 4,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Faithful to the abstract's two studies and findings; one sweeping causal phrase in \"Why it matters\".",
+      "tags": [
+        "leadership & management",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 6,
+      "title": "Can you train a team out of its conflicts? A review of 44 studies says mostly yes",
+      "paper_title": "From Friction to Function: A Systematic Review of Team Conflict Management Interventions",
+      "journal": "Small Group Research",
+      "published": "2026-11-30",
+      "work_id": "W7241606102",
+      "doi": "10.1177/10464964261506982",
+      "source_id": "S133913429",
+      "the_study": "An integrative systematic review synthesized 44 papers evaluating interventions designed to improve how work teams manage conflict. The authors conclude that such interventions are largely successful at reducing conflict and improving conflict-related outcomes, while noting that most designs lag behind current theory and methods in the team conflict literature.",
+      "why_it_matters": "Team conflict is usually treated as something to endure or manage ad hoc; the evidence base suggests structured team development interventions actually move the needle.",
+      "story_angle_primary": "Before reshuffling a dysfunctional team, managers might look at the intervention types reviewed here — the evidence suggests how a team handles disagreement is trainable rather than fixed by personalities.",
+      "story_angle_secondary": "Limited angle for general readers beyond the reassurance that a conflict-ridden team is not necessarily a doomed one.",
+      "caveats": "A systematic review rather than a meta-analysis — no pooled effect sizes reported in the abstract; the authors themselves flag methodological weaknesses in the underlying intervention studies; publication bias toward successful interventions is plausible.",
+      "score": 78,
+      "band": "Strong",
+      "evidence_type": "meta-analysis",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 5,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Review type, 44 papers and the headline conclusion are correct; the \"most designs\" quantifier is not in the abstract.",
+      "tags": [
+        "leadership & management",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 7,
+      "title": "The most confident managers aren't the best at people management",
+      "paper_title": "Confident and Well‐Connected: The Interplay of Line Managers' HR Self‐Efficacy, Brokerage, and HRM Implementation",
+      "journal": "Human Resource Management",
+      "published": "2026-11-24",
+      "work_id": "W7239442250",
+      "doi": "10.1002/hrm.70112",
+      "source_id": "S134094273",
+      "the_study": "Researchers surveyed 88 line managers, 325 of their subordinates and 69 of their bosses across six Indonesian firms, combining multiple sources to measure how well managers actually carried out core HR duties — things like coaching, appraising and developing their teams. They found an inverted U-shape: managers with moderate confidence in their HR skills implemented HR practices best, while both the least and the most self-assured did worse. Managers who sat as \"brokers\" in the firm's HR advice network — connecting colleagues who weren't otherwise linked — flattened the curve, so their implementation held up across confidence levels. Implementation quality in turn predicted team performance.",
+      "why_it_matters": "Organizations increasingly push HR responsibilities onto line managers and then train for confidence; this suggests confidence past a point becomes complacency, and that a manager's position in the informal advice network matters as much as their self-belief.",
+      "story_angle_primary": "If you run managers, stop treating HR self-efficacy as something to maximize. Watch for the very confident manager who stops asking for advice, and invest in who your managers talk to — being a connector across disconnected parts of the HR advice network appeared to buffer both under- and overconfidence.",
+      "story_angle_secondary": "A boss who is sure they're great at managing people may be a worse people manager than one with some doubt. For employees, the useful tell isn't how assured a manager sounds but whether they still check their thinking with others.",
+      "caveats": "Cross-sectional survey design — the inverted-U is a correlation, not demonstrated causation; a single country (six Indonesian firms) with a modest sample of 88 managers; curvilinear effects in samples this size can be fragile; HR advice network position is self-reported by managers.",
+      "score": 51,
+      "band": "Background",
+      "evidence_type": "cross-sectional self-report",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 1,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample figures, inverted U, brokerage moderation and the team-performance link all match; two small details go past the abstract.",
+      "tags": [
+        "leadership & management",
+        "team dynamics & collaboration"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7225863107",
+      "journal": "Journal of Applied Psychology",
+      "date": "2026-11-12",
+      "doi": "10.1037/apl0001440"
+    },
+    {
+      "work_id": "W7237042072",
+      "journal": "Journal of Organizational Behavior",
+      "date": "2026-11-20",
+      "doi": "10.1002/job.70137"
+    },
+    {
+      "work_id": "W7236592661",
+      "journal": "Applied Psychology",
+      "date": "2026-11-18",
+      "doi": "10.1111/apps.70154"
+    },
+    {
+      "work_id": "W7237017457",
+      "journal": "Journal of Personnel Psychology",
+      "date": "2026-11-20",
+      "doi": "10.1027/1866-5888/a000398"
+    },
+    {
+      "work_id": "W7220857274",
+      "journal": "Journal of Leadership & Organizational Studies",
+      "date": "2026-10-07",
+      "doi": "10.1177/15480518261490799"
+    },
+    {
+      "work_id": "W7241606102",
+      "journal": "Small Group Research",
+      "date": "2026-11-30",
+      "doi": "10.1177/10464964261506982"
+    },
+    {
+      "work_id": "W7239442250",
+      "journal": "Human Resource Management",
+      "date": "2026-11-24",
+      "doi": "10.1002/hrm.70112"
+    }
+  ],
+  "trends_raw": "**Convergent findings**\n- Peer-level mistreatment keeps turning into counterproductive behavior, and the mechanism keeps being an interpretive one. Last run's \"When colleagues get rude, high performers conclude they're being envied — and start playing politics\" (W7221801860) traced incivility into politicking through the target's reading of *why* they were being slighted; this run's \"Mixed signals hurt: a kind boss and a hostile team may be worse than consistent treatment\" (W7237042072) finds the same endpoint — counterproductive work behavior — reached through felt ambivalence and reduced thriving. In both cases the damage runs through how employees make sense of inconsistent social treatment, not through its sheer volume.\n- Who talks to whom is still the better predictor than how much talking happens. \"In diverse teams, it matters who you brainstorm with — not just how much\" (W7221436866) showed performance hinged on exchanges that crossed cultural lines; \"The most confident managers aren't the best at people management\" (W7239442250) finds that line managers who broker between otherwise disconnected parts of the HR advice network implement people practices well regardless of their self-confidence. Network position, not volume of interaction or self-belief, carries the effect in both.\n\n**Advances**\n- Conflict moves from \"inert\" to \"treatable.\" The previous digest's meta-analysis, \"Teams are stickier than we think — and conflict is the stickiest thing of all\" (W7220392932), established that conflict persists once it sets in and advised early intervention. \"Can you train a team out of its conflicts? A review of 44 studies says mostly yes\" (W7241606102) supplies the missing half: structured conflict-management interventions largely do work, even if the designs trail the theory. Read together they make a sharper claim than either alone — conflict won't decay on its own, but it does respond to deliberate treatment.\n- Temporal dynamics get a practical lever. The meta-analysis (W7220392932) established that team states fluctuate week to week; \"Hybrid teams don't break from going remote — they break from not knowing who'll be there\" (W7225863107) identifies a specific, manageable source of that week-to-week volatility — the predictability, rather than the quantity, of co-location.\n\n**Counterpoints**\n- Observers were previously the collateral damage in this literature; now they are a source of repair. Last run's W7221801860 described bystander and peer dynamics as corrosive. This run's \"Watching a colleague go the extra mile helps you switch off at home\" (W7236592661) and \"When a mistreated colleague stands up to the boss, bystanders end up helping both of them\" (W7220857274) both document moral elevation in observers, feeding recovery at home and benevolence toward victim *and* perpetrator. The same observational channel that spreads resentment appears to spread virtue.\n- Political behavior changes valence. W7221801860 cast politicking as a symptom of a damaged employee; \"Flattery works better when you also tell the boss hard truths\" (W7237017457) treats influence tactics as legitimate career craft that pays off — but only when ingratiation is paired with candid voice. Don't pitch these as one story; the reconciliation is likely whether the behavior is defensive or combined with substantive contribution.\n\n**New themes**\n- Moral elevation as a team-level mechanism (W7236592661, W7220857274) has no analogue in the previous digest and appears twice here in two different journals.\n- Curvilinear effects of manager self-efficacy (W7239442250) — a \"stop maximizing\" finding — is new to this topic.\n- Methodological note worth carrying forward: four of the seven studies in this batch are single-company field surveys from China or Indonesia, and the previously flagged self-report limit persists; the one piece of experimental evidence (W7220857274) is vignette-based.",
+  "feature_pitch_raw": "**The pattern:** Four studies in this batch independently find that the thing organizations try to maximize isn't the thing that matters — coherence and calibration are. Hybrid teams suffered from unpredictable work locations, not from less face time (W7225863107); employees were hurt by the *mismatch* between how their boss and their coworkers treated them rather than by the absolute level of hostility (W7237042072); managers with moderate confidence in their HR skills outperformed both the diffident and the supremely self-assured (W7239442250); and ingratiation only converted into promotability and help when paired with speaking uncomfortable truths (W7237017457).\n\n**Why pitch this now:** Employers are still issuing blunt return-to-office day quotas and buying confidence-and-executive-presence training for line managers, both of which are maximization strategies aimed at exactly the variables this evidence says are secondary.\n\n**Angle:** A feature arguing that the workplace levers currently being cranked — more office days, more manager self-assurance, more likeability — are the wrong dials, and that consistency, calibration and combination are what teams actually respond to; written for managers and executives setting policy, with a second register for employees trying to name why an erratic, mixed-signal job feels so draining.\n\n**Potential headlines:**\n- Predictability, Not Office Days, Is What Holds Hybrid Teams Together\n- The Most Confident Manager in the Room Is Usually Not the Best One\n- Why a Job That's Good Half the Time Wears You Down Faster Than a Bad One\n\n**Potential outlets:**\n- *Harvard Business Review* — the piece is an argument against three specific management defaults (RTO quotas, confidence training, likeability coaching) and HBR's readers own all three decisions.\n- *Business Insider* — has run the return-to-office mandate story hardest, and \"fix the schedule, not the day count\" is a concrete counter-position for that beat.\n- *The Atlantic* — the mixed-signals and unpredictability material supports a broader cultural read on why modern work feels incoherent rather than simply bad.\n- *Stylist* — strong fit for the employee-facing register on inconsistent treatment, erratic hybrid weeks and the exhausting work of reading a boss who is kind while the team is not.",
+  "pitch_ideas_raw": "- **Hybrid teams don't break from going remote — they break from not knowing who'll be there (Work ID W7225863107):** The cheap alternative to a return-to-office mandate — fix anchor days and publish team location schedules, then see whether the weekly engagement dips vanish without adding office time, for a manager-audience column or workplace news brief.\n- **Mixed signals hurt: a kind boss and a hostile team may be worse than consistent treatment (Work ID W7237042072):** Why a good relationship with your manager doesn't insulate you from a hostile team, and why that split feels worse than uniform unpleasantness, for a work-psychology explainer in a general-interest or women's/lifestyle outlet, with an HR version on auditing peer treatment rather than manager rapport.\n- **Watching a colleague go the extra mile helps you switch off at home (Work ID W7236592661):** Recovery isn't only a personal discipline — what you witness your teammates do during a crunch predicts whether you relax, detach or take on something challenging that evening, for a wellbeing or burnout column in a general-interest outlet.\n- **Flattery works better when you also tell the boss hard truths (Work ID W7237017457):** The old liked-versus-respected dilemma is a false choice; ingratiation converted into promotability and coworker help only among employees who also spoke up, for a career-advice column, plus a manager-facing note on what your trust judgments are quietly tracking.\n- **When a mistreated colleague stands up to the boss, bystanders end up helping both of them (Work ID W7220857274):** Standing up to a bad boss is usually framed as a solo risk calculation — observers in this research came away admiring, and became more helpful toward victim and leader alike, for a leadership or HR-audience piece on how mistreatment episodes resolve in front of an audience.\n- **Can you train a team out of its conflicts? A review of 44 studies says mostly yes (Work ID W7241606102):** Before you reshuffle a dysfunctional team, note that 44 studies suggest conflict handling is trainable rather than fixed by personality — with the honest caveat that the intervention designs are weaker than the theory, for a manager-audience column or evidence-based-management explainer.\n- **The most confident managers aren't the best at people management (Work ID W7239442250):** Stop treating managerial self-efficacy as something to maximize — moderate confidence tracked the best people management, and being a connector in the advice network buffered both extremes, for an HR explainer or leadership-development column.",
+  "fact_check": {
+    "studies_reviewed": 7,
+    "verdicts_by_work": {
+      "W7225863107": "⚠️ Minor issues",
+      "W7237042072": "⚠️ Minor issues",
+      "W7236592661": "⚠️ Minor issues",
+      "W7237017457": "⚠️ Minor issues",
+      "W7220857274": "⚠️ Minor issues",
+      "W7241606102": "⚠️ Minor issues",
+      "W7239442250": "⚠️ Minor issues"
+    },
+    "summary": {
+      "total_issues": "10 (10 Minor, 0 Moderate, 0 Major)",
+      "entries_requiring_revision": "7",
+      "entries_cleared": "0"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — Team Dynamics & Collaboration — 2026-12-03\n**Checked:** 2026-12-03 | **Studies reviewed:** 7\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: Hybrid teams don't break from going remote — they break from not knowing who'll be there\n**Work ID:** W7225863107 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Quantity-vs-predictability inference** — Severity: Minor\n\n- **As written:** \"stability and predictability of the schedule, not sheer quantity of face time, is what protects weekly team functioning\"\n- **Abstract says:** \"we theorize that weekly downshifts in face-to-face interaction (i.e., relative decreases from the prior week) harm weekly team engagement and performance, but only for teams with lower levels of location predictability\"\n- **Problem:** The study tested week-to-week downshifts relative to the prior week, not the absolute amount of face-to-face time, so it cannot show that the quantity of face time is irrelevant — only that relative drops matter conditionally.\n- **Suggested fix:** \"Rephrase as \"predictability of where people work appears to buffer the impact of week-to-week drops in face time\" rather than ruling out the amount of face time.\"\n\n**Issue B. Who rated performance** — Severity: Minor\n\n- **As written:** \"survey-based measures of shifts and engagement, with performance rated by supervisors\"\n- **Abstract says:** \"We surveyed 164 hybrid teams and their supervisors across 6 weeks (648 team-level weekly responses)\"\n- **Problem:** The abstract confirms supervisors were surveyed but does not specify that they provided the performance ratings. Unverifiable from abstract only.\n- **Suggested fix:** \"Say \"supervisors were surveyed alongside teams\" unless the full text confirms supervisor-rated performance.\"\n\n### Study 2: Mixed signals hurt: a kind boss and a hostile team may be worse than consistent treatment\n**Work ID:** W7237042072 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Direction of incongruence specified beyond abstract** — Severity: Minor\n\n- **As written:** \"an employee caught between a supportive manager and a hostile peer group is at elevated risk of acting out\"\n- **Abstract says:** \"undermining incongruence across sources—that is, the divergence between the levels of undermining that employees experience from supervisor and coworker referent groups—influences employee well-being and behavior\"\n- **Problem:** The abstract describes divergence in either direction; it does not report that the specific supportive-boss/hostile-coworkers pattern is the one driving effects, nor that incongruence is worse than uniformly high mistreatment.\n- **Suggested fix:** \"Frame as \"when the level of undermining from supervisors and coworkers diverges in either direction\" and soften the comparison to consistent treatment.\"\n\n### Study 3: Watching a colleague go the extra mile helps you switch off at home\n**Work ID:** W7236592661 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Sample nationality not in abstract** — Severity: Minor\n\n- **As written:** \"1,529 daily observations from 154 Chinese construction workers\"\n- **Abstract says:** \"a three-wave experience sampling design with 1529 daily observations from 154 construction workers\"\n- **Problem:** The abstract does not state the country of the sample. Unverifiable from abstract only.\n- **Suggested fix:** \"Drop \"Chinese\" (and the \"single country\" caveat) unless the full text confirms it.\"\n\n**Issue B. Null result on control omitted** — Severity: Minor\n\n- **As written:** \"the desire to become a better person predicted mastery activities\"\n- **Abstract says:** \"the desire to become a better person predicts mastery experiences, but not control during leisure time\"\n- **Problem:** The abstract reports that one of the four recovery experiences (control) was unaffected; omitting it slightly inflates the breadth of the recovery benefit.\n- **Suggested fix:** \"Add that no effect was found on feelings of control during leisure time.\"\n\n### Study 4: Flattery works better when you also tell the boss hard truths\n**Work ID:** W7237017457 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Promotability rating presented as promotions** — Severity: Minor\n\n- **As written:** \"supplies the competence and authenticity signals that convert likeability into promotions and practical support\"\n- **Abstract says:** \"the indirect effects of ingratiation on leader-rated promotability through leader trust and on help received from coworkers through coworker respect were stronger at higher levels of speak-up behavior\"\n- **Problem:** The outcome is a leader's rating of how promotable someone seems, not actual promotion decisions or career advancement.\n- **Suggested fix:** \"Change \"promotions\" to \"higher promotability ratings from the boss\".\"\n\n### Study 5: When a mistreated colleague stands up to the boss, bystanders end up helping both of them\n**Work ID:** W7220857274 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Overgeneralized causal claim** — Severity: Minor\n\n- **As written:** \"shows that a victim's self-assertion changes the behavior of everyone watching\"\n- **Abstract says:** \"observers of mistreatment by a leader experience moral elevation … when their victimized coworker stands up for themselves and opposes the perpetrating leader. Moral elevation, in turn, promotes benevolent behavior and increases observers' perpetrator- and victim-directed helping\"\n- **Problem:** \"Everyone watching\" overstates average effects from a recall survey and a vignette experiment, and the digest's own caveat notes these are not observed workplace behaviors.\n- **Suggested fix:** \"Soften to \"can shift how observers respond, on average\".\"\n\n### Study 6: Can you train a team out of its conflicts? A review of 44 studies says mostly yes\n**Work ID:** W7241606102 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Quantifier added to methods critique** — Severity: Minor\n\n- **As written:** \"while noting that most designs lag behind current theory and methods in the team conflict literature\"\n- **Abstract says:** \"the results highlight a need for future interventions that are congruent with recent theoretical and methodological advancements in the team conflict literature\"\n- **Problem:** The abstract calls for future interventions to align with recent advances; it does not quantify how many existing designs fall short.\n- **Suggested fix:** \"Change to \"while calling for future interventions better aligned with recent theoretical and methodological advances\".\"\n\n### Study 7: The most confident managers aren't the best at people management\n**Work ID:** W7239442250 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Unverifiable measurement detail** — Severity: Minor\n\n- **As written:** \"HR advice network position is self-reported by managers\"\n- **Abstract says:** \"Multilevel analyses were conducted using multisource survey data from 88 line managers, their 325 subordinates, and 69 of the line managers' direct superiors across six Indonesian firms.\"\n- **Problem:** The abstract does not say how brokerage in the HR advice network was measured or by whom. Unverifiable from abstract only.\n- **Suggested fix:** \"Drop the self-report claim or mark it as not specified in the abstract.\"\n\n**Issue B. Illustrative HR tasks not in abstract** — Severity: Minor\n\n- **As written:** \"how well managers actually carried out core HR duties — things like coaching, appraising and developing their teams\"\n- **Abstract says:** \"HRM implementation, defined as line managers' execution of core HRM tasks\"\n- **Problem:** The specific examples (coaching, appraising, developing) are supplied by the digest, not the abstract.\n- **Suggested fix:** \"Say \"core HRM tasks\" without naming specific duties, or flag the examples as illustrative.\"\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | Hybrid teams don't break from going remote — they break from not knowing who'll be there | ⚠️ Minor issues | Sample, design and moderator all match the abstract; one interpretive overreach about \"quantity\" of face time and an unverifiable detail about who rated performance. |\n| 2 | Mixed signals hurt: a kind boss and a hostile team may be worse than consistent treatment | ⚠️ Minor issues | Design, mediators and outcome match. The headline and \"Why it matters\" pick one direction of incongruence that the abstract does not single out. |\n| 3 | Watching a colleague go the extra mile helps you switch off at home | ⚠️ Minor issues | Numbers, three mediating pathways and the team-workload moderator are all correct; the nationality of the sample is not in the abstract. |\n| 4 | Flattery works better when you also tell the boss hard truths | ⚠️ Minor issues | Sample, design and moderation results reported accurately; \"promotions\" should be \"promotability ratings\". |\n| 5 | When a mistreated colleague stands up to the boss, bystanders end up helping both of them | ⚠️ Minor issues | Faithful to the abstract's two studies and findings; one sweeping causal phrase in \"Why it matters\". |\n| 6 | Can you train a team out of its conflicts? A review of 44 studies says mostly yes | ⚠️ Minor issues | Review type, 44 papers and the headline conclusion are correct; the \"most designs\" quantifier is not in the abstract. |\n| 7 | The most confident managers aren't the best at people management | ⚠️ Minor issues | Sample figures, inverted U, brokerage moderation and the team-performance link all match; two small details go past the abstract. |\n\n**Total issues:** 10 (10 Minor, 0 Moderate, 0 Major)\n**Entries requiring revision:** 7\n**Entries cleared:** 0\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 7,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}
