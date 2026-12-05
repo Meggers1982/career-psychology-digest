@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 45,
+  "run_count": 46,
   "topics": [
     "ai & the future of work",
     "career development & mobility",
@@ -18,6 +18,16 @@
     "workplace stress & burnout"
   ],
   "runs": [
+    {
+      "id": "career-psychology-digest-negotiation-decision-making-2026-12-05",
+      "title": "Career Psychology Digest — Negotiation & Decision-Making — 2026-12-05",
+      "topic": "negotiation & decision-making",
+      "run_date": "2026-12-05",
+      "study_count": 3,
+      "total_issues": "8 (8 Minor, 0 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 71
+    },
     {
       "id": "career-psychology-digest-diversity-equity-inclusion-at-work-2026-12-04",
       "title": "Career Psychology Digest — Diversity, Equity & Inclusion at Work — 2026-12-04",

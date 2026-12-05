@@ -1,18 +1,23 @@
 # Topic Memory: Negotiation & Decision-Making
-_Last updated: 2026-11-05_
+_Last updated: 2026-12-05_
+
+## Topic Memory: Negotiation & Decision-Making
+_Last updated: 2026-12-05_
 
 ## Established findings
-- Leadership identity shows up in concrete capital-allocation and boundary decisions (make-or-buy, greenfield vs. M&A), not just in governance optics — now supported across two runs and two leadership attributes: board composition (W7203630460, 2026-08-17, Taiwan) and CEO political ideology (W7221038267, 2026-10-07, U.S. panel, firm FE + successions).
-- Observers (and researchers) routinely apply linear shortcuts to decision data that the evidence does not support — growth = competence (W7214937827, 2026-09-30); liberal = pro-social (W7224801151, 2026-10-29, U-shaped).
+- Decisions framed as efficiency, policy or merit are substantially set by unstated personal judgment — at the top (CEO ideology and make-or-buy, W7221038267, 2026-10-07; board composition and entry mode, W7203630460, 2026-08-17) and at the gatekeeping layer (recruiter assumptions about older candidates, W7242607925, 2026-12-04; improvised rewards for language work, W7241964067, 2026-12-01).
+- Observers apply linear shortcuts the data does not support: growth = competence (W7214937827, 2026-09-30); liberal = pro-social, actually U-shaped with moderates lowest (W7224801151, 2026-10-29).
+- Persistent methods gap: quantitative runs infer psychology from archival outcomes; qualitative runs capture reasoning but no outcomes. No study yet measures both.
 
 ## Emerging threads
-- CEO political ideology as a measured strategy input: conservative-leaning CEOs vertically integrate more, moderated by asset specificity and industry concentration (W7221038267). Watch for replication outside U.S. public firms and for direct measurement of ideology rather than donation proxies.
-- Moral foundations as the mechanism behind pro-social corporate behavior: both ideological poles act, the middle does least (W7224801151). Watch for experimental tests of "tailor the moral framing to the leader."
-- Framing effects on identical economics: revenue gains beat mathematically equivalent cost cuts for competence, rehiring and investor appeal (W7214937827). No follow-up yet.
-- Gender as a demand-side variable in face-to-face selling: female sellers drew 41% more customers but also more bargaining and unpaid conversational labor (W7203695857, 2026-08-18). No follow-up yet.
-- Emotion as a lever on economic preference: gratitude raised green willingness-to-pay and buffered the money-desire spike caused by climate information (W7213965712, 2026-09-21; intentions only). No follow-up yet.
-- Methods caution recurring across runs: psychology is almost always inferred from archival outcomes rather than measured; single-country and single-sector samples are common.
+- Articulation as the decisive variable — explicit naming of expectations, obligations or values changes who gets access, pay or influence (W7242607925; W7241964067; W7237622045). Watch for any experimental or outcome-linked test.
+- Third-party intermediaries (recruitment consultants) as the real screening decision-makers, distinct from employer bias research (W7242607925).
+- Unpaid/under-rewarded skill absorption: language work (W7241964067) echoes earlier unpaid conversational labor by female sellers (W7203695857, 2026-08-18). Possible consolidating thread.
+- Influence without authority via appropriating official corporate language (W7237622045) — a field-level demonstration of the "match the leader's moral framing" advice from W7224801151.
+- CEO political ideology as a measured strategy input (W7221038267; W7224801151): no follow-up this window; watch for non-U.S. replication and direct ideology measurement.
+- Framing effects on identical economics (W7214937827) and emotion as a lever on preference (W7213965712): dormant, no follow-up.
 
 ## Feature ideas already pitched
-- "The perception tax" (2026-10-06): economically identical choices decided by framing, approachability and room composition (W7214937827 + W7203695857 + W7203630460, with W7213965712). Headlines used: same dollar worth more as growth; cost-cutters save the company and lose the promotion; which side of the ledger you work on.
-- "What a CEO's politics really predicts" (2026-11-05): ideology drives make-or-buy strongly but relates to pro-social practice non-linearly, with moderates doing least (W7221038267 + W7224801151). Headlines used: what a CEO's politics really predicts; fence-sitters not partisans; your job description depends on how your CEO votes. Do not re-pitch the generic "politics in the C-suite" frame without new evidence.
+- "The perception tax" (2026-10-06): identical economics decided by framing, approachability, room composition (W7214937827 + W7203695857 + W7203630460).
+- "What a CEO's politics really predicts" (2026-11-05): ideology drives make-or-buy strongly, relates to pro-social practice non-linearly (W7221038267 + W7224801151). Do not re-pitch generic "politics in the C-suite."
+- "The unwritten layer of work" (2026-12-05): outcomes hinge on what gets named out loud — recruiter expectation gaps, improvised language-skill rewards, activists borrowing official values language (W7242607925 + W7241964067 + W7237622045). Hooked to pay transparency rules. Do not re-pitch "invisible labor" generically without new evidence.
