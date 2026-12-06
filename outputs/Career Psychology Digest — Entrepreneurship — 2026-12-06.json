@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-06",
+  "days_back": 60,
+  "window_from": "2026-10-07",
+  "window_to": "2026-12-06",
+  "focus": "Entrepreneurship",
+  "topic": "entrepreneurship",
+  "query": "(entrepreneur OR entrepreneurship OR founder OR \"start-up\" OR startup OR \"new venture\" OR \"self-employment\" OR \"small business owner\" OR intrapreneur) AND (personality OR motivation OR psychological OR cognition OR wellbeing OR \"well-being\" OR identity OR resilience OR failure OR passion OR behavior)",
+  "journals_searched": 42,
+  "journals_not_indexed": [],
+  "screening": {
+    "found": 7,
+    "not_research": 1,
+    "no_abstract": 1,
+    "off_topic": 0,
+    "already_covered": 3,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 2
+  },
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "studies": [
+    {
+      "work_id": "W7127113159",
+      "headline": "Strict COVID lockdown rules left a long shadow on who feels capable of starting a business",
+      "the_study": "Across three studies in the *Journal of Applied Psychology*, researchers linked an objective index of nine COVID-19 containment policies across U.S. states in 2020 to later entrepreneurial outcomes. Study 1 found that states with stricter 2020 policies had less opportunity-based entrepreneurship in 2021; Study 2, a national sample of 801 U.S. residents, found stricter 2020 state policies predicted lower entrepreneurial self-efficacy in 2024, which in turn tracked lower entrepreneurial intentions and quality of work life. A preregistered vignette experiment manipulating policy strictness reproduced the drops in self-efficacy, intentions and quality of work life. Post hoc analyses showed women in stricter-policy states reported lower career and life satisfaction than women elsewhere, with policy effects more negative for women than men.",
+      "why_it_matters": "It suggests that regulatory environments shape not only business formation but people's durable belief in their own ability to build something — a psychological residue that can outlast the rules themselves by years.",
+      "story_angle_primary": "For managers and policymakers, the lesson to probe is that rules restricting autonomy may carry a hidden cost in employee and resident self-efficacy; organizations rolling out tight mandates could test whether perceived agency drops and build in offsetting choice.",
+      "story_angle_secondary": "If you shelved a business idea during the pandemic and never picked it back up, the data suggest you had plenty of company — and that confidence, more than opportunity, may be what went missing, particularly for women.",
+      "caveats": "State policy exposure is inferred, not individually experienced; Study 2 links 2020 policy to 2024 self-reported outcomes with predictor and outcome partly from the same survey; the gender finding is post hoc and the hypothesized interaction was not significant; the experimental leg uses hypothetical vignettes; U.S.-only, and many confounds (local COVID severity, economics, politics) travel with policy strictness.",
+      "journal": "Journal of Applied Psychology",
+      "published": "2026-11-01",
+      "doi": "10.1037/apl0001345",
+      "paper_title": "The unintended consequences of state policies on entrepreneurial activity and quality of work life: A social impact study.",
+      "source_id": "S166002381"
+    },
+    {
+      "work_id": "W7225754172",
+      "headline": "Culture-war ventures raise more money when the issue is more polarized",
+      "the_study": "Researchers analyzed U.S.-based Kickstarter campaigns from 2009 to 2020 that engaged with contested social issues, measuring how far opposing stances on each issue sorted along ideological lines. Ventures operating in more ideologically polarized issue domains mobilized more resources, not less — support from sympathetic backers outweighed hostility from opponents. The effect was strongest when issues were highly salient political battlegrounds and when both sides evaluated the issue through core moral foundations, consistent with a mechanism the authors call \"compensatory investment\": backers put money into aligned ventures when their worldview feels threatened.",
+      "why_it_matters": "It inverts the usual assumption that taking a side on a hot-button issue scares money away; for founders and fundraisers, polarization can function as a resource, though the study is about crowdfunding audiences, not customers or institutional investors.",
+      "story_angle_primary": "Leaders weighing whether to take a public stance can use this as evidence that the relevant question is not \"will we alienate someone?\" but \"is this issue sorted along identity lines, and do we have a sympathetic audience ready to mobilize?\" — with the caveat that crowdfunding backers self-select far more than employees or enterprise customers.",
+      "story_angle_secondary": "It shows how ordinary people spend money as a form of political expression: when a cause feels morally threatened, backing a project becomes a way of fighting back with a credit card.",
+      "caveats": "Observational archival data from a single platform (Kickstarter), U.S.-only, 2009–2020; the compensatory investment mechanism is inferred from patterns rather than directly observed; small-dollar crowdfunding backers may not generalize to venture capital, customers or employees; correlational design cannot fully rule out that polarized domains differ in other ways.",
+      "journal": "Academy of Management Journal",
+      "published": "2026-11-10",
+      "doi": "10.5465/amj.2024.0699",
+      "paper_title": "Benefiting from Culture Wars: Resource Mobilization in Polarized Issue Domains",
+      "source_id": "S117778295"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7127113159",
+      "headline": "Strict COVID lockdown rules left a long shadow on who feels capable of starting a business",
+      "verdict": "accurate",
+      "notes": "Design, sample (N = 801), outcomes, the post hoc gender result and the null hypothesized interaction all match the abstract; causal language is confined to the preregistered vignette leg and the caveats are thorough.",
+      "issues": []
+    },
+    {
+      "number": 2,
+      "work_id": "W7225754172",
+      "headline": "Culture-war ventures raise more money when the issue is more polarized",
+      "verdict": "accurate",
+      "notes": "Direction of effect, the two strengthening conditions (issue salience, reliance on core moral foundations) and the Kickstarter 2009–2020 U.S. data are reported correctly; the digest properly treats compensatory investment as an inferred mechanism and flags the archival, single-platform limits.",
+      "issues": []
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 2,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- The topic keeps returning to beliefs, not resources, as the binding constraint on entrepreneurial action. Last run, \"Small business owners badly misjudge what their peers think about climate\" (W7223102244) showed misread peer beliefs predicting fewer sustainability policies; this run, \"Strict COVID lockdown rules left a long shadow on who feels capable of starting a business\" (W7127113159) shows a policy environment depressing entrepreneurial self-efficacy years after the rules lapsed. In both, the material conditions are secondary to what people think is possible or acceptable.\n- Audience perception as strategic input also carries over. \"Culture-war ventures raise more money when the issue is more polarized\" (W7225754172) turns on founders' read of who is watching and how they will react, the same logic that drove last run's peer-belief gap (W7223102244).\n\n**Advances**\n- The method shift flagged in the last two runs has consolidated. Last run brought a seven-country registered report (W7223102244) and configurational fsQCA (W7225316879); this run brings a three-study package with a preregistered vignette experiment layered onto state-level policy data (W7127113159) and an eleven-year archival panel of crowdfunding campaigns (W7225754172). Large-N, preregistered and archival designs have now largely displaced the field ethnography that dominated the August–October batches.\n\n**Counterpoints**\n- The two batches disagree about what divisiveness costs. W7223102244 implied that owners hold back on sustainability because they wrongly assume peers are opposed — social risk as a brake. W7225754172 finds the opposite for crowdfunding ventures: the more ideologically sorted the issue, the more money flows in, because sympathetic backers mobilize harder than opponents retaliate. The tension may be about audience rather than principle — peers you must keep working with versus self-selecting backers you never meet — and that distinction is itself a story.\n\n**New themes**\n- Politics as a direct input to entrepreneurship is new to this digest. Government restriction (W7127113159) and ideological polarization (W7225754172) are both treated as measurable antecedents of venture formation and funding, where previous runs treated context as disaster exposure, regional policy or stigma.\n- Gender appears for the first time since the women-founders disclosure work: W7127113159's post hoc finding that women in stricter-policy states report lower career and life satisfaction, with policy effects more negative for women than men.\n- Last run's climate/sustainability thread (W7223102244) has no successor in this batch.",
+    "feature_pitch": "**The pattern:** Both studies in this batch treat the political environment as a direct input to entrepreneurship rather than background noise. \"Strict COVID lockdown rules left a long shadow on who feels capable of starting a business\" (W7127113159) finds that how tightly a state governed in 2020 still predicts who believes they can found something in 2024, with women faring worse; \"Culture-war ventures raise more money when the issue is more polarized\" (W7225754172) finds that the more ideologically sorted an issue is, the more money backers put behind ventures that take a side. Together they describe an entrepreneurial landscape where politics shapes both the supply of would-be founders and the flow of early capital.\n\n**Why pitch this now:** The five-year retrospectives on pandemic policy are arriving just as consumer spending has become openly expressive — boycotts, buycotts and identity-driven crowdfunding — making \"politics as a business input\" a live question rather than an academic one.\n\n**Angle:** A feature on how the political environment quietly sorts entrepreneurship — chilling self-belief in some places while routing money toward ventures that pick a fight — written for a business and general-interest readership interested in where the next wave of founders is and isn't coming from.\n\n**Potential headlines:**\n- Politics Now Shapes Both Who Starts a Business and Who Gets Funded\n- Taking a Side Raises More Money Than Staying Neutral\n- The Business You Didn't Start in 2020 Still Hasn't Come Back\n\n**Potential outlets:**\n- *Fast Company* — covers crowdfunding and brand-activism economics closely, and the polarization-pays finding reframes a debate it runs regularly.\n- *The Atlantic* — its pandemic-legacy and polarization reporting would absorb the long-shadow self-efficacy data as evidence that policy left psychological, not just economic, residue.\n- *Inc.* — small-business founders are the population in both studies, and the piece gives them a concrete read on where confidence and capital are flowing.\n- *The 19th* — the post hoc gender finding (women in stricter-policy states reporting lower career and life satisfaction) sits squarely in its policy-and-women's-work beat, with the caveats stated honestly.",
+    "pitch_ideas": "- **Strict COVID lockdown rules left a long shadow on who feels capable of starting a business (Work ID W7127113159):** Four years after the mandates ended, people from stricter-policy states report lower belief in their ability to start a business — and women report lower career and life satisfaction — a durable confidence gap rather than a missing-opportunity gap; pitch as a pandemic-legacy work-psychology explainer for a general-interest or women's/lifestyle outlet, or as a policy-and-small-business piece for a business news section, with the post hoc status of the gender result flagged.\n- **Culture-war ventures raise more money when the issue is more polarized (Work ID W7225754172):** Eleven years of Kickstarter data show that ventures engaging contested issues raise *more* when the issue is deeply sorted along ideological lines, because threatened backers spend to defend their worldview; pitch as a founder- and fundraiser-audience column on when taking a stance is a resource rather than a risk, or as a consumer-behavior explainer on backing a project as a form of political expression — in both cases noting that crowdfunding backers self-select far more than customers, employees or institutional investors."
+  }
+}
