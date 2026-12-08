@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-08",
+  "days_back": 60,
+  "window_from": "2026-10-09",
+  "window_to": "2026-12-08",
+  "focus": "AI & the Future of Work",
+  "topic": "ai & the future of work",
+  "query": "(\"artificial intelligence\" OR \"generative AI\" OR automation OR algorithm OR ChatGPT OR \"large language model\" OR robot OR \"algorithmic management\" OR \"machine learning\") AND (employee OR worker OR workplace OR job OR \"future of work\" OR occupation OR manager OR \"human resource\" OR workforce)",
+  "journals_searched": 42,
+  "journals_not_indexed": [],
+  "screening": {
+    "found": 17,
+    "not_research": 0,
+    "no_abstract": 1,
+    "off_topic": 0,
+    "already_covered": 12,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 4
+  },
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "studies": [
+    {
+      "work_id": "W7237334602",
+      "headline": "Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It",
+      "the_study": "Researchers surveyed 361 expatriate professionals — people working internationally — about how much they collaborate with generative AI tools in their jobs, and linked that to career adaptability (confidence, curiosity, control and concern about one's career path) and three outcomes: career satisfaction, life satisfaction and perceived AI-enabled task performance. Using Career Construction Theory, they treated human–GenAI collaboration as a contextual resource. Workers who reported more collaboration with GenAI also reported higher career adaptability, which in turn tracked with all three outcomes. The link was stronger for those who trusted AI more and weaker for those who felt AI threatened their job security.",
+      "why_it_matters": "It suggests the career payoff from AI tools may depend less on the tools themselves than on whether employees trust them and feel safe from being replaced by them — a management variable, not a technology variable.",
+      "story_angle_primary": "For managers rolling out GenAI to globally mobile or distributed staff: the same tool may build or blunt career confidence depending on the messaging around job security. Worth testing internally — pair tool rollouts with explicit statements about role protection and measure whether usage translates into perceived skill growth, rather than assuming adoption alone produces benefits.",
+      "story_angle_secondary": "For anyone posted abroad or working across borders, this is a window into how AI is quietly reshaping the expat career bargain: the old advantage was local knowledge and language, and now fluency with AI tools is being folded into the same adaptability toolkit.",
+      "caveats": "Cross-sectional self-report survey — causation cannot be established, and the reverse (adaptable people adopt AI more) is equally plausible. Predictors and outcomes come from the same source, raising common-method bias concerns, and \"AI-enabled task performance\" is perceived rather than objectively measured. Expatriates are a specific, self-selected population; findings may not generalize to domestic workforces.",
+      "journal": "The International Journal of Human Resource Management",
+      "published": "2026-11-21",
+      "doi": "10.1080/09585192.2026.2765510",
+      "paper_title": "Generative AI collaboration and expatriate career adaptability: a career construction perspective on sustainable career development",
+      "source_id": "S184846731"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7237334602",
+      "headline": "Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It",
+      "verdict": "minor",
+      "notes": "Core facts (N=361 expatriates, journal, theory, three outcomes) match. The stated direction of the two moderation effects is not specified in the abstract, and the headline hardens a moderation into a necessary condition. Caveats are otherwise strong and appropriate.",
+      "issues": [
+        {
+          "label": "Direction of moderation not stated in abstract",
+          "severity": "Moderate",
+          "as_written": "The link was stronger for those who trusted AI more and weaker for those who felt AI threatened their job security.",
+          "abstract_says": "The results further show that the relationship between human–GenAI collaboration and career adaptability varies according to expatriates’ AI trust and perceived AI-induced job insecurity.",
+          "problem": "The abstract reports only that the relationship varies by AI trust and perceived AI-induced job insecurity; it does not state which direction each moderator pushes the effect. The digest asserts specific directions that are plausible but unverifiable from the abstract alone.",
+          "suggested_fix": "Rephrase to 'The strength of the link differed depending on how much workers trusted AI and how much they felt AI threatened their job security (the abstract does not specify the direction of each effect).'"
+        },
+        {
+          "label": "Headline converts moderation into a necessary condition",
+          "severity": "Minor",
+          "as_written": "Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It",
+          "abstract_says": "the relationship between human–GenAI collaboration and career adaptability varies according to expatriates’ AI trust and perceived AI-induced job insecurity",
+          "problem": "'Only if' implies the association disappears entirely without trust; the abstract reports a moderation, not a conditional on/off effect, and gives no direction.",
+          "suggested_fix": "Soften to something like '— And Trust in AI Shapes How Much' or '— Depending on Trust and Job-Security Fears'."
+        },
+        {
+          "label": "Design described as a survey",
+          "severity": "Minor",
+          "as_written": "Researchers surveyed 361 expatriate professionals",
+          "abstract_says": "Drawing on data from 361 expatriates",
+          "problem": "The abstract does not state the data collection method or timing; 'surveyed' and the Caveats' 'cross-sectional self-report survey' are reasonable inferences but not confirmed by the abstract.",
+          "suggested_fix": "Write 'Researchers drew on data from 361 expatriates' and note in Caveats that the design appears to be a self-report survey (unverifiable from the abstract)."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 1,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- *Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It* (W7237334602) repeats the conditional pattern that defined the previous batch: AI exposure does not produce one effect, it produces opposite effects depending on the worker. Where *AI at work energizes the go-getters and quietly checks out everyone else* (W7225175362) found empowerment rising only for high-proactive employees, the new study finds the adaptability payoff concentrated among those who trust AI and weakened among those who feel their job is threatened by it.\n- Both new and previous work rest on the same methodological footing and carry the same limits: single-source self-report surveys with predictors and outcomes measured together, specific and narrow samples (remote workers in W7225175362, platform freelancers in Sri Lanka in W7224565098, expatriate professionals in W7237334602), and no causal identification.\n\n**Advances**\n- W7237334602 shifts the moderator from a personality trait to something employers can actually move. Proactive personality (W7225175362) is fixed from a manager's point of view; trust in AI and perceived job-security threat are products of how a rollout is communicated. That converts the \"it depends on the person\" finding into an operational lever.\n- It also extends the outcome set beyond engagement and withdrawal. The previous digest measured quiet quitting (W7225175362) and income and voice (W7224565098); this study links AI collaboration to career satisfaction, life satisfaction and perceived task performance through career adaptability — the first time the series treats AI collaboration as a career-construction resource rather than a stressor or a control mechanism.\n- New population: globally mobile professionals, where the previous batch covered remote employees and platform freelancers.\n\n**Counterpoints**\n- The tone is markedly more positive than the previous run. W7225175362 found technostress rising across the board regardless of disposition, and W7224565098 described generative AI actively devaluing freelancers' existing skills; W7237334602 finds working alongside GenAI tracking with higher adaptability and higher life satisfaction. The reconciliation is probably employment status and framing — salaried professionals using AI as a tool versus freelancers whose market AI is eating — but the digest series now holds both a \"resource\" and a \"threat\" account of the same technology.\n- The previous digest's recurring conclusion was that individual-level supports hit a structural ceiling (peer networks in W7224565098 changed nothing about pay or ranking). W7237334602 pushes back slightly: a psychological variable — trust, shaped by job-security messaging — appears to condition whether the tool delivers anything at all.\n\n**New themes**\n- Job-security assurance as a precondition for AI's productivity case, not a separate HR concern. Nothing in the previous digest tested whether fear of replacement switches off the benefits of adoption.",
+    "feature_pitch": "_No cross-study feature angle identified in this batch._",
+    "pitch_ideas": "- **Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It (Work ID W7237334602):** The return on an AI rollout may depend on whether staff believe the tool is there to help them or replace them — so pair deployment with explicit role-protection messaging and measure whether usage converts into perceived skill growth, rather than counting licenses, for a manager-audience column or an HR/change-management explainer.\n- **Working with Generative AI Tracks With More Adaptable Careers — But Only If You Trust It (Work ID W7237334602) — second angle:** The expat career bargain is being rewritten, with AI fluency folded into the adaptability toolkit that used to be built from local knowledge and language, for a careers feature or an international-work piece in a general-interest or women's/lifestyle outlet."
+  }
+}

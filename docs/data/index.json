@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 48,
+  "run_count": 49,
   "topics": [
     "ai & the future of work",
     "career development & mobility",
@@ -27,6 +27,16 @@
       "total_issues": "5 (4 Minor, 1 Moderate, 0 Major)",
       "lead_count": 0,
       "top_score": 80
+    },
+    {
+      "id": "career-psychology-digest-ai-the-future-of-work-2026-12-08-part-2",
+      "title": "Career Psychology Digest — AI & the Future of Work — 2026-12-08 (Part 2)",
+      "topic": "ai & the future of work",
+      "run_date": "2026-12-08",
+      "study_count": 1,
+      "total_issues": "3 (2 Minor, 1 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 53
     },
     {
       "id": "career-psychology-digest-entrepreneurship-2026-12-06",
