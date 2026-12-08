@@ -1,0 +1,232 @@
+{
+  "id": "career-psychology-digest-ai-the-future-of-work-2026-12-08",
+  "filename": "Career Psychology Digest — AI & the Future of Work — 2026-12-08.md",
+  "title": "Career Psychology Digest — AI & the Future of Work — 2026-12-08",
+  "run_date": "2026-12-08",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-09",
+  "window_to": "2026-12-08",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "8",
+  "articles_found": 17,
+  "screening": {
+    "found": 17,
+    "not_research": 0,
+    "no_abstract": 1,
+    "off_topic": 0,
+    "already_covered": 8,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 8
+  },
+  "focus": "AI & the Future of Work",
+  "topic": "ai & the future of work",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 4,
+  "studies": [
+    {
+      "number": 1,
+      "title": "How managers keep their own judgment alive when the algorithm has already decided",
+      "paper_title": "Cognitive Ambidexterity: Balancing Algorithmic Efficiency and Contextual Judgement in AI-Enabled Decision Systems",
+      "journal": "Journal of Management",
+      "published": "2026-11-21",
+      "work_id": "W7222769521",
+      "doi": "10.1177/01492063261501111",
+      "source_id": "S122767448",
+      "the_study": "Researchers used an exploratory sequential mixed-methods design, first studying five UK procurement and infrastructure organizations to identify how leaders handle AI-generated recommendations, then testing the resulting mechanisms in vignette experiments with managers. They identified four practices that let leaders retain contextual judgment: treating AI outputs as interpretive cues rather than answers, calibrating how much to trust the system when the situation is ambiguous, deliberately slowing decisions that need reflection, and building structures that make algorithmic recommendations formally contestable. They label the combined capability \"cognitive ambidexterity\" — balancing algorithmic efficiency with human context.",
+      "why_it_matters": "AI decision tools arrive looking objective and action-ready, which quietly compresses the window in which ethical, stakeholder and contextual concerns can be raised; the study names concrete practices that keep that window open.",
+      "story_angle_primary": "Audit whether your organization has any formal route for challenging an algorithmic recommendation. If the only way to override the system is informal pushback, the study suggests building contestability and a deliberate \"slow lane\" for high-stakes decisions — and testing whether managers actually use them.",
+      "story_angle_secondary": "A look at what happens inside organizations when software starts making recommendations: the pressure is less about machines replacing people than about people finding it awkward to say no to a confident-looking output.",
+      "caveats": "The experimental component used vignettes rather than real decisions, and sample sizes for the experiments are not reported in the abstract; the qualitative base is five organizations in two UK sectors, limiting generalizability.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "experimental vignette",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 3,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "Design, sample context and the four mechanisms all match the abstract; caveats correctly note the vignette component and unreported experimental Ns.",
+      "tags": [
+        "ai & the future of work",
+        "leadership & management",
+        "negotiation & decision-making"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 2,
+      "title": "Gig platforms that treat workers as interchangeable units erode their sense of being professionals",
+      "paper_title": "Navigating identity in platform work: sociotechnical tensions and institutional complexity",
+      "journal": "Journal of Managerial Psychology",
+      "published": "2026-11-24",
+      "work_id": "W7239349362",
+      "doi": "10.1108/jmp-07-2025-0708",
+      "source_id": "S53726244",
+      "the_study": "A three-wave field survey of 328 platform workers operating under real algorithmic governance examined how two forms of platform control — commodified governance (treating work as units of output) and atomized governance (isolating workers from each other) — relate to professional identity. Both were associated with greater workplace depersonalization, which in turn predicted weaker professional identity. The damage was stronger when the algorithmic interface felt impersonal and machine-like, and the commodification effect was stronger among workers more dependent on the algorithm for their work.",
+      "why_it_matters": "As algorithmic management spreads beyond gig platforms into logistics, retail and customer service, the design of the interface and the governance rules appear to shape whether workers still see themselves as skilled professionals.",
+      "story_angle_primary": "If you manage people through a scheduling, dispatch or performance algorithm, the study suggests the depersonalizing framing — workers as units, workers kept apart — is what corrodes professional identity, not automation itself. Worth examining whether your system gives workers any identity beyond a score.",
+      "story_angle_secondary": "Why so many gig workers describe feeling like a number: the research puts a mechanism behind the feeling and shows it has real consequences for how people see their own careers.",
+      "caveats": "Self-report across all waves, so common-method concerns remain; three-wave design strengthens but does not prove causal ordering; single national/platform context; \"algorithmic anthropomorphism\" as a buffer should be treated cautiously, since friendlier interfaces may mask rather than fix harsh governance.",
+      "score": 73,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": 328,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 3,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample, design and both moderators reported correctly, but the manager-facing angle converts an associational finding into a causal mechanism and adds an untested comparison with \"automation itself\".",
+      "tags": [
+        "ai & the future of work",
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 3,
+      "title": "\"Manage yourself\" is weaker advice when an algorithm is managing you",
+      "paper_title": "Does algorithmic control amplify the ego-depleting effects of self-leadership?",
+      "journal": "Journal of Managerial Psychology",
+      "published": "2026-11-18",
+      "work_id": "W7235985739",
+      "doi": "10.1108/jmp-02-2026-0146",
+      "source_id": "S53726244",
+      "the_study": "A three-wave, time-lagged survey of 449 Chinese employees working under varying degrees of algorithmic control tested whether self-leadership — setting your own goals, self-motivating, self-monitoring — drains or sustains people. Self-leadership had a positive total effect on ego depletion (it is effortful) but also a compensating negative indirect effect through satisfaction of basic psychological needs. Under strong algorithmic control, that compensating pathway weakened: self-leadership kept costing effort but delivered less psychological payback.",
+      "why_it_matters": "Many organizations respond to algorithmic management by telling employees to be more self-directed; this suggests that advice becomes less effective precisely where algorithmic control is tightest.",
+      "story_angle_primary": "If your team works under tight system-driven metrics, don't treat self-management training as the fix. The study's implication is to pair self-leadership expectations with real discretion, recovery time, and transparent, procedurally fair algorithms — and to check whether autonomy exists in practice or only in the job description.",
+      "story_angle_secondary": "For anyone who feels exhausted by constantly motivating themselves at work: self-direction is genuinely tiring, and it only pays off when the job actually gives you room to choose.",
+      "caveats": "Self-report survey in a single country; time-lagged rather than experimental, so causal claims are limited; ego depletion as a construct remains contested in the broader literature.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": 449,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 3,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "N, design, country, the competitive-mediation pattern and the algorithmic-control boundary condition all match; practical implications track the abstract closely.",
+      "tags": [
+        "ai & the future of work",
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 4,
+      "title": "The tech rollout honeymoon: why silence in month one isn't acceptance",
+      "paper_title": "From honeymoon to hangover: how implementation stages alter the impact of technostress on organizational trust and well-being",
+      "journal": "Personnel Review",
+      "published": "2026-12-02",
+      "work_id": "W7241982949",
+      "doi": "10.1108/pr-01-2026-0095",
+      "source_id": "S139232146",
+      "the_study": "Researchers compared two independent samples of public sector knowledge workers in Southern Spain at different phases of a digital rollout — initial novelty (n=101) and post-implementation adaptation (n=119) — examining stressors around privacy, cybersecurity and automation. Early on, these stressors were associated with lower relational conflict, a honeymoon effect; later, the same stressors predicted open conflict and eroded organizational trust. Automation anxiety mapped onto conflict between peers, while cybersecurity stress drove conflict between employees and the organization.",
+      "why_it_matters": "It suggests technostress incubates rather than fades, so post-launch satisfaction surveys taken too early can give leadership a dangerously reassuring picture.",
+      "story_angle_primary": "Schedule your technology check-ins for six to twelve months after go-live, not six weeks. The study also hints at different remedies for different stressors: automation fears show up as friction between colleagues, while security and surveillance worries show up as distrust of the employer.",
+      "story_angle_secondary": "The familiar arc of a new system at work — initial curiosity, then the slow accumulation of resentment — described as a measurable pattern rather than just office folklore.",
+      "caveats": "Very small samples (around 100 per phase) with non-probabilistic recruitment; repeated cross-sectional trend design, not a longitudinal panel following the same people; reliance on single-item measures; one region, one sector (public education) in one country.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "longitudinal",
+      "sample_size": 119,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Samples, design, limitations and the dual horizontal/vertical conflict pathway are reported accurately; one prescriptive timing figure is not supported by the abstract.",
+      "tags": [
+        "ai & the future of work",
+        "leadership & management",
+        "wellbeing & work-life balance"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7222769521",
+      "journal": "Journal of Management",
+      "date": "2026-11-21",
+      "doi": "10.1177/01492063261501111"
+    },
+    {
+      "work_id": "W7239349362",
+      "journal": "Journal of Managerial Psychology",
+      "date": "2026-11-24",
+      "doi": "10.1108/jmp-07-2025-0708"
+    },
+    {
+      "work_id": "W7235985739",
+      "journal": "Journal of Managerial Psychology",
+      "date": "2026-11-18",
+      "doi": "10.1108/jmp-02-2026-0146"
+    },
+    {
+      "work_id": "W7241982949",
+      "journal": "Personnel Review",
+      "date": "2026-12-02",
+      "doi": "10.1108/pr-01-2026-0095"
+    }
+  ],
+  "trends_raw": "**Convergent findings**\n- Algorithmic management keeps turning out to be identity management. *Gig platforms that treat workers as interchangeable units erode their sense of being professionals* (W7239349362) names depersonalization as the mechanism linking platform governance to weakened professional identity — the same territory as the previous digest's *When the algorithm is your boss and your reputation is your paycheck* (W7224565098), where automated allocation and dispute handling stripped freelancers of recognition and standing. Qualitative interviews and a three-wave survey, same conclusion.\n- Technostress remains the cost that lands on everyone. *The tech rollout honeymoon: why silence in month one isn't acceptance* (W7241982949) finds privacy, cybersecurity and automation stressors eventually producing open conflict and eroded trust, echoing *AI at work energizes the go-getters and quietly checks out everyone else* (W7225175362), where technostress predicted quiet quitting regardless of personality.\n- Individual coping keeps hitting a structural ceiling. *\"Manage yourself\" is weaker advice when an algorithm is managing you* (W7235985739) shows self-leadership losing its psychological payoff precisely where algorithmic control is tightest — the same shape as the previous digest's finding that peer and family support helped freelancers cope but changed nothing about platform pay, ranking or voice (W7224565098).\n\n**Advances**\n- W7241982949 adds a time axis the previous batch lacked. W7225175362 measured technostress as a steady state; the Spanish rollout study splits it by phase, showing an early honeymoon in which stressors correlate with *less* relational conflict, followed by delayed conflict and distrust — and it separates the targets (automation anxiety → peer friction; cybersecurity stress → distrust of the employer).\n- W7239349362 moves the platform literature from interpretive accounts to a testable mechanism with moderators, specifying which governance features do the damage (commodification, atomization) and when it is worst (impersonal interfaces, high algorithm dependence) — a quantitative follow-on to W7224565098's interview-based account.\n- *How managers keep their own judgment alive when the algorithm has already decided* (W7222769521) opens a side of this topic the previous digest never touched: not how workers absorb algorithmic authority, but how managers resist being hurried by it, with formal contestability and a deliberate slow lane as named practices.\n\n**Counterpoints**\n- The previous digest's dispositional story — AI rollouts empower the proactive and deflate everyone else (W7225175362) — gets a qualifier. W7235985739 finds that being self-directed is itself effortful, and that under strong algorithmic control the effort stops paying for itself. Proactivity is not a free resource; the environment decides whether it compounds or just depletes.\n- W7239349362's buffering result, in which friendlier, more human-seeming interfaces soften the damage, sits awkwardly against the previous digest's repeated finding that perceived warmth and informal support do nothing to change platform mechanics (W7224565098). Worth flagging as a disagreement to watch rather than a settled moderator.\n\n**New themes**\n- Contestability as a design variable: a formal, usable route to challenge an algorithmic recommendation (W7222769521) — distinct from earlier work on fairness perceptions, because it concerns procedure rather than belief.\n- Measurement timing as a managerial failure mode (W7241982949): early post-launch surveys may systematically flatter a rollout.",
+  "feature_pitch_raw": "**The pattern:** All four studies converge on the same unglamorous lever — not the model, the governance rules around it. *How managers keep their own judgment alive when the algorithm has already decided* (W7222769521) finds leaders need a formal way to contest and slow algorithmic recommendations; *Gig platforms that treat workers as interchangeable units erode their sense of being professionals* (W7239349362) shows the damage comes from commodified, isolating governance rather than automation itself; *\"Manage yourself\" is weaker advice when an algorithm is managing you* (W7235985739) shows self-direction stops paying off without real discretion; and *The tech rollout honeymoon* (W7241982949) shows organizations measure the fallout at the wrong moment and conclude it isn't there.\n\n**Why pitch this now:** EU rules on algorithmic management — including obligations around human review of automated decisions affecting workers — are landing in national law on roughly this timetable, and employers are being asked to document override and contestation procedures they have mostly never built.\n\n**Angle:** A reported feature on the override problem: who is actually allowed to say no to an automated recommendation at work, what the few organizations with formal contestation routes do differently, and why the honest measure of an AI rollout is taken a year in, not a month in. Written for managers, HR and operations leaders, with a second strand for employees who want to know whether their \"autonomy\" exists anywhere but the job description.\n\n**Potential headlines:**\n- The Rules Around the Algorithm Matter More Than the Algorithm\n- Your New System Looks Like a Success Because You Asked Too Soon\n- Can Anyone at Your Company Actually Overrule the Software?\n\n**Potential outlets:**\n- *MIT Sloan Management Review* — its core readership is executives designing AI governance, and the contestability-and-slow-lane practices in W7222769521 are exactly the kind of implementable mechanism it publishes.\n- *Wired* — strong on algorithmic management and the incoming European rules on human review; the override question is the practical heart of that regulation.\n- *WSJ Work & Careers* — the delayed-resentment finding is a concrete, reportable story about companies declaring technology rollouts a success on bad data.\n- *Vox* — covers the policy-meets-daily-work seam well, and the gap between \"you have autonomy\" and \"the system decides\" is a story its readers live rather than administer.",
+  "pitch_ideas_raw": "- **How managers keep their own judgment alive when the algorithm has already decided (Work ID W7222769521):** Audit whether your organization has any formal route to challenge an algorithmic recommendation — and whether managers ever use it — plus the case for a deliberate slow lane on high-stakes decisions, for a manager-audience column or an AI-governance explainer.\n- **Gig platforms that treat workers as interchangeable units erode their sense of being professionals (Work ID W7239349362):** It isn't automation that corrodes professional identity, it's governance that treats people as units of output and keeps them apart from each other — a design checklist for anyone running scheduling, dispatch or performance software, for an HR/operations explainer; a second version, on why gig workers say they feel like a number and what that does to how they see their careers, suits a work-psychology piece in a general-interest or women's/lifestyle outlet.\n- **\"Manage yourself\" is weaker advice when an algorithm is managing you (Work ID W7235985739):** Self-leadership training is the wrong fix for teams under tight system-driven metrics, because self-direction costs effort and only repays it when real discretion exists, for a manager-audience column; the reader-facing version — why constantly motivating yourself at work is genuinely exhausting when the job gives you no room to choose — fits a career-advice or work-wellbeing column.\n- **The tech rollout honeymoon: why silence in month one isn't acceptance (Work ID W7241982949):** Move your post-launch technology check-in to six to twelve months after go-live, and read the stressors separately — automation fear surfaces as peer conflict, surveillance and security worries as distrust of the employer, for a change-management or HR explainer, or a workplace news brief.",
+  "fact_check": {
+    "studies_reviewed": 4,
+    "verdicts_by_work": {
+      "W7222769521": "✅ Accurate",
+      "W7239349362": "⚠️ Minor issues",
+      "W7235985739": "✅ Accurate",
+      "W7241982949": "⚠️ Minor issues"
+    },
+    "summary": {
+      "total_issues": "5 (4 Minor, 1 Moderate, 0 Major)",
+      "entries_requiring_revision": "2",
+      "entries_cleared": "2"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — AI & the Future of Work — 2026-12-08\n**Checked:** 2026-12-08 | **Studies reviewed:** 4\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: How managers keep their own judgment alive when the algorithm has already decided\n**Work ID:** W7222769521 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 2: Gig platforms that treat workers as interchangeable units erode their sense of being professionals\n**Work ID:** W7239349362 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Causal claim from correlational survey** — Severity: Moderate\n\n- **As written:** \"the study suggests the depersonalizing framing — workers as units, workers kept apart — is what corrodes professional identity, not automation itself\"\n- **Abstract says:** \"commodified and atomized governance are positively associated with workplace depersonalization, which is in turn associated with lower professional identity among platform workers\"\n- **Problem:** The abstract reports associations from a three-wave survey, not causation, and it never contrasts governance framing with automation as a competing cause. This also contradicts the digest's own caveat that the design \"does not prove causal ordering\".\n- **Suggested fix:** \"Reword to: \"the study links the depersonalizing framing — workers as units, workers kept apart — to weaker professional identity; it does not test automation itself as an alternative explanation.\"\"\n\n**Issue B. Directional wording in findings summary** — Severity: Minor\n\n- **As written:** \"Both were associated with greater workplace depersonalization, which in turn predicted weaker professional identity.\"\n- **Abstract says:** \"commodified and atomized governance are positively associated with workplace depersonalization, which is in turn associated with lower professional identity\"\n- **Problem:** \"Predicted\" implies more than the association language the abstract uses.\n- **Suggested fix:** \"Use \"was in turn associated with weaker professional identity\".\"\n\n**Issue C. Extrapolation beyond studied setting** — Severity: Minor\n\n- **As written:** \"As algorithmic management spreads beyond gig platforms into logistics, retail and customer service, the design of the interface and the governance rules appear to shape whether workers still see themselves as skilled professionals.\"\n- **Abstract says:** \"The authors conducted a three-wave field survey of 328 workers in real platform governance settings.\"\n- **Problem:** Sample is platform workers only; the abstract makes no claims about logistics, retail or customer service, and \"shape\" is causal language for correlational data.\n- **Suggested fix:** \"Flag the extension explicitly, e.g. \"whether this generalizes to logistics, retail or customer service is untested, but within platform work interface design and governance rules were associated with professional identity.\"\"\n\n### Study 3: \"Manage yourself\" is weaker advice when an algorithm is managing you\n**Work ID:** W7235985739 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 4: The tech rollout honeymoon: why silence in month one isn't acceptance\n**Work ID:** W7241982949 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Invented timing prescription** — Severity: Minor\n\n- **As written:** \"Schedule your technology check-ins for six to twelve months after go-live, not six weeks.\"\n- **Abstract says:** \"two independent samples of public sector knowledge workers in Southern Spain at distinct phases of technology adoption: initial novelty (T0, n = 101) and post-implementation adaptation (T1, n = 119)\"\n- **Problem:** The abstract gives no interval between the novelty and adaptation phases, so the specific six-to-twelve-month advice is not derived from the study.\n- **Suggested fix:** \"Drop the specific months or attribute it as the writer's inference: \"wait until the adaptation phase rather than the novelty phase — the study doesn't specify an interval.\"\"\n\n**Issue B. Sector detail** — Severity: Minor\n\n- **As written:** \"one region, one sector (public education) in one country\"\n- **Abstract says:** \"public sector knowledge workers in Southern Spain... Safeguarding digital rights ensures social sustainability and human-centric work environments in public education\"\n- **Problem:** The abstract describes the sample only as public sector knowledge workers; public education appears only in the social implications, so the sector identification is an inference. Unverifiable from abstract only.\n- **Suggested fix:** \"Say \"public sector knowledge workers (the abstract points to public education)\" rather than stating the sector flatly.\"\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | How managers keep their own judgment alive when the algorithm has already decided | ✅ Accurate | Design, sample context and the four mechanisms all match the abstract; caveats correctly note the vignette component and unreported experimental Ns. |\n| 2 | Gig platforms that treat workers as interchangeable units erode their sense of being professionals | ⚠️ Minor issues | Sample, design and both moderators reported correctly, but the manager-facing angle converts an associational finding into a causal mechanism and adds an untested comparison with \"automation itself\". |\n| 3 | \"Manage yourself\" is weaker advice when an algorithm is managing you | ✅ Accurate | N, design, country, the competitive-mediation pattern and the algorithmic-control boundary condition all match; practical implications track the abstract closely. |\n| 4 | The tech rollout honeymoon: why silence in month one isn't acceptance | ⚠️ Minor issues | Samples, design, limitations and the dual horizontal/vertical conflict pathway are reported accurately; one prescriptive timing figure is not supported by the abstract. |\n\n**Total issues:** 5 (4 Minor, 1 Moderate, 0 Major)\n**Entries requiring revision:** 2\n**Entries cleared:** 2\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 4,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}

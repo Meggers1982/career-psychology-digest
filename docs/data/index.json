@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 47,
+  "run_count": 48,
   "topics": [
     "ai & the future of work",
     "career development & mobility",
@@ -18,6 +18,16 @@
     "workplace stress & burnout"
   ],
   "runs": [
+    {
+      "id": "career-psychology-digest-ai-the-future-of-work-2026-12-08",
+      "title": "Career Psychology Digest — AI & the Future of Work — 2026-12-08",
+      "topic": "ai & the future of work",
+      "run_date": "2026-12-08",
+      "study_count": 4,
+      "total_issues": "5 (4 Minor, 1 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 80
+    },
     {
       "id": "career-psychology-digest-entrepreneurship-2026-12-06",
       "title": "Career Psychology Digest — Entrepreneurship — 2026-12-06",
