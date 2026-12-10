@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 49,
+  "run_count": 50,
   "topics": [
     "ai & the future of work",
     "career development & mobility",
@@ -18,6 +18,16 @@
     "workplace stress & burnout"
   ],
   "runs": [
+    {
+      "id": "career-psychology-digest-wellbeing-work-life-balance-2026-12-10",
+      "title": "Career Psychology Digest — Wellbeing & Work-Life Balance — 2026-12-10",
+      "topic": "wellbeing & work-life balance",
+      "run_date": "2026-12-10",
+      "study_count": 10,
+      "total_issues": "14 (10 Minor, 4 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 89
+    },
     {
       "id": "career-psychology-digest-ai-the-future-of-work-2026-12-08",
       "title": "Career Psychology Digest — AI & the Future of Work — 2026-12-08",
