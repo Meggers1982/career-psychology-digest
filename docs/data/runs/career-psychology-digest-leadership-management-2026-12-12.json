@@ -1,0 +1,320 @@
+{
+  "id": "career-psychology-digest-leadership-management-2026-12-12",
+  "filename": "Career Psychology Digest — Leadership & Management — 2026-12-12.md",
+  "title": "Career Psychology Digest — Leadership & Management — 2026-12-12",
+  "run_date": "2026-12-12",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-13",
+  "window_to": "2026-12-12",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "10",
+  "articles_found": 25,
+  "screening": {
+    "found": 25,
+    "not_research": 0,
+    "no_abstract": 0,
+    "off_topic": 0,
+    "already_covered": 15,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 10
+  },
+  "focus": "Leadership & Management",
+  "topic": "leadership & management",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 6,
+  "studies": [
+    {
+      "number": 1,
+      "title": "The psychological safety mirage: when a team looks safe but nobody speaks up",
+      "paper_title": "The Emergence of Psychological Safety or its Mirage",
+      "journal": "Organization Science",
+      "published": "2026-11-13",
+      "work_id": "W7226008997",
+      "doi": "10.1287/orsc.2024.19549",
+      "source_id": "S206124708",
+      "the_study": "Researchers spent two years embedded with a matched pair of teams, collecting verbatim meeting transcripts and interviews to trace how psychological safety actually forms. Both teams initially displayed the surface markers of safety — leaders inviting input, friendly meetings — while members quietly kept avoiding interpersonal risk, a state the authors call a \"psychological safety mirage.\" The mirage persisted because external pressure on the leaders prompted self-protective behavior that quietly re-signaled risk, even as they kept asking for contributions. Only one team escaped, through a three-phase process: collectively naming the risk members faced, de-risking contributions by building members' skills so speaking up was demonstrably safe, and then enacting safety as everyone contributed.",
+      "why_it_matters": "It suggests the standard leadership advice — invite input, respond well — can produce the appearance of psychological safety without the substance, and that the real lever is reducing the concrete risk people face when they speak, not just the tone of the invitation.",
+      "story_angle_primary": "Managers can audit for the mirage: are people contributing substantively, or just agreeing pleasantly? The study points to testing whether your own pressure from above is leaking into self-protective behavior your team reads as a warning signal, and to building skill and competence as a route to safety rather than relying on encouragement alone.",
+      "story_angle_secondary": "For employees, the piece explains a familiar workplace experience: a boss who says \"all ideas welcome\" while everyone in the room knows better. It shows that silence is often a rational read of risk, not timidity.",
+      "caveats": "Grounded-theory case study of just two teams in one setting; qualitative and interpretive, so no effect sizes and limited generalizability. The three-phase de-risking model is derived from a single team's successful transition.",
+      "score": 73,
+      "band": "Strong",
+      "evidence_type": "qualitative",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 2,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "Design, duration, mechanism and three-phase model all match the abstract; caveats correctly flag the two-team grounded-theory basis.",
+      "tags": [
+        "hiring & selection",
+        "leadership & management",
+        "team dynamics & collaboration",
+        "workplace communication"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 2,
+      "title": "Bosses who secretly feel like frauds are more likely to lash out at staff",
+      "paper_title": "When leader workplace impostor thoughts spill over into abusive supervision: The roles of identity threat and moral identity internalization",
+      "journal": "Journal of Occupational and Organizational Psychology",
+      "published": "2026-11-16",
+      "work_id": "W7233955164",
+      "doi": "10.1111/joop.70170",
+      "source_id": "S87328381",
+      "the_study": "Two studies tested whether leaders' impostor thoughts — the belief that others overestimate their competence — feed abusive supervision. A scenario-based experiment (N=138) induced impostor thoughts and found they raised a sense of \"role-legitimacy identity threat,\" which in turn predicted intentions to behave abusively. A multi-wave, multi-source field study of 185 matched leader–subordinate dyads replicated the indirect path, and found the threat only translated into abuse among leaders low in internalized moral identity; for leaders high in moral identity the relationship reversed.",
+      "why_it_matters": "It reframes a common assumption that abusive bosses are arrogant or entitled — insecurity about deserving the role can produce the same behavior, which implies different interventions than ego-deflation.",
+      "story_angle_primary": "Newly promoted or stretched leaders are plausible risk cases: the study suggests organizations watch for defensiveness in people who have just stepped up, and that building legitimacy (clear mandate, support, skill-building) may matter more than resilience coaching. Moral identity appears to act as a brake worth reinforcing in leadership development.",
+      "story_angle_secondary": "For employees on the receiving end of a snapping manager, this hints the behavior may say more about the boss's own insecurity about belonging in the job than about the employee's work.",
+      "caveats": "Study 1 uses hypothetical scenarios and abusive *intentions* rather than real behavior, with a modest sample; the field study is correlational despite multi-wave, multi-source design, so causality is not established. Single-context field sample.",
+      "score": 76,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": 138,
+      "journal_tier": "core",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Study details and the moral-identity reversal are reported correctly; headline is slightly more causal/behavioral than the evidence, and the \"single-context\" caveat isn't verifiable from the abstract.",
+      "tags": [
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 3,
+      "title": "When staff think the boss has been treated unfairly, they'll bend the rules for them",
+      "paper_title": "Standing up for the leader: Unethical pro‐leader behavior as a response to perceived leader‐experienced unfairness",
+      "journal": "Applied Psychology",
+      "published": "2026-11-17",
+      "work_id": "W7235102992",
+      "doi": "10.1111/apps.70153",
+      "source_id": "S47864991",
+      "the_study": "Across two experiments and a three-wave field study, researchers examined unethical pro-leader behavior — rule-breaking done to benefit one's manager. Employees who perceived that their leader had been treated unfairly by the organization felt anger on the leader's behalf, and that anger predicted willingness to act unethically to defend or advantage the leader. Moral identity strengthened the link between perceived unfairness and anger; its hypothesized role in restraining the anger-to-misconduct step was only marginal in one study and absent in the other.",
+      "why_it_matters": "It identifies an overlooked compliance risk: solidarity with a mistreated manager, not personal gain, can be the trigger for misconduct — and employees with strong moral identities may be more, not less, susceptible to the initial outrage.",
+      "story_angle_primary": "Senior leaders should recognize that how they treat a middle manager is visible to that manager's whole team, and perceived injustice to one person can spill into rule-bending by many. Visible, explained processes around demotions, pay decisions and discipline may matter as much for ethics as for morale.",
+      "story_angle_secondary": "The finding illuminates a workplace loyalty dynamic most people recognize: wanting to \"stand up for\" a boss who has been shafted — and how that impulse can quietly cross a line.",
+      "caveats": "Experiments rely on scenario-based manipulations rather than real decisions; the field component is a self-report survey design, and the moderation findings were inconsistent across studies. Unethical behavior is largely measured as intentions or self-report.",
+      "score": 76,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "core",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Mechanism and the inconsistent moderation are reported faithfully; two caveat details (scenario manipulations, self-report field survey) go beyond what the abstract states.",
+      "tags": [
+        "leadership & management"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 4,
+      "title": "Servant leaders help careers less by mentoring than by making work feel meaningful",
+      "paper_title": "Creating meaning at work or providing career support? How servant leaders enhance followers’ vocational outcomes",
+      "journal": "Human Relations",
+      "published": "2026-11-20",
+      "work_id": "W7237070516",
+      "doi": "10.1177/00187267261499126",
+      "source_id": "S61446109",
+      "the_study": "Three studies plus an internal meta-analysis pitted two explanations against each other for how servant leaders affect followers' careers: career support, or helping followers find meaning at work. A critical-incident study found only the meaning pathway; a four-wave longitudinal study supported both; a third field study again supported only meaning, and most strongly for followers with low work volition — those who feel they have fewer choices about their work. Pooled across studies, both pathways mattered, but meaning was significantly the stronger route to thriving, career satisfaction and reduced job searching.",
+      "why_it_matters": "Organizations often operationalize good leadership as career sponsorship and development conversations; this suggests the bigger retention and thriving payoff comes from helping people connect to the purpose of their work.",
+      "story_angle_primary": "Managers can test whether their one-on-ones are mostly logistics and career planning, and whether they ever address why the work matters — especially with staff who have least labor-market choice, where the meaning effect was strongest.",
+      "story_angle_secondary": "For people deciding whether to stay in a job, the research suggests that the manager who helps you see the point of your work may do more for your career satisfaction than the one who promises to open doors.",
+      "caveats": "All three studies rely on followers' self-reported perceptions of leadership and outcomes, raising common-method concerns; the internal meta-analysis aggregates the authors' own studies only. Designs are largely correlational despite the four-wave component.",
+      "score": 82,
+      "band": "Strong",
+      "evidence_type": "meta-analysis",
+      "sample_size": null,
+      "journal_tier": "A",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 5,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Study-by-study pattern and the meta-analytic comparison are accurate; the direction on job search and the common-method caveat go a step beyond the abstract.",
+      "tags": [
+        "career development & mobility",
+        "leadership & management",
+        "motivation & engagement"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 5,
+      "title": "Servant leadership lifts public-sector motivation — but the boost fades within weeks",
+      "paper_title": "Top-down or inside-out? A cross-lagged analysis of the temporal dynamics between servant leadership and public service motivation",
+      "journal": "Journal of Managerial Psychology",
+      "published": "2026-12-04",
+      "work_id": "W7242498018",
+      "doi": "10.1108/jmp-07-2025-0710",
+      "source_id": "S53726244",
+      "the_study": "Researchers ran a four-wave longitudinal survey of 389 Chinese civil servants, using a random-intercept cross-lagged panel model to separate within-person change from stable personality differences. When employees perceived more servant leadership from their supervisor than was usual for them, their public service motivation was higher than usual two weeks later — but the reverse path did not hold, so motivated employees did not subsequently perceive more servant leadership. Crucially, the within-person motivation gains did not sustain themselves; lasting differences in motivation were between-person and stable.",
+      "why_it_matters": "It suggests leadership effects on motivation are real but perishable, arguing against treating leadership development as a one-off training event and for continuous supervisory practice.",
+      "story_angle_primary": "For managers and HR, the practical implication is dosage: motivational benefits appear to decay without repeated leader behavior, so the question to ask is whether supportive leadership is a routine or an occasional campaign.",
+      "story_angle_secondary": "The study offers a realistic picture of workplace inspiration: a good stretch with a supportive boss genuinely raises how much you care about the work, but it is not a permanent upgrade to your character.",
+      "caveats": "Single country and sector (Chinese civil servants), all measures self-reported from the same respondents, and short two-week lags mean longer-term dynamics are unknown. Perceived rather than observed leadership behavior.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample, design, asymmetric cross-lagged path and non-persistence are all reported correctly; headline verb is slightly more causal than a within-person survey supports.",
+      "tags": [
+        "leadership & management",
+        "motivation & engagement"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 6,
+      "title": "When the boss never stops criticizing: how 45 government employees learned to survive",
+      "paper_title": "Employees' coping strategies with highly critical managers: a critical realist qualitative study in a high power-distance public sector",
+      "journal": "Personnel Review",
+      "published": "2026-11-13",
+      "work_id": "W7226003791",
+      "doi": "10.1108/pr-08-2025-0919",
+      "source_id": "S139232146",
+      "the_study": "Researchers interviewed 45 employees across 11 Iranian public ministries about how they cope with \"highly critical managerial behavior\" — persistent criticism and micromanagement that the study describes as culturally normalized in that setting. Using a critical realist case design and thematic analysis, they traced not just which coping strategies people used but what organizational conditions produced each one. Where hierarchy was tight and speaking up felt unsafe, employees withdrew and distanced themselves; where paper trails and documented standards let them defend their work, they engaged in problem-focused coping; where formal complaint channels felt risky, they leaned on peers and family for emotional support instead. Gender cut across all three patterns.",
+      "why_it_matters": "It reframes coping with a harsh manager as a product of organizational design rather than individual resilience: whether employees push back constructively or quietly disengage depends on whether the system gives them a defensible record and a safe channel.",
+      "story_angle_primary": "Managers and HR leaders can read the pattern as a diagnostic: if your people respond to criticism by going quiet rather than by presenting evidence, the problem may be missing documentation norms and unsafe escalation routes, not thin skin. Note this is qualitative work in one national public sector, so treat it as a set of hypotheses to test in your own organization — for example, by auditing whether employees believe a formal complaint would be career-safe.",
+      "story_angle_secondary": "The study puts language to something many people recognize: venting to a spouse or a trusted colleague isn't weakness, it's what workers fall back on when the official channels look dangerous. It also shows why identical bad-boss behavior produces very different employee responses in different workplaces.",
+      "caveats": "Qualitative interviews with a single national public sector (Iran) in a high power-distance, bureaucratic context; findings are interpretive and not generalizable to other countries or private-sector firms; self-reported accounts only, with no manager-side or performance data; gender differences described but not systematically quantified.",
+      "score": 58,
+      "band": "Background",
+      "evidence_type": "cross-sectional self-report",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 1,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "Sample, setting, method and the three context–mechanism–outcome patterns match the abstract, and the qualitative/one-country limits are clearly caveated.",
+      "tags": [
+        "hiring & selection",
+        "leadership & management",
+        "workplace communication"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7226008997",
+      "journal": "Organization Science",
+      "date": "2026-11-13",
+      "doi": "10.1287/orsc.2024.19549"
+    },
+    {
+      "work_id": "W7233955164",
+      "journal": "Journal of Occupational and Organizational Psychology",
+      "date": "2026-11-16",
+      "doi": "10.1111/joop.70170"
+    },
+    {
+      "work_id": "W7235102992",
+      "journal": "Applied Psychology",
+      "date": "2026-11-17",
+      "doi": "10.1111/apps.70153"
+    },
+    {
+      "work_id": "W7237070516",
+      "journal": "Human Relations",
+      "date": "2026-11-20",
+      "doi": "10.1177/00187267261499126"
+    },
+    {
+      "work_id": "W7242498018",
+      "journal": "Journal of Managerial Psychology",
+      "date": "2026-12-04",
+      "doi": "10.1108/jmp-07-2025-0710"
+    },
+    {
+      "work_id": "W7226003791",
+      "journal": "Personnel Review",
+      "date": "2026-11-13",
+      "doi": "10.1108/pr-08-2025-0919"
+    }
+  ],
+  "trends_raw": "**Convergent findings**\n- Psychological safety keeps failing its own tests, now from a second direction. Last run's \"The business case for psychological safety rests on shakier evidence than you think\" (W7224176243) found that 82% of coded entries measured leader behavior through the same followers who rated their own safety. \"The psychological safety mirage: when a team looks safe but nobody speaks up\" (W7226008997) supplies the field mechanism behind that measurement problem: teams can display every surface marker of safety — invitations to speak, friendly meetings — while members still avoid interpersonal risk. The audit said the evidence cannot show the chain works; the ethnography shows the chain visibly breaking.\n- The \"be warmer\" prescription keeps underdelivering. The previous digest found communal feedback framing closed a gender gap by raising men's distress (W7225268086); this digest finds that leaders can invite input without producing safety (W7226008997) and that servant leadership's motivational boost decays within two weeks (W7242498018). Tone is repeatedly a weaker lever than practitioners assume.\n\n**Advances**\n- Design rigor is catching up with last run's critique. Where W7224176243 complained that no observational study used a design-based identification strategy, this batch includes a random-intercept cross-lagged panel model separating within-person change from stable traits (W7242498018) and a multi-wave, multi-source leader–subordinate dyad study (W7233955164). The RI-CLPM result is exactly the kind of finding the old designs would have missed: the effect is real, directional and perishable.\n- From \"safety as climate\" to \"safety as risk reduction.\" W7226008997 advances past the invite-and-respond model with a three-phase route — naming the risk, de-risking contributions by building members' skills, then enacting safety — which reframes the construct as something built by changing the actual cost of speaking, not the mood of the room.\n\n**Counterpoints**\n- Supportive leadership is not a durable fix. Topic-level treatment of servant leadership as the protective default is qualified twice here: \"Servant leaders help careers less by mentoring than by making work feel meaningful\" (W7237070516) finds career sponsorship is the weaker of the two pathways, and \"Servant leadership lifts public-sector motivation — but the boost fades within weeks\" (W7242498018) finds the gain does not sustain itself.\n- Moral identity is not a reliable brake. \"Bosses who secretly feel like frauds are more likely to lash out at staff\" (W7233955164) finds moral identity protective — the threat-to-abuse path held only for leaders low in it. \"When staff think the boss has been treated unfairly, they'll bend the rules for them\" (W7235102992) finds the opposite face: moral identity *strengthened* the link from perceived unfairness to anger, while its restraining role was marginal or absent. The same individual difference cuts both ways depending on whose misconduct is in question.\n\n**New themes**\n- Leader insecurity as a cause of bad leadership (W7233955164), rather than arrogance or entitlement — new to this stream.\n- Misconduct motivated by loyalty rather than self-interest (W7235102992) — unethical pro-leader behavior has not appeared in prior digests.\n- Coping with a harsh boss as a property of organizational design (W7226003791), with non-Western public-sector qualitative fieldwork, broadens a topic stream that has leaned on Western survey samples.",
+  "feature_pitch_raw": "**The pattern:** Three of these studies show the manager acting as a conduit rather than a source — in \"The psychological safety mirage\" (W7226008997) external pressure on leaders produced self-protective behavior their teams read as a warning signal even as the leaders kept asking for input; in \"Bosses who secretly feel like frauds are more likely to lash out at staff\" (W7233955164) threat to a leader's sense of role legitimacy predicted abusive supervision; and in \"When staff think the boss has been treated unfairly, they'll bend the rules for them\" (W7235102992) employees who saw their manager mistreated by the organization got angry on their behalf and were readier to break rules for them. \"When the boss never stops criticizing\" (W7226003791) completes the picture from below, finding that whether employees push back with evidence or quietly withdraw depends on documentation norms and safe escalation routes, not on individual resilience.\n\n**Why pitch this now:** Organizations have spent three years flattening hierarchies, widening spans of control and cutting middle-management layers while still holding those managers responsible for team climate — these studies say the squeeze does not stop at the manager, it reappears as team silence, snapping and loyalty-driven rule-bending.\n\n**Angle:** A reported feature on the manager as a pressure-transmission device: what actually happens downstream when a boss is overloaded, newly promoted without a mandate, or visibly treated badly by their own employer — and why the fix lives in organizational architecture (legitimacy, documentation, escalation channels, skill-building) rather than in manager soft-skills training. Primary audience is senior leaders and HR; a general-interest version writes itself for anyone who has watched a decent boss curdle under pressure.\n\n**Potential headlines:**\n- What happens to your boss shows up in how your team behaves\n- The dangerous manager isn't the arrogant one — it's the one who thinks they don't belong there\n- Your workplace is squeezing your manager, and you're the one absorbing it\n\n**Potential outlets:**\n- *Harvard Business Review* — its senior-leader readership owns the decisions (promotion without mandate, demotions, span-of-control cuts) that these studies identify as the upstream cause.\n- *Business Insider* — has been tracking the flattening of middle management closely and needs the downstream consequence story, with research attached.\n- *Fortune* — its leadership and Success coverage runs squarely on the overloaded-middle-manager beat and would take the legitimacy-and-support framing.\n- *The Atlantic* — the loyalty finding (employees bending rules for a boss they think was shafted) is a genuinely human story about where workplace allegiance goes when institutions lose it.",
+  "pitch_ideas_raw": "- **The psychological safety mirage: when a team looks safe but nobody speaks up (Work ID W7226008997):** The audit question for managers — are people contributing substance or just agreeing pleasantly — plus the three-phase alternative that treats safety as risk reduction and skill-building rather than encouragement, for a manager-audience column or an evidence-based management feature.\n- **Bosses who secretly feel like frauds are more likely to lash out at staff (Work ID W7233955164):** The counterintuitive turn on impostor syndrome — usually framed as a private suffering, here it predicts abusive intentions toward staff, with newly promoted leaders as the plausible risk case, for a work-psychology explainer in a general-interest or women's/lifestyle outlet (flagging that Study 1 measured intentions in scenarios).\n- **When staff think the boss has been treated unfairly, they'll bend the rules for them (Work ID W7235102992):** A compliance and ethics-risk explainer — how you handle one manager's demotion or pay decision is watched by their whole team, and solidarity, not greed, can be the trigger for rule-breaking, for an HR/compliance explainer or a senior-leader column.\n- **Servant leaders help careers less by mentoring than by making work feel meaningful (Work ID W7237070516):** A one-on-one redesign piece — the retention and thriving payoff came more from helping people see why the work matters than from career sponsorship, and the effect was strongest for staff with the fewest job options, for a manager-audience column or a career-advice column on choosing a boss.\n- **Servant leadership lifts public-sector motivation — but the boost fades within weeks (Work ID W7242498018):** The dosage story — good leadership behaves like a perishable input, not a one-off training event, so the question for L&D is whether support is a routine or a campaign, for an HR/L&D explainer or a workplace news brief.\n- **When the boss never stops criticizing: how 45 government employees learned to survive (Work ID W7226003791):** Coping as organizational design, not personal grit — if staff go quiet instead of presenting evidence, the missing pieces are documentation norms and a complaint route that feels career-safe, plus the validation that venting to a partner is what workers do when official channels look dangerous, for a work-psychology explainer in a general-interest or women's/lifestyle outlet (noting it is qualitative, one national public sector).",
+  "fact_check": {
+    "studies_reviewed": 6,
+    "verdicts_by_work": {
+      "W7226008997": "✅ Accurate",
+      "W7233955164": "⚠️ Minor issues",
+      "W7235102992": "⚠️ Minor issues",
+      "W7237070516": "⚠️ Minor issues",
+      "W7242498018": "⚠️ Minor issues",
+      "W7226003791": "✅ Accurate"
+    },
+    "summary": {
+      "total_issues": "6 (6 Minor, 0 Moderate, 0 Major)",
+      "entries_requiring_revision": "4",
+      "entries_cleared": "2"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — Leadership & Management — 2026-12-12\n**Checked:** 2026-12-12 | **Studies reviewed:** 6\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: The psychological safety mirage: when a team looks safe but nobody speaks up\n**Work ID:** W7226008997 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 2: Bosses who secretly feel like frauds are more likely to lash out at staff\n**Work ID:** W7233955164 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Headline implies real abusive behavior across both studies** — Severity: Minor\n\n- **As written:** \"Bosses who secretly feel like frauds are more likely to lash out at staff\"\n- **Abstract says:** \"Study 1 showed that experimentally induced leader impostor thoughts increased identity threat, which in turn was positively associated with abusive supervision intentions. Study 2 supported a positive indirect association between leader impostor thoughts and abusive supervision through identity threat.\"\n- **Problem:** Study 1 measured abusive supervision *intentions* in a scenario task and Study 2 is an association in a field survey; \"are more likely to lash out\" reads as an established behavioral causal claim. The body and caveats do soften this, but the headline alone overstates.\n- **Suggested fix:** \"Soften to something like \"Bosses who secretly feel like frauds report more abusive impulses toward staff\" or \"...are linked to harsher supervision\".\"\n\n**Issue B. Unverifiable context claim in caveats** — Severity: Minor\n\n- **As written:** \"Single-context field sample.\"\n- **Abstract says:** \"a multi-wave, multi-source field study with 185 matched leader–subordinate dyads\"\n- **Problem:** The abstract gives no country, industry or organizational context for the field study, so the claim that it is a single context cannot be checked.\n- **Suggested fix:** \"Drop the claim or mark it as unverifiable from the abstract (\"sample context not specified in the abstract\").\"\n\n### Study 3: When staff think the boss has been treated unfairly, they'll bend the rules for them\n**Work ID:** W7235102992 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Method details not in the abstract** — Severity: Minor\n\n- **As written:** \"Experiments rely on scenario-based manipulations rather than real decisions; the field component is a self-report survey design\"\n- **Abstract says:** \"Across two experiments and a three-wave field study, perceived leader‐experienced unfairness elicited subordinate anger, which in turn was associated with UPLB.\"\n- **Problem:** The abstract does not describe the experimental manipulations as scenario-based, nor does it specify that the field study used self-report measures; these are plausible but unverifiable from the abstract.\n- **Suggested fix:** \"Rephrase as \"method details not specified in the abstract\" or confirm against the full text before asserting.\"\n\n### Study 4: Servant leaders help careers less by mentoring than by making work feel meaningful\n**Work ID:** W7237070516 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Direction of the job-search outcome inferred** — Severity: Minor\n\n- **As written:** \"meaning was significantly the stronger route to thriving, career satisfaction and reduced job searching\"\n- **Abstract says:** \"examining their competing effects on followers’ thriving at work, career satisfaction, and job search behaviors... An internal meta-analysis confirmed that both pathways carry a positive indirect effect in aggregate, but that the pathway through meaning at work is significantly stronger.\"\n- **Problem:** The abstract names job search behaviors as an outcome and reports \"positive indirect effect\" in aggregate without specifying the sign for job search; \"reduced job searching\" (and the \"retention payoff\" framing in Why it matters) is an inference.\n- **Suggested fix:** \"Say \"thriving, career satisfaction and job search behaviour\" without asserting the direction, or verify the sign in the full text.\"\n\n**Issue B. Common-method caveat not verifiable from abstract** — Severity: Minor\n\n- **As written:** \"All three studies rely on followers' self-reported perceptions of leadership and outcomes, raising common-method concerns\"\n- **Abstract says:** \"Using the critical incident method (Study 1)... In a four-wave study (Study 2)... A field study (Study 3)...\"\n- **Problem:** The abstract does not state the source of measures in any of the three studies, so the blanket self-report characterization cannot be confirmed.\n- **Suggested fix:** \"Flag as \"measurement sources not specified in the abstract\" or check the full text.\"\n\n### Study 5: Servant leadership lifts public-sector motivation — but the boost fades within weeks\n**Work ID:** W7242498018 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Causal verb in headline** — Severity: Minor\n\n- **As written:** \"Servant leadership lifts public-sector motivation — but the boost fades within weeks\"\n- **Abstract says:** \"Within persons, when employees perceived more servant leadership than usual, their PSM was higher than usual two weeks later; PSM did not predict later perceptions of servant leadership... Within-person gains in PSM did not persist on their own\"\n- **Problem:** This is a four-wave self-report panel with no manipulation; \"lifts\" asserts causation, and the abstract refers to *perceived* servant leadership rather than leader behavior as such.\n- **Suggested fix:** \"Use \"predicts\" or \"precedes\" and keep \"perceived\" in the headline, e.g. \"Perceived servant leadership precedes a motivation bump — that doesn't last\".\"\n\n### Study 6: When the boss never stops criticizing: how 45 government employees learned to survive\n**Work ID:** W7226003791 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | The psychological safety mirage: when a team looks safe but nobody speaks up | ✅ Accurate | Design, duration, mechanism and three-phase model all match the abstract; caveats correctly flag the two-team grounded-theory basis. |\n| 2 | Bosses who secretly feel like frauds are more likely to lash out at staff | ⚠️ Minor issues | Study details and the moral-identity reversal are reported correctly; headline is slightly more causal/behavioral than the evidence, and the \"single-context\" caveat isn't verifiable from the abstract. |\n| 3 | When staff think the boss has been treated unfairly, they'll bend the rules for them | ⚠️ Minor issues | Mechanism and the inconsistent moderation are reported faithfully; two caveat details (scenario manipulations, self-report field survey) go beyond what the abstract states. |\n| 4 | Servant leaders help careers less by mentoring than by making work feel meaningful | ⚠️ Minor issues | Study-by-study pattern and the meta-analytic comparison are accurate; the direction on job search and the common-method caveat go a step beyond the abstract. |\n| 5 | Servant leadership lifts public-sector motivation — but the boost fades within weeks | ⚠️ Minor issues | Sample, design, asymmetric cross-lagged path and non-persistence are all reported correctly; headline verb is slightly more causal than a within-person survey supports. |\n| 6 | When the boss never stops criticizing: how 45 government employees learned to survive | ✅ Accurate | Sample, setting, method and the three context–mechanism–outcome patterns match the abstract, and the qualitative/one-country limits are clearly caveated. |\n\n**Total issues:** 6 (6 Minor, 0 Moderate, 0 Major)\n**Entries requiring revision:** 4\n**Entries cleared:** 2\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 6,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}
