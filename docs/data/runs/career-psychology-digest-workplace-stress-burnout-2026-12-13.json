@@ -1,0 +1,369 @@
+{
+  "id": "career-psychology-digest-workplace-stress-burnout-2026-12-13",
+  "filename": "Career Psychology Digest — Workplace Stress & Burnout — 2026-12-13.md",
+  "title": "Career Psychology Digest — Workplace Stress & Burnout — 2026-12-13",
+  "run_date": "2026-12-13",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-14",
+  "window_to": "2026-12-13",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "11",
+  "articles_found": 28,
+  "screening": {
+    "found": 28,
+    "not_research": 1,
+    "no_abstract": 2,
+    "off_topic": 0,
+    "already_covered": 14,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 11
+  },
+  "focus": "Workplace Stress & Burnout",
+  "topic": "workplace stress & burnout",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 7,
+  "studies": [
+    {
+      "number": 1,
+      "title": "Sixty years of evidence: fixing the job beats fixing the worker — but only if you actually implement it",
+      "paper_title": "Organizational-Level Occupational Health Interventions: A Systematic Review Using the Content-Context-Process-Outcome Framework",
+      "journal": "Journal of Management",
+      "published": "2026-12-09",
+      "work_id": "W7249968477",
+      "doi": "10.1177/01492063261505776",
+      "source_id": "S122767448",
+      "the_study": "Researchers systematically reviewed 291 articles spanning 60 years of organizational-level occupational health interventions (OOHIs) — changes to the work itself, such as workload, autonomy or scheduling, rather than individual stress-management training — targeting 10 common work stressors. They used a Content-Context-Process-Outcome framework to ask not only whether these interventions work but why and when. Overall the interventions improved health and well-being, with employees' perceived improvement in the specific working condition targeted acting as the main mechanism, and gains in social support, group cohesion and organizational health climate emerging as unintended secondary benefits. Effectiveness depended heavily on implementation: participation levels and fidelity, pre-intervention job demands and resources, and employees' readiness for change.",
+      "why_it_matters": "Most corporate wellness spending goes to individual-level fixes such as apps and resilience training, while this synthesis shows that redesigning the work itself reliably improves well-being — and that most failures are implementation failures, not flawed ideas.",
+      "story_angle_primary": "Before writing off a well-being initiative as ineffective, managers should check whether it was actually implemented — participation rates and fidelity were key boundary conditions. The review also suggests measuring whether employees perceive the targeted working condition to have changed, since that perception is the mechanism through which benefits flow.",
+      "story_angle_secondary": "For employees, the message is that burnout is not just a personal resilience problem: six decades of studies show that changing workload, scheduling and job resources moves the needle on health, and that such changes also tend to improve team cohesion and support as a side effect.",
+      "caveats": "A systematic review rather than a quantitative meta-analysis, so effect sizes are not pooled into a single estimate; the primary studies vary widely in design and quality, and some proposed mechanisms (the non-targeted mediators) are described by the authors as preliminary.",
+      "score": 87,
+      "band": "Strong",
+      "evidence_type": "meta-analysis",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 5,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Core review facts (291 articles, 60 years, 10 stressors, CCPO framework, mediators) are accurate. The \"most failures are implementation failures\" claim and the comparative \"beats fixing the worker\" framing go beyond the abstract; one boundary condition (intervention content) is dropped.",
+      "tags": [
+        "compensation",
+        "leadership & management",
+        "motivation & engagement",
+        "wellbeing & work-life balance",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 2,
+      "title": "The most energetic employees burn out too — especially under a low-energy boss",
+      "paper_title": "When extra isn’t extra good: unravelling the complex impact of employee and leader vigour on emotional exhaustion and organisational commitment",
+      "journal": "Work & Stress",
+      "published": "2026-11-18",
+      "work_id": "W7236785071",
+      "doi": "10.1080/02678373.2026.2765832",
+      "source_id": "S141527467",
+      "the_study": "Using a three-wave survey of 752 human services employees nested within 117 leaders, researchers tested whether the benefits of employee vigor — feeling energetic and resilient at work — level off or reverse at very high levels. They found diminishing returns: beyond a point, more vigor no longer reduced emotional exhaustion or increased affective commitment to the organization. Crucially, when the leader's own vigor was low, highly vigorous employees reported more exhaustion, which in turn eroded their commitment.",
+      "why_it_matters": "It challenges the assumption that energy and enthusiasm at work are unambiguously good, and suggests that a depleted manager can turn an organization's most energized people into its most exhausted ones.",
+      "story_angle_primary": "Managers who notice their most energetic team members flagging should look at the context around them: this study suggests that high personal energy becomes depleting when the leadership environment doesn't supply the resources or recovery space to sustain it. Worth asking whether your own energy level is setting a ceiling on what your team can sustainably invest.",
+      "story_angle_secondary": "For people who pride themselves on running hot at work, the finding offers a counterintuitive caution — the extra effort past a certain point buys you nothing in satisfaction or attachment to your employer, and may cost you in exhaustion.",
+      "caveats": "Self-reported vigor and exhaustion raise common-method concerns despite the three-wave design and cross-level structure; one sector (human services) in a single setting; the curvilinear and moderated effects are statistical interactions that can be sensitive to model specification.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "longitudinal",
+      "sample_size": 117,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Design, sample (752 employees, 117 leaders, three waves) and the curvilinear/moderated findings match the abstract. Two small wording slips: \"satisfaction\" was not an outcome, and the \"single setting\" caveat is not stated in the abstract.",
+      "tags": [
+        "compensation",
+        "leadership & management",
+        "motivation & engagement",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 3,
+      "title": "Being the bridge between two tight-knit teams is a stress trap — unless you actively mediate",
+      "paper_title": "Structure-Behavior Fit: Simmelian Brokerage, Mediation Brokerage Behavior, and Stress in Contexts of High Task Complexity",
+      "journal": "Organization Studies",
+      "published": "2026-12-04",
+      "work_id": "W7243060466",
+      "doi": "10.1177/01708406261511701",
+      "source_id": "S28882882",
+      "the_study": "Across three studies — a longitudinal survey of medical workers in a hospital department during the pandemic, plus two lab experiments with complex tasks — researchers examined the stress costs of \"Simmelian brokerage\": spanning two or more otherwise unconnected cohesive groups. Compared with people whose networks sat inside one clique or none, brokers between cliques showed larger increases in stress when task complexity was high. Those who actively engaged in mediation brokerage behavior — acting as a skilled intermediary between disconnected parties — showed less of that stress increase.",
+      "why_it_matters": "Organizations often prize and reward the people who connect siloed groups, but this suggests that structural position alone is a liability under complex work; it is the behavior of actively mediating, not merely sitting in the gap, that protects people.",
+      "story_angle_primary": "If your org chart or project structure puts someone at the junction of two tightly knit groups, treat that as a stress exposure, not just a career asset — and consider whether that person has the mandate and skills to mediate rather than just relay. Note that the strongest evidence comes from one hospital department under pandemic conditions, with lab tasks supplementing it.",
+      "story_angle_secondary": "Many people recognize the exhaustion of being the one person who talks to both sides — this research puts a name to it and suggests the fix is leaning into the go-between role rather than passively absorbing both groups' demands.",
+      "caveats": "The field evidence is a single hospital department during the COVID-19 pandemic, an unusually high-stress period; the two supporting studies are lab experiments with complex tasks, which show what can happen rather than what will happen at work; sample sizes are not reported in the abstract.",
+      "score": 82,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "A",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 5
+      },
+      "verdict": "✅ Accurate",
+      "verdict_notes": "Three-study design, comparison group, task-complexity boundary condition and the mediation-brokerage buffering effect all match the abstract; caveats correctly note the single hospital department and missing sample sizes.",
+      "tags": [
+        "team dynamics & collaboration",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 4,
+      "title": "\"Good stress\" isn't so good day to day — and bad moods make your workload worse",
+      "paper_title": "Continuous-time mega-analyses of short-term reciprocal relationships between job stressors and affect.",
+      "journal": "Journal of Applied Psychology",
+      "published": "2026-12-03",
+      "work_id": "W7242522082",
+      "doi": "10.1037/apl0001448",
+      "source_id": "S166002381",
+      "the_study": "Researchers pooled raw data and correlation matrices from 11 to 24 daily diary studies of German-speaking employees (total N ranging from 1,777 to 3,264) into a continuous-time \"mega-analysis\" of short-term relationships between job stressors and affect. Challenge stressors (such as demanding but rewarding tasks) and hindrance stressors (such as red tape) both increased unpleasant affect and reduced pleasant affect in the short run — the supposedly motivating \"challenge\" category offered little short-term advantage. Effects ran in both directions and were roughly equal in strength: how employees felt predicted the stressors they subsequently reported about as strongly as stressors predicted feelings, with reciprocal effects peaking at lags of roughly 1.5 to 1.8 days in fixed-intercept models.",
+      "why_it_matters": "The widely used managerial distinction between energizing \"challenge\" demands and draining \"hindrance\" demands may not hold on a day-to-day timescale, and the stressor–mood relationship appears to be a loop rather than a one-way street.",
+      "story_angle_primary": "Managers who justify heavy workloads as motivating \"challenge\" demands should know that, in daily data, challenge stressors depressed mood much like hindrance stressors did. The roughly 1.5-day lag also suggests that today's pressures land emotionally a day or two later, which complicates same-day pulse surveys.",
+      "story_angle_secondary": "The reciprocal finding reframes a familiar experience: a bad mood doesn't just follow a rough day at work, it also seems to shape how heavy the next day's work feels — which is why stress can snowball across a week.",
+      "caveats": "All diary data are self-report from the same person, so stressor and affect measures share a source; samples are German-speaking employees, limiting cultural generalization; significant effects appeared primarily in fixed-intercept models, and the authors note trait-like stable differences may drive part of the pattern; aggregating heterogeneous primary studies carries its own assumptions.",
+      "score": 80,
+      "band": "Strong",
+      "evidence_type": "experience sampling",
+      "sample_size": null,
+      "journal_tier": "A*",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 5,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Method (continuous-time mega-analysis), k = 11–24, N = 1,777–3,264, German-speaking samples, equal-strength reciprocal effects and 1.51–1.79-day fixed-intercept peaks are all reported correctly. One hedge from the abstract (\"in most cases\") is dropped.",
+      "tags": [
+        "leadership & management",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 5,
+      "title": "A boss's small rudeness can license big misbehavior — and loyal employees are the most susceptible",
+      "paper_title": "The roles of moral disengagement and supervisor-subordinate guanxi in linking observed supervisor workplace incivility to unethical behaviour",
+      "journal": "European Journal of Work and Organizational Psychology",
+      "published": "2026-11-26",
+      "work_id": "W7240072062",
+      "doi": "10.1080/1359432x.2026.2766371",
+      "source_id": "S187270080",
+      "the_study": "Combining an experience-sampling study of daily observations with a multisource, time-lagged field study, researchers tested whether watching a supervisor be mildly uncivil — low-intensity, ambiguous-intent slights — pushes employees toward morally disengaged thinking and then into broader unethical behavior. Observed supervisor incivility predicted moral disengagement, which in turn predicted supervisor-rated unethical behavior. The moderator was counterintuitive: the link was significant only among employees with high-quality personal ties to the supervisor (supervisor–subordinate guanxi) and nonsignificant among those with weak ties.",
+      "why_it_matters": "It suggests that minor managerial rudeness doesn't stay minor — it can spread into unrelated forms of misconduct — and that the employees closest to a leader are the ones most likely to rationalize and copy it.",
+      "story_angle_primary": "Leaders who think a curt email or a dismissive interruption is a small thing should consider the downstream ethical signal, particularly for the people in their inner circle. The practical test: whether close-knit, high-trust manager–employee relationships in your organization amplify rather than check questionable behavior.",
+      "story_angle_secondary": "For employees, the study offers a self-check — the closer you are to a manager, the easier it is to explain away their bad behavior, and the more likely that rationalization bleeds into your own choices.",
+      "caveats": "Guanxi is a culturally specific relationship construct, limiting generalization beyond Chinese organizational contexts; sample sizes are not reported in the abstract; the field study is time-lagged and multisource (a strength) but still correlational, so causation is not established; observed incivility is reported by the same employees who report their own moral disengagement.",
+      "score": 76,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": null,
+      "journal_tier": "core",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Two-study design, mediation through moral disengagement, supervisor-rated unethical behaviour and the high-guanxi boundary condition are reported correctly. Headline and \"copy it\" overstate slightly, and the Chinese-context caveat is an inference not stated in the abstract.",
+      "tags": [
+        "leadership & management",
+        "motivation & engagement",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 6,
+      "title": "It's not emotional exhaustion that spills into family life — it's being physically wiped out",
+      "paper_title": "Physical fatigue predicts increases in work-to-family conflict: facet-specific evidence across two studies",
+      "journal": "Work & Stress",
+      "published": "2026-11-20",
+      "work_id": "W7236991274",
+      "doi": "10.1080/02678373.2026.2765841",
+      "source_id": "S141527467",
+      "the_study": "Two panel studies of US employees — Study 1 a two-wave survey (N=524, one-month lag) and Study 2 a four-wave survey (N=431) — tracked three distinct facets of burnout from the Shirom-Melamed Burnout Measure and tested which ones predicted later increases in work-to-family conflict, controlling for earlier levels. Physical fatigue was the consistent culprit across both studies; emotional exhaustion had only a small effect in Study 1 and none in Study 2, and cognitive weariness never predicted anything. A preference for keeping work and home separate appeared to moderate the effect in Study 1 but failed to replicate in Study 2.",
+      "why_it_matters": "Burnout is usually discussed as an emotional state, but these data suggest that depleted physical energy is what actually makes work bleed into home life — pointing managers and employees toward workload, recovery and rest rather than emotional coping alone.",
+      "story_angle_primary": "If employees complain that work is encroaching on family time, the diagnostic question may be about physical energy — hours, shift patterns, recovery time between demanding days — rather than engagement or emotional resilience. Managers could test whether protecting recovery (real breaks, limits on back-to-back intensive days) does more for work-life conflict than wellness messaging aimed at stress mindset.",
+      "story_angle_secondary": "Many people assume that a bad day at work carries home because it was emotionally draining. The more likely culprit, this research suggests, is simple exhaustion: when you have nothing physically left, you have nothing left for the people at home either — which reframes \"I need to rest\" from indulgence to household maintenance.",
+      "caveats": "Self-report surveys only, with predictors and outcomes from the same source; the effect in Study 2 was small (B=.05); the moderation finding did not replicate and should not be reported as established; US employees only; one-month lags may not capture longer burnout cycles, and the authors note the relationship is likely reciprocal rather than one-directional.",
+      "score": 73,
+      "band": "Strong",
+      "evidence_type": "longitudinal",
+      "sample_size": 524,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 3,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Both samples (N = 524 two-wave, N = 431 four-wave), the facet-specific pattern and the failed moderation replication are reported accurately, including the small B = .05 effect. The \"why it matters\" wording is more causal than a prospective panel supports.",
+      "tags": [
+        "leadership & management",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    },
+    {
+      "number": 7,
+      "title": "Why following safety rules felt good for some delivery drivers and not others",
+      "paper_title": "Acting safe and feeling psychologically good: The personal consequences of safety compliance related to disease control among gig workers.",
+      "journal": "Journal of Occupational Health Psychology",
+      "published": "2026-12-01",
+      "work_id": "W7223642604",
+      "doi": "10.1037/ocp0000450",
+      "source_id": "S3481703",
+      "the_study": "Researchers ran a 12-day experience-sampling study with 75 food-delivery drivers in South Korea during the second wave of COVID-19, tracking daily compliance with disease-control safety measures alongside anxiety, perceived prosocial impact, emotional exhaustion and job satisfaction. Compliance reduced anxiety and exhaustion only when drivers complied because they personally believed it protected them. A second pathway emerged when compliance was not driven by external pressure: those drivers felt their work had more prosocial impact, which was linked to lower exhaustion and higher job satisfaction.",
+      "why_it_matters": "The same safety behavior can either buffer or do nothing for well-being depending on why workers think they are doing it — which means how safety rules are framed and enforced matters as much as the rules themselves.",
+      "story_angle_primary": "Before rolling out the next compliance mandate, consider the framing: rules presented as external pressure and surveillance appear to strip out the psychological benefit workers might otherwise get from following them. Managers can test whether explaining the personal protection and the benefit to others — rather than leaning on monitoring and penalties — shifts both adherence and exhaustion among frontline and gig staff.",
+      "story_angle_secondary": "A rare look inside the daily emotional life of gig workers, who have little of the protection employees take for granted. It suggests that believing your precautions actually protect you and others can take the edge off anxiety in a risky job — and that being nagged into the same behavior does not.",
+      "caveats": "Small sample (75 drivers) in a single occupation and country during an unusual pandemic period; all measures self-reported in daily diaries, so same-source bias applies; within-person associations are not proof of causation; findings may not generalize to non-pandemic safety rules or to employed (non-gig) workforces.",
+      "score": 71,
+      "band": "Worth a look",
+      "evidence_type": "experience sampling",
+      "sample_size": null,
+      "journal_tier": "unrated",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 4,
+        "coverage_gap": null,
+        "journal_tier": 3,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Sample (75 food-delivery drivers, South Korea, 12 days, second COVID wave), the two motivational pathways and the outcomes all match the abstract; only the verb \"reduced\" is stronger than the abstract's associational language.",
+      "tags": [
+        "motivation & engagement",
+        "wellbeing & work-life balance",
+        "workplace stress & burnout"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7249968477",
+      "journal": "Journal of Management",
+      "date": "2026-12-09",
+      "doi": "10.1177/01492063261505776"
+    },
+    {
+      "work_id": "W7236785071",
+      "journal": "Work & Stress",
+      "date": "2026-11-18",
+      "doi": "10.1080/02678373.2026.2765832"
+    },
+    {
+      "work_id": "W7243060466",
+      "journal": "Organization Studies",
+      "date": "2026-12-04",
+      "doi": "10.1177/01708406261511701"
+    },
+    {
+      "work_id": "W7242522082",
+      "journal": "Journal of Applied Psychology",
+      "date": "2026-12-03",
+      "doi": "10.1037/apl0001448"
+    },
+    {
+      "work_id": "W7240072062",
+      "journal": "European Journal of Work and Organizational Psychology",
+      "date": "2026-11-26",
+      "doi": "10.1080/1359432x.2026.2766371"
+    },
+    {
+      "work_id": "W7236991274",
+      "journal": "Work & Stress",
+      "date": "2026-11-20",
+      "doi": "10.1080/02678373.2026.2765841"
+    },
+    {
+      "work_id": "W7223642604",
+      "journal": "Journal of Occupational Health Psychology",
+      "date": "2026-12-01",
+      "doi": "10.1037/ocp0000450"
+    }
+  ],
+  "trends_raw": "**Convergent findings**\n- *Supervisor micro-behavior is the load-bearing stressor.* \"A boss's small rudeness can license big misbehavior — and loyal employees are the most susceptible\" (W7240072062) lands squarely on top of the previous digest's \"Rudeness from the boss hurts differently than rudeness from a peer\" (W7225859305). Both isolate low-intensity, ambiguous slights from a supervisor as a distinct class of event with consequences peer rudeness does not produce.\n- *Fix the job, not the person.* \"Sixty years of evidence: fixing the job beats fixing the worker\" (W7249968477) is the large-scale confirmation of the lever the previous digest arrived at obliquely in \"Repetitive tasks may be the hidden hub that keeps job worries running after hours\" (W7224080358) — change the work (content, workload, scheduling, autonomy) rather than the employee's coping.\n- *Positive personal resources have ceilings.* \"The most energetic employees burn out too — especially under a low-energy boss\" (W7236785071) echoes W7224080358's finding that perceived employability sat uselessly on the periphery of the insecurity–rumination network: an individual asset that is assumed to protect simply stops doing so, or reverses.\n\n**Advances**\n- *From harm to contagion.* W7240072062 pushes the supervisor-incivility thread beyond W7225859305's outcome set — daily job satisfaction and need frustration — into supervisor-rated unethical behavior via moral disengagement, and adds a moderator that inverts the usual assumption: close, high-quality manager–employee ties amplified rather than buffered the effect.\n- *The reverse-causation caveat gets tested.* The previous digest flagged, as a limitation of W7225859305 and W7224080358, that low mood might color reports of stressors. \"'Good stress' isn't so good day to day\" (W7242522082) answers it directly at scale, finding stressor→affect and affect→stressor paths roughly equal in strength with reciprocal effects peaking at lags of about 1.5 to 1.8 days — which upgrades a caveat into a finding.\n- *Implementation as the real variable.* W7249968477 goes past \"job redesign works\" to specify participation, fidelity, baseline demands and readiness for change as the conditions, and identifies employees' *perceived* change in the targeted condition as the mechanism — a testable standard the previous digest's job-design recommendations lacked.\n\n**Counterpoints**\n- *The spillover channel may be physical, not emotional.* \"It's not emotional exhaustion that spills into family life — it's being physically wiped out\" (W7236991274) complicates the previous digest's emphasis on psychological and relational channels (need frustration in W7225859305, affective rumination in W7224080358). Physical fatigue was the consistent predictor of work-to-family conflict across both panel studies; emotional exhaustion was small then null, and cognitive weariness never predicted anything.\n- *Energy and enthusiasm are not free goods.* W7236785071's diminishing-returns and reversal pattern cuts against the optimism in the previous run's framing of engaged, agentic employees who craft and manage around their constraints.\n\n**New themes**\n- *Network position as stress exposure* (W7243060466). \"Being the bridge between two tight-knit teams is a stress trap\" introduces structural social-network analysis to this topic — nothing in the previous digest treated where someone sits in the org's connective tissue as a health variable.\n- *Gig and frontline workers, and the framing of compliance* (W7223642604). \"Why following safety rules felt good for some delivery drivers and not others\" brings a non-office, non-employee workforce into the digest and makes the motive behind rule-following, not the rule, the active ingredient.\n- *The challenge/hindrance distinction under pressure* (W7242522082). A framework managers routinely use to justify heavy workloads shows little short-term advantage for \"challenge\" demands — a construct-level challenge the previous digest did not raise.",
+  "feature_pitch_raw": "**The pattern:** Across this batch, the things organizations treat as unambiguously good turn out to be conditional, and the condition is usually context rather than the individual: high employee vigor stops paying off and starts costing exhaustion when the leader's own energy is low (W7236785071), \"challenge\" stressors depress daily mood much like red tape does (W7242522082), bridging two cohesive teams raises stress unless the person actually mediates rather than relays (W7243060466), and safety compliance buffers anxiety only when workers believe in it rather than being pressured into it (W7223642604). The sixty-year review of job-level interventions (W7249968477) is the same logic at the program level — the ideas work, but most failures are failures of participation, fidelity and readiness.\n\n**Why pitch this now:** Employers are trimming well-being budgets while leaning harder on high performers, stretch assignments and cross-team \"collaboration\" roles to absorb flat headcount — exactly the levers this evidence shows are conditional, and exactly the moment a six-decade synthesis saying \"the problem is implementation, not the idea\" has bite.\n\n**Angle:** A reported feature on the conditionality problem in workplace well-being — why energy, challenge, connectedness and compliance only deliver under conditions most employers never check, and what checking would look like. Business and management readers running well-being or job design get the implementation frame; a general-interest version works for anyone who has been told their drive, their stretch project or their \"connector\" role is a strength.\n\n**Potential headlines:**\n- The workplace strengths that only work under conditions employers don't measure\n- Your most energetic employee is the one your low-energy week will break\n- Being the person who connects everyone is a job hazard, not a promotion\n\n**Potential outlets:**\n- *Harvard Business Review* — the implementation-conditions framing from the sixty-year review, paired with the leader-vigor ceiling, is a direct challenge to how executives commission and judge well-being programs.\n- *Fast Company* — strong on the stretch-assignment and high-performer-burnout beat; the challenge-stressor result gives it a hard evidence spine rather than another survey.\n- *The Atlantic* — the cultural read on energy and enthusiasm as workplace currency, and what it costs the people who trade in it, fits its long-running work-and-meaning coverage.\n- *Stylist* — runs first-person-adjacent work psychology; the \"connector role is a stress exposure, not a career asset\" thread speaks to readers routinely positioned as the glue between teams.",
+  "pitch_ideas_raw": "- **Sixty years of evidence: fixing the job beats fixing the worker — but only if you actually implement it (Work ID W7249968477):** Lead on the diagnostic reframe — before declaring a well-being initiative a failure, check participation and fidelity, and measure whether employees perceive the targeted working condition actually changed, since that perception is the mechanism; for a manager-audience column or an HR explainer on why wellness spending underdelivers, noting it's a systematic review without pooled effect sizes.\n- **The most energetic employees burn out too — especially under a low-energy boss (Work ID W7236785071):** The angle is the ceiling on vigor plus the cross-level twist — a depleted manager converts the team's most energized people into its most exhausted; for a leadership column, or a work-psychology explainer in a general-interest or women's/lifestyle outlet aimed at people who run hot at work, with the single-sector self-report limits flagged.\n- **Being the bridge between two tight-knit teams is a stress trap — unless you actively mediate (Work ID W7243060466):** Treat the connector role as a stress exposure requiring a mandate and mediation skills, not just a networking advantage, and note it's the behavior that protects, not the position; for a manager-audience piece on org design and project structure, or a career-advice column on the cost of being the go-between, caveated to one pandemic-era hospital department plus lab tasks.\n- **\"Good stress\" isn't so good day to day — and bad moods make your workload worse (Work ID W7242522082):** The news is that the challenge/hindrance distinction doesn't hold daily and the stressor–mood relationship runs both ways with a roughly 1.5-day lag — which also complicates same-day pulse surveys; for a work-psychology explainer or a people-analytics/HR piece on measurement design.\n- **A boss's small rudeness can license big misbehavior — and loyal employees are the most susceptible (Work ID W7240072062):** Lead with the counterintuitive moderator — the inner circle, not the outsiders, is where a manager's curtness gets rationalized and reproduced as unethical behavior; for a manager-audience ethics or leadership column, with the guanxi construct's cultural specificity stated up front.\n- **It's not emotional exhaustion that spills into family life — it's being physically wiped out (Work ID W7236991274):** Reframe work-life conflict as an energy-budget problem rather than an emotional one — hours, shift patterns and recovery between intensive days beat resilience messaging; for a career-advice column or a general-interest/women's lifestyle work-psychology piece on rest as household maintenance, noting the small effect and the non-replicating moderator.\n- **Why following safety rules felt good for some delivery drivers and not others (Work ID W7223642604):** The angle is that surveillance-and-penalty framing strips out the psychological benefit workers would otherwise get from complying — the same behavior buffers anxiety only when it's believed in; for a workplace news brief or an HR explainer on compliance communication, with a gig-economy lens and the 75-driver, pandemic-era limits noted.",
+  "fact_check": {
+    "studies_reviewed": 7,
+    "verdicts_by_work": {
+      "W7249968477": "⚠️ Minor issues",
+      "W7236785071": "⚠️ Minor issues",
+      "W7243060466": "✅ Accurate",
+      "W7242522082": "⚠️ Minor issues",
+      "W7240072062": "⚠️ Minor issues",
+      "W7236991274": "⚠️ Minor issues",
+      "W7223642604": "⚠️ Minor issues"
+    },
+    "summary": {
+      "total_issues": "10 (8 Minor, 2 Moderate, 0 Major)",
+      "entries_requiring_revision": "6",
+      "entries_cleared": "1"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — Workplace Stress & Burnout — 2026-12-13\n**Checked:** 2026-12-13 | **Studies reviewed:** 7\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: Sixty years of evidence: fixing the job beats fixing the worker — but only if you actually implement it\n**Work ID:** W7249968477 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Implementation-failure claim not in abstract** — Severity: Moderate\n\n- **As written:** \"and that most failures are implementation failures, not flawed ideas\"\n- **Abstract says:** \"Existing reviews of OOHIs have three key limitations: They focus primarily on outcome evaluation without considering implementation processes, precluding distinctions between theory failure and implementation failure\"\n- **Problem:** The abstract says prior reviews could not distinguish theory failure from implementation failure; it never reports that most failures are implementation failures. The digest converts a motivation for the review into a headline finding.\n- **Suggested fix:** \"Rewrite as: \"and that effectiveness depends on implementation factors such as participation and fidelity, which past reviews rarely examined.\"\"\n\n**Issue B. Head-to-head comparison with individual interventions** — Severity: Minor\n\n- **As written:** \"fixing the job beats fixing the worker\"\n- **Abstract says:** \"we conduct a systematic review of OOHIs targeting the 10 common work stressors (e.g., workload) ... we confirm that OOHIs are generally effective in improving health and well-being\"\n- **Problem:** The review covers only organizational-level interventions; it does not compare them against individual-level interventions, so no \"beats\" comparison is supported.\n- **Suggested fix:** \"Reframe the headline around organizational-level interventions working \"when properly implemented\" without the comparative claim.\"\n\n**Issue C. Dropped boundary condition and strength of wording** — Severity: Minor\n\n- **As written:** \"Effectiveness depended heavily on implementation: participation levels and fidelity, pre-intervention job demands and resources, and employees' readiness for change.\"\n- **Abstract says:** \"we examine intervention content (proxied by the number of intervention activities), context (pre-intervention job demands and resources), and process (participant-level implementation and implementation fidelity), as well as employee readiness for change ... as boundary conditions\"\n- **Problem:** Intervention content (number of activities) is omitted from the list of boundary conditions, and the abstract describes these as examined boundary conditions rather than quantifying that effectiveness depended \"heavily\" on them.\n- **Suggested fix:** \"Add intervention content to the list and soften to \"effectiveness varied with intervention content, context and implementation process.\"\"\n\n### Study 2: The most energetic employees burn out too — especially under a low-energy boss\n**Work ID:** W7236785071 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Outcome mislabelled as satisfaction** — Severity: Minor\n\n- **As written:** \"the extra effort past a certain point buys you nothing in satisfaction or attachment to your employer\"\n- **Abstract says:** \"it no longer reduces emotional exhaustion or boosts affective commitment meaningfully\"\n- **Problem:** Job satisfaction was not among the measured outcomes; the study assessed emotional exhaustion and affective organisational commitment.\n- **Suggested fix:** \"Replace \"satisfaction or attachment to your employer\" with \"reduced exhaustion or attachment to your employer.\"\"\n\n**Issue B. Unverifiable setting claim** — Severity: Minor\n\n- **As written:** \"one sector (human services) in a single setting\"\n- **Abstract says:** \"a three-wave, cross-level survey design with 752 human services employees nested within 117 leaders\"\n- **Problem:** The abstract identifies the sector but says nothing about a single organization, site or country. Unverifiable from abstract only.\n- **Suggested fix:** \"Trim to \"one sector (human services)\" or note that the setting and country are not specified in the abstract.\"\n\n### Study 3: Being the bridge between two tight-knit teams is a stress trap — unless you actively mediate\n**Work ID:** W7243060466 | **Verdict:** ✅ Accurate\n\nNo factual errors found. Framing is consistent with the abstract.\n\n### Study 4: \"Good stress\" isn't so good day to day — and bad moods make your workload worse\n**Work ID:** W7242522082 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Dropped qualifier on stressor effects** — Severity: Minor\n\n- **As written:** \"Challenge stressors (such as demanding but rewarding tasks) and hindrance stressors (such as red tape) both increased unpleasant affect and reduced pleasant affect in the short run\"\n- **Abstract says:** \"In most cases, stressors increased unpleasant affect and reduced pleasant affect, regardless of whether the stressors were categorized as challenging or hindering.\"\n- **Problem:** The abstract qualifies the pattern with \"in most cases\"; the digest states it as uniform across all models and affect dimensions.\n- **Suggested fix:** \"Insert the qualifier: \"in most of the models tested, both challenge and hindrance stressors increased unpleasant affect...\"\"\n\n### Study 5: A boss's small rudeness can license big misbehavior — and loyal employees are the most susceptible\n**Work ID:** W7240072062 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Hype in headline / \"copy\" framing** — Severity: Minor\n\n- **As written:** \"can license big misbehavior\"\n- **Abstract says:** \"connecting low-intensity, intent-ambiguous supervisor incivility with broader employee unethical behaviour through an established self-regulatory explanation\"\n- **Problem:** The abstract describes \"broader\" unethical behaviour across behavioural forms, not large or serious misconduct; \"big\" and the later \"copy it\" imply magnitude and imitation the abstract does not report.\n- **Suggested fix:** \"Use \"can spill into other forms of unethical behaviour\" and drop \"copy it\" in favour of \"rationalize it.\"\"\n\n**Issue B. Unverifiable cultural claim** — Severity: Minor\n\n- **As written:** \"Guanxi is a culturally specific relationship construct, limiting generalization beyond Chinese organizational contexts\"\n- **Abstract says:** \"supervisor–subordinate guanxi (SSG) moderates the association between OSWI and moral disengagement\"\n- **Problem:** The abstract does not state where the samples were collected, so the Chinese-context framing is an inference. Unverifiable from abstract only.\n- **Suggested fix:** \"Note that the abstract does not report the sample's country, while flagging guanxi as a culturally embedded construct.\"\n\n### Study 6: It's not emotional exhaustion that spills into family life — it's being physically wiped out\n**Work ID:** W7236991274 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Causal wording for prospective panel data** — Severity: Moderate\n\n- **As written:** \"these data suggest that depleted physical energy is what actually makes work bleed into home life\"\n- **Abstract says:** \"findings identify depleted physical energy as a facet-specific prospective correlate of escalating work-to-family conflict, while recognising that burnout-related strain and WFC likely unfold dynamically and reciprocally over time\"\n- **Problem:** The authors deliberately describe physical fatigue as a prospective correlate and flag likely reciprocity; \"makes work bleed into home life\" asserts a one-way causal effect.\n- **Suggested fix:** \"Change to \"depleted physical energy is the facet that prospectively predicts rising work-to-family conflict.\"\"\n\n### Study 7: Why following safety rules felt good for some delivery drivers and not others\n**Work ID:** W7223642604 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. Causal verb for within-person associations** — Severity: Minor\n\n- **As written:** \"Compliance reduced anxiety and exhaustion only when drivers complied because they personally believed it protected them.\"\n- **Abstract says:** \"when drivers engage in disease-control safety compliance because they believe it will protect them (i.e., high identified motivation), such compliance is associated with lower anxiety at work, which in turn is associated with lower emotional exhaustion\"\n- **Problem:** The abstract consistently uses \"associated with\" for this experience-sampling design; the digest body states a causal reduction, which sits awkwardly against its own caveat that these are non-causal within-person associations.\n- **Suggested fix:** \"Rewrite as \"Compliance was associated with lower anxiety and exhaustion only when drivers complied because they personally believed it protected them.\"\"\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | Sixty years of evidence: fixing the job beats fixing the worker — but only if you actually implement it | ⚠️ Minor issues | Core review facts (291 articles, 60 years, 10 stressors, CCPO framework, mediators) are accurate. The \"most failures are implementation failures\" claim and the comparative \"beats fixing the worker\" framing go beyond the abstract; one boundary condition (intervention content) is dropped. |\n| 2 | The most energetic employees burn out too — especially under a low-energy boss | ⚠️ Minor issues | Design, sample (752 employees, 117 leaders, three waves) and the curvilinear/moderated findings match the abstract. Two small wording slips: \"satisfaction\" was not an outcome, and the \"single setting\" caveat is not stated in the abstract. |\n| 3 | Being the bridge between two tight-knit teams is a stress trap — unless you actively mediate | ✅ Accurate | Three-study design, comparison group, task-complexity boundary condition and the mediation-brokerage buffering effect all match the abstract; caveats correctly note the single hospital department and missing sample sizes. |\n| 4 | \"Good stress\" isn't so good day to day — and bad moods make your workload worse | ⚠️ Minor issues | Method (continuous-time mega-analysis), k = 11–24, N = 1,777–3,264, German-speaking samples, equal-strength reciprocal effects and 1.51–1.79-day fixed-intercept peaks are all reported correctly. One hedge from the abstract (\"in most cases\") is dropped. |\n| 5 | A boss's small rudeness can license big misbehavior — and loyal employees are the most susceptible | ⚠️ Minor issues | Two-study design, mediation through moral disengagement, supervisor-rated unethical behaviour and the high-guanxi boundary condition are reported correctly. Headline and \"copy it\" overstate slightly, and the Chinese-context caveat is an inference not stated in the abstract. |\n| 6 | It's not emotional exhaustion that spills into family life — it's being physically wiped out | ⚠️ Minor issues | Both samples (N = 524 two-wave, N = 431 four-wave), the facet-specific pattern and the failed moderation replication are reported accurately, including the small B = .05 effect. The \"why it matters\" wording is more causal than a prospective panel supports. |\n| 7 | Why following safety rules felt good for some delivery drivers and not others | ⚠️ Minor issues | Sample (75 food-delivery drivers, South Korea, 12 days, second COVID wave), the two motivational pathways and the outcomes all match the abstract; only the verb \"reduced\" is stronger than the abstract's associational language. |\n\n**Total issues:** 10 (8 Minor, 2 Moderate, 0 Major)\n**Entries requiring revision:** 6\n**Entries cleared:** 1\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 7,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}
