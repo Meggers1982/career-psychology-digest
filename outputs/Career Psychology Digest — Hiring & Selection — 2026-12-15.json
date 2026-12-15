@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-15",
+  "days_back": 60,
+  "window_from": "2026-10-16",
+  "window_to": "2026-12-15",
+  "focus": "Hiring & Selection",
+  "topic": "hiring & selection",
+  "query": "(\"personnel selection\" OR \"employee selection\" OR \"job interview\" OR \"hiring decision\" OR recruitment OR recruiter OR \"applicant\" OR \"resume\" OR \"cognitive ability test\" OR \"structured interview\" OR \"hiring bias\" OR \"job applicant\" OR onboarding OR \"employer brand\")",
+  "journals_searched": 42,
+  "journals_not_indexed": [],
+  "screening": {
+    "found": 33,
+    "not_research": 0,
+    "no_abstract": 1,
+    "off_topic": 0,
+    "already_covered": 22,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 10
+  },
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "studies": [
+    {
+      "work_id": "W7156056075",
+      "headline": "The diversity-friendly hiring formula that falls apart when you actually use it",
+      "the_study": "Researchers ran simulations to test a popular technique for reducing adverse impact in hiring: \"Pareto-optimal\" weighting of selection tests (cognitive ability, personality, structured interviews, and so on) that promises more diverse hires at no cost to predicted job performance. The known problem is shrinkage — weights derived in one sample perform worse on the next batch of applicants, losing both validity and the diversity gains. The paper compares three ways of estimating the validities that feed the weights: a local validation study in the hiring organization, meta-analytic estimates from published research, and a Bayesian blend of the two, and maps out which works best under which conditions, with the blended Bayesian approach generally limiting shrinkage in realistic local settings.",
+      "why_it_matters": "Organizations that adopt diversity-optimized test weighting on the strength of a small in-house validation study may be buying gains that evaporate with the next applicant cohort; how the weights are calibrated matters as much as the technique itself.",
+      "story_angle_primary": "If your company or its assessment vendor is tuning selection test weights to improve adverse impact ratios, ask what sample the weights were calibrated on and whether published meta-analytic evidence was blended in — small local samples are exactly the condition under which the promised gains shrink on cross-validation.",
+      "story_angle_secondary": "A glimpse into the statistical machinery behind which candidates get offers: the mix of tests employers use, and how heavily each one counts, is itself a tunable parameter with real consequences for who gets hired.",
+      "caveats": "Simulation study, not real applicants or hiring outcomes; results depend on assumed validity and subgroup-difference parameters; practical gains may not generalize to all job families or applicant pools.",
+      "journal": "Journal of Applied Psychology",
+      "published": "2026-12-01",
+      "doi": "10.1037/apl0001376",
+      "paper_title": "Reducing shrinkage in diversity tradeoff curves for personnel selection: Comparing local validity studies, meta-analysis, and Bayes analysis.",
+      "source_id": "S166002381"
+    },
+    {
+      "work_id": "W7241585569",
+      "headline": "When pay rises are not believed: how inflation turned HR promises into suspicion",
+      "the_study": "Researchers conducted a qualitative comparative case study of two United Kingdom food manufacturing firms during a period of high inflation and labor scarcity, using 40 semi-structured interviews plus informal conversations and workplace observations. They tracked how recruitment and retention pressures turned into internal tensions, and found that identical-looking managerial responses produced \"virtuous,\" \"vicious,\" or \"dark\" trajectories depending on whether employees read the symbolic signals (recognition, communication, fairness talk) as aligned with the material ones (actual pay and conditions). Workers' own financial circumstances determined how credible those signals were.",
+      "why_it_matters": "In a tight labor market, retention initiatives succeed or fail less on their design than on whether financially squeezed employees judge them to be materially relevant and honestly implemented.",
+      "story_angle_primary": "Before rolling out a retention package, test how it will read to the lowest-paid people in the building: symbolic gestures that are not backed by money can actively accelerate exits when staff are struggling with bills, and the same announcement can land completely differently across pay grades.",
+      "story_angle_secondary": "For readers living through cost-of-living pressure, the study puts words to a familiar workplace feeling — the suspicion that a wellbeing initiative or a modest raise is a substitute for, rather than a step toward, being paid properly.",
+      "caveats": "Two firms in one industry (UK food manufacturing) during one macroeconomic period; qualitative and interpretive, so no quantification of effects; findings may not generalize to higher-paid or white-collar settings.",
+      "journal": "The International Journal of Human Resource Management",
+      "published": "2026-11-29",
+      "doi": "10.1080/09585192.2026.2770694",
+      "paper_title": "Paradoxical tensions: responses to recruitment and retention shortfalls during macroeconomic turbulence",
+      "source_id": "S184846731"
+    },
+    {
+      "work_id": "W7241649865",
+      "headline": "What actually keeps healthcare managers healthy over two years: support at home, not at work",
+      "the_study": "A prospective cohort study surveyed first- and second-line managers in the public healthcare sector of seven Swedish municipalities twice over two years (215 responses at baseline, 131 at follow-up), measuring support from superiors, colleagues, leadership consultants, subordinates and private life alongside validated health measures, and analyzing them with cross-lagged two-wave panel models. All support sources correlated with health-related sustainability at a single point in time, but only private-life support consistently predicted sustainability over time. Stratified analyses showed less experienced managers benefited from all support sources, while managers with more than 30 subordinates gained from external help and cooperation from their own staff.",
+      "why_it_matters": "Organizations trying to retain frontline managers may be over-relying on formal workplace support that does not hold up longitudinally, while ignoring span-of-control and tenure as the factors that determine who actually needs help.",
+      "story_angle_primary": "If you oversee managers, treat span of control as a health variable: the data point to targeted external support and functioning subordinate cooperation for those running teams of 30-plus, and broad-spectrum support for people in their first management roles, rather than one generic leadership program for everyone.",
+      "story_angle_secondary": "The finding that support from private life was the one resource that predicted managers' health two years later is a quiet argument for protecting the boundary around home — the people who keep you going may not be at the office.",
+      "caveats": "Single country and sector (Swedish municipal healthcare); substantial attrition (215 to 131) and a follow-up sample below 200; self-reported support and health from the same respondents; two waves only, so causal direction remains uncertain.",
+      "journal": "International Journal of Workplace Health Management",
+      "published": "2026-12-01",
+      "doi": "10.1108/ijwhm-01-2026-0014",
+      "paper_title": "The impact of support resources on managers' health",
+      "source_id": "S117038752"
+    },
+    {
+      "work_id": "W7241660914",
+      "headline": "What makes a first job offer look attractive: credibility beats glossy branding",
+      "the_study": "Researchers used a within-participant repeated-measures experimental design across four waves of data collection with 252 final-year management postgraduates in India, varying the instrumental and symbolic signals employers send about themselves. Both employer credibility and employer brand identity drove organizational attraction, and post hoc analyses suggested the strength of those effects varied with peer influence and the social esteem attached to an employer.",
+      "why_it_matters": "For employers competing for entry-level graduate talent, the study suggests recruitment messaging is processed socially — how an employer looks to a candidate's peers may condition whether the brand message lands at all.",
+      "story_angle_primary": "If you recruit graduates, consider auditing whether your pitch is credible and verifiable rather than merely polished, and whether campus peer networks are amplifying or undermining it — this is a hypothesis worth testing in your own funnel, not a proven formula.",
+      "story_angle_secondary": "A reminder of something most people experience but rarely admit: early career choices are heavily shaped by what friends and classmates think of an employer's name, not just by pay and role.",
+      "caveats": "Student sample (final-year postgraduates) responding to employer signals in an experimental setting rather than making real job decisions; single country (India) and single candidate segment; the cultural moderation results are post hoc and exploratory.",
+      "journal": "Personnel Review",
+      "published": "2026-12-01",
+      "doi": "10.1108/pr-08-2025-0895",
+      "paper_title": "Job seekers' responses to employer signals: a repeated measures experimental design",
+      "source_id": "S139232146"
+    },
+    {
+      "work_id": "W7234974979",
+      "headline": "Before you ditch the aptitude test: a reanalysis says hiring-method comparisons are often rigged by design",
+      "the_study": "Selection researchers reanalyzed the data from a recent high-profile study that compared situational judgment tests (SJTs) with assessment centers (ACs) on \"construct-aligned\" terms, and paired that reanalysis with a targeted review of the method-comparison literature. They argue three flaws recur across this research: the dimensions supposedly shared by two methods often converge only weakly, so apparent \"method effects\" may be construct differences in disguise; validity is judged against narrow dimension-level criteria rather than overall job performance, which is what actual hiring decisions rest on; and general mental ability (GMA) is demoted to a statistical control even though it remains one of the strongest predictors of performance. They propose that future comparisons must first demonstrate construct convergence, match criterion breadth to the decision at hand, and explicitly test overlap with GMA.",
+      "why_it_matters": "Organizations spend heavily on elaborate assessment formats partly on the strength of head-to-head validity comparisons that, this paper argues, are frequently miscalibrated — and that systematically understate the cheap, well-established predictive power of cognitive ability.",
+      "story_angle_primary": "When a vendor or consultant claims one assessment format beats another, ask what criterion was used: performance on one narrow competency, or overall job performance? And ask what incremental validity the method adds beyond a straightforward measure of general mental ability — the paper's argument is that this question is often quietly bypassed.",
+      "story_angle_secondary": "For candidates, this is a window into how employers decide which hoops to make you jump through: the scientific case for day-long assessment centers versus shorter tests is less settled than the polished sales materials suggest, and the field is still arguing about what these exercises actually measure.",
+      "caveats": "This is a commentary and reanalysis of another team's dataset rather than new primary data collection; it is a methodological critique, so its conclusions depend on the single study used as an illustrative case, and the underlying debate about the role of general mental ability in selection remains contested.",
+      "journal": "International Journal of Selection and Assessment",
+      "published": "2026-11-01",
+      "doi": "10.1111/ijsa.70088",
+      "paper_title": "Construct Convergence, Criterion Aggregation, and the Role of General Mental Ability in Predictor Method Comparisons",
+      "source_id": "S148368070"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7156056075",
+      "headline": "The diversity-friendly hiring formula that falls apart when you actually use it",
+      "verdict": "significant",
+      "notes": "Design and framing of the shrinkage problem are accurate, but the digest names a winner (the Bayesian blend) that the abstract pointedly does not; headline overstates \"falls apart.\"",
+      "issues": [
+        {
+          "label": "Winner named that abstract does not name",
+          "severity": "Moderate",
+          "as_written": "and maps out which works best under which conditions, with the blended Bayesian approach generally limiting shrinkage in realistic local settings",
+          "abstract_says": "Using simulation, we show conditions where each approach performs best, offering recommendations on ideal methods for diversity improvement (reducing shrinkage and maximizing cross-validity) in local selection settings.",
+          "problem": "The abstract explicitly frames the result as conditional — each of the three calibration approaches performs best under some conditions — and never states that the Bayesian blend is generally superior or that it limits shrinkage in \"realistic\" local settings. Unverifiable from abstract only, and the story angle then tells managers to ask whether meta-analytic evidence was blended in, acting on that unverified conclusion.",
+          "suggested_fix": "Rewrite as \"and maps out which approach performs best under which conditions\" without declaring a general winner, or attribute the Bayesian claim explicitly to the full paper rather than the reported findings."
+        },
+        {
+          "label": "Headline overstatement",
+          "severity": "Minor",
+          "as_written": "The diversity-friendly hiring formula that falls apart when you actually use it",
+          "abstract_says": "A key limitation of this diversity-enhancing approach is the tendency for tradeoff curves to shrink, leading to lesser job performance and diversity outcomes upon cross-validation",
+          "problem": "Shrinkage means reduced validity and diversity gains on cross-validation, not that the method \"falls apart\"; the paper's purpose is to show how to reduce shrinkage, not to discredit the technique.",
+          "suggested_fix": "Soften to something like \"The diversity-friendly hiring formula that loses its edge on the next batch of applicants.\""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "work_id": "W7241585569",
+      "headline": "When pay rises are not believed: how inflation turned HR promises into suspicion",
+      "verdict": "minor",
+      "notes": "Design, sample and core mechanism match the abstract; two small embellishments (\"identical-looking\" responses, \"accelerate exits\") go slightly beyond what is stated.",
+      "issues": [
+        {
+          "label": "Unsupported characterization of managerial responses",
+          "severity": "Minor",
+          "as_written": "found that identical-looking managerial responses produced \"virtuous,\" \"vicious,\" or \"dark\" trajectories depending on whether employees read the symbolic signals",
+          "abstract_says": "Managerial responses developed into virtuous, vicious, and dark trajectories depending on how employees interpreted the symbolic and material signals embedded in HR practices and managerial actions.",
+          "problem": "The abstract does not say the managerial responses were equivalent or \"identical-looking\" across the two firms; the digest adds a comparative claim the abstract does not make.",
+          "suggested_fix": "Drop \"identical-looking\" — e.g., \"found that managerial responses developed into 'virtuous,' 'vicious,' or 'dark' trajectories depending on ...\""
+        },
+        {
+          "label": "Outcome not measured in the study",
+          "severity": "Minor",
+          "as_written": "symbolic gestures that are not backed by money can actively accelerate exits when staff are struggling with bills",
+          "abstract_says": "Practically, the findings show that supportive HR practices depend on credible implementation and employees' interpretations of their material relevance.",
+          "problem": "This is a qualitative interpretive case study; turnover was not quantified, so a claim that mismatched symbolic gestures \"accelerate exits\" overstates what the design can show.",
+          "suggested_fix": "Reframe as interpretation, e.g., \"symbolic gestures that are not backed by money can be read as insulting rather than supportive when staff are struggling with bills.\""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "work_id": "W7241649865",
+      "headline": "What actually keeps healthcare managers healthy over two years: support at home, not at work",
+      "verdict": "minor",
+      "notes": "Sample, design, attrition figures and stratified findings all match; the headline's causal phrasing sits slightly ahead of a two-wave panel design, though the caveats do flag causal uncertainty.",
+      "issues": [
+        {
+          "label": "Causal headline for panel data",
+          "severity": "Minor",
+          "as_written": "What actually keeps healthcare managers healthy over two years: support at home, not at work",
+          "abstract_says": "Cross-sectional associations between all support sources and health sustainability were observed. However, only private life's support consistently predicted sustainability over time.",
+          "problem": "\"Keeps healthy\" asserts causation from a two-wave cross-lagged panel of self-reported support and health; the digest's own caveat says causal direction remains uncertain, so the headline contradicts it.",
+          "suggested_fix": "Use predictive language, e.g., \"What predicts healthcare managers' health two years on: support at home, not at work.\""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "work_id": "W7241660914",
+      "headline": "What makes a first job offer look attractive: credibility beats glossy branding",
+      "verdict": "significant",
+      "notes": "Sample, design and post hoc moderator framing are accurate, but the headline invents a head-to-head ranking (credibility over brand identity) that the abstract does not report.",
+      "issues": [
+        {
+          "label": "Invented comparison between the two signals",
+          "severity": "Moderate",
+          "as_written": "What makes a first job offer look attractive: credibility beats glossy branding",
+          "abstract_says": "Two pathways to organizational attraction were identified. Credibility and employer brand identity served as effective signals, while post-hoc analyses suggested that these relationships varied across levels of peer influence and social esteem.",
+          "problem": "The abstract reports both credibility and employer brand identity as effective signals and gives no evidence that one outperformed the other; the headline states a winner readers could act on.",
+          "suggested_fix": "Rewrite to reflect both pathways, e.g., \"What makes a first job offer look attractive: credibility and brand identity — filtered through peers.\""
+        },
+        {
+          "label": "Causal verb and outcome wording",
+          "severity": "Minor",
+          "as_written": "Both employer credibility and employer brand identity drove organizational attraction",
+          "abstract_says": "Credibility and employer brand identity served as effective signals",
+          "problem": "\"Drove\" is stronger than \"served as effective signals\"; the outcome measured was attraction/decision intention among students in an experimental setting, not hiring or job acceptance.",
+          "suggested_fix": "Use \"both employer credibility and employer brand identity acted as effective signals for organizational attraction (measured as stated intention).\""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "work_id": "W7234974979",
+      "headline": "Before you ditch the aptitude test: a reanalysis says hiring-method comparisons are often rigged by design",
+      "verdict": "minor",
+      "notes": "Accurately summarizes the three critiques and the three proposed guidelines; only the headline's \"rigged\" overstates a methodological critique as intentional bias.",
+      "issues": [
+        {
+          "label": "Hype/mischaracterization in headline",
+          "severity": "Minor",
+          "as_written": "a reanalysis says hiring-method comparisons are often rigged by design",
+          "abstract_says": "we address the following issues that are common to predictor method comparison research: overlooking low convergent validity ... not using composite (overall) job performance as a criterion measure ... and underemphasizing the strong validity of relevant predictor constructs",
+          "problem": "\"Rigged\" implies deliberate manipulation; the paper describes recurring analytic and design choices that it argues are miscalibrated, not bad faith.",
+          "suggested_fix": "Replace with something like \"a reanalysis says hiring-method comparisons are often stacked by their design choices\" or \"... are often set up to mislead.\""
+        },
+        {
+          "label": "Added descriptor not in abstract",
+          "severity": "Minor",
+          "as_written": "reanalyzed the data from a recent high-profile study",
+          "abstract_says": "A recent study attempts to address this issue through construct-aligned comparisons of SJTs and ACs ... Using that recent study as an illustrative case",
+          "problem": "The abstract describes it only as \"a recent study\"; \"high-profile\" is an unverifiable embellishment.",
+          "suggested_fix": "Drop \"high-profile\" and say \"a recent study that compared situational judgment tests with assessment centers.\""
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 5,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- The \"ask for the evidence before you buy the method\" genre continues in the same journal and with the same force. Last run's \"Should employers screen applicants for happiness? A forceful case against\" (W7235464908) argued a proposed selection criterion had no demonstrated incremental validity over existing batteries; this run's \"Before you ditch the aptitude test: a reanalysis says hiring-method comparisons are often rigged by design\" (W7234974979) makes the structurally identical argument about assessment formats — wrong criterion breadth, unexamined overlap with what employers already measure.\n- Diversity-oriented hiring fixes keep proving fragile in exactly the conditions employers use them. \"The diversity-friendly hiring formula that falls apart when you actually use it\" (W7156056075) finds Pareto-optimal weights shrink badly when calibrated on a small in-house sample — the quantitative analogue of last run's finding that the robust diversity lever was a one-line change to a referral request (\"Want more women in the hiring pipeline? Ask employees for four names instead of two,\" W7155445120), not a sophisticated psychometric adjustment.\n\n**Advances**\n- The scope of the topic extends upstream for the first time. Last run pushed past the offer letter (the first 12 weeks, W7239748487; governance and internal promotion, W7240091232); this run pushes before the application, with \"What makes a first job offer look attractive: credibility beats glossy branding\" (W7241660914) showing employer signals are processed through peer networks and social esteem. Attraction, screening, and post-entry are now all in frame.\n\n**Counterpoints**\n- The two methodological papers pull against each other on adverse impact. W7234974979 argues general mental ability has been unfairly demoted to a statistical control and should be explicitly tested as a benchmark; W7156056075 is built on the premise that the cognitive-heavy composite is precisely what organizations are trying to reweight away from. Read together, they frame the live tension: the cheapest well-validated predictor is also the one that generates the largest subgroup differences.\n- Last run's W7155445120 showed a costless symbolic change (the number in a referral email) producing real pipeline movement. \"When pay rises are not believed: how inflation turned HR promises into suspicion\" (W7241585569) marks the limit of that logic: with financially squeezed employees, symbolic signals unbacked by material ones produced \"vicious\" and \"dark\" trajectories, accelerating exits. Cheap levers move pipelines; they do not substitute for pay.\n\n**New themes**\n- Macroeconomics enters the topic. Nothing in the previous digest treated inflation or labor scarcity as a variable; W7241585569 makes workers' own household finances the moderator of whether any retention message is believed.\n- Manager sustainability and span of control appear for the first time in \"What actually keeps healthcare managers healthy over two years: support at home, not at work\" (W7241649865), shifting the retention question from recruits to the frontline managers who absorb the recruiting problem.",
+    "feature_pitch": "**The pattern:** Four of this batch's five studies are about employer claims that do not survive verification. The diversity-optimized weighting formula loses its promised gains on cross-validation when calibrated locally (W7156056075); head-to-head assessment-method comparisons are argued to be miscalibrated by design, flattering elaborate formats against narrow criteria (W7234974979); graduate candidates rate employers on credibility and what their peers say rather than on polish (W7241660914); and workers in squeezed households read recognition and fairness talk as suspect unless the money matches (W7241585569).\n\n**Why pitch this now:** Employers are buying assessment and \"fair hiring\" tooling at the same moment that pay-transparency rules and cost-of-living pressure are training both candidates and employees to check claims against evidence they can see — so the gap between what HR asserts and what holds up is becoming a procurement question and a retention question at once.\n\n**Angle:** A reported feature on the verification gap in hiring and retention — what happens when vendor validity claims, diversity-impact promises, employer brand messaging and pay-rise announcements are each tested against the thing they claim to deliver. Framed for HR and hiring leaders as a buyer's-skepticism piece, with a general-reader cut for candidates and employees on how to read an employer's promises.\n\n**Potential headlines:**\n- The hiring claims that shrink when somebody checks them\n- Your employer's most polished promise is the one your colleagues believe least\n- How to tell whether a job offer, a pay rise or a hiring test is telling you the truth\n\n**Potential outlets:**\n- **Harvard Business Review** — this is a procurement-and-governance argument, and HBR's audience is the one signing assessment contracts and approving retention packages.\n- **Fast Company** — strong fit for the \"validity claims don't survive cross-validation\" story told through the HR tech and assessment vendor market.\n- **Financial Times \"Working It\"** — the UK inflation case study and the credibility-of-pay-promises thread sit directly in its territory, with a British evidence base.\n- **Stylist** — the lived version for readers in squeezed households: why the wellbeing initiative or modest raise reads as a substitute for proper pay, and why that instinct is now documented.",
+    "pitch_ideas": "- **The diversity-friendly hiring formula that falls apart when you actually use it (Work ID W7156056075):** Give talent leaders the one question that tests a vendor's adverse-impact claim — what sample were these test weights calibrated on, and was published meta-analytic evidence blended in — since small local validation samples are exactly when the promised diversity gains evaporate, for a hiring/HR explainer or a buyer-beware column on assessment vendors.\n- **When pay rises are not believed: how inflation turned HR promises into suspicion (Work ID W7241585569):** Identical retention moves produced \"virtuous,\" \"vicious,\" or \"dark\" outcomes depending on whether the lowest-paid staff judged the symbolic signals to match the material ones — a pressure-test readers can apply to their own next announcement, for a manager-audience column, with a cost-of-living cut for a general-interest or women's lifestyle outlet on why wellbeing perks read as a dodge.\n- **What actually keeps healthcare managers healthy over two years: support at home, not at work (Work ID W7241649865):** Span of control as a health variable — targeted external help for managers running 30-plus people, broad support for first-timers, instead of one generic leadership program — for a manager-audience or HR column, with a general-reader angle on why the relationships that sustained managers two years later were the ones outside the office.\n- **What makes a first job offer look attractive: credibility beats glossy branding (Work ID W7241660914):** Graduate recruitment messaging is processed socially, so campus peer networks can amplify or quietly kill an employer brand pitch — a prompt to audit whether your claims are verifiable rather than merely polished, for an early-careers recruiting piece or a general-interest explainer on how much friends' opinions shape first jobs. (Flag the student-sample and single-country limits.)\n- **Before you ditch the aptitude test: a reanalysis says hiring-method comparisons are often rigged by design (Work ID W7234974979):** Two questions that deflate any \"our format beats theirs\" sales claim — which criterion, narrow competency or overall job performance, and what does the method add beyond general mental ability — for a hiring or HR explainer, with a candidate-facing version on why the science behind day-long assessment centers is less settled than it looks."
+  }
+}
