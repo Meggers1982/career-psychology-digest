@@ -1,0 +1,98 @@
+{
+  "id": "career-psychology-digest-remote-hybrid-work-2026-12-16",
+  "filename": "Career Psychology Digest — Remote & Hybrid Work — 2026-12-16.md",
+  "title": "Career Psychology Digest — Remote & Hybrid Work — 2026-12-16",
+  "run_date": "2026-12-16",
+  "coverage_window": "Last 60 days",
+  "window_from": "2026-10-17",
+  "window_to": "2026-12-16",
+  "journals_searched": "42",
+  "journals_not_indexed": [],
+  "articles_screened": "6",
+  "articles_found": 12,
+  "screening": {
+    "found": 12,
+    "not_research": 0,
+    "no_abstract": 2,
+    "off_topic": 0,
+    "already_covered": 4,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 6
+  },
+  "focus": "Remote & Hybrid Work",
+  "topic": "remote & hybrid work",
+  "is_broad": false,
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "study_count": 1,
+  "studies": [
+    {
+      "number": 1,
+      "title": "Working from home changes who finds out you're pregnant — and when",
+      "paper_title": "Growing, but Not Necessarily Showing: Pregnancy in Remote Versus In‐Person Contexts",
+      "journal": "Journal of Organizational Behavior",
+      "published": "2026-11-26",
+      "work_id": "W7240211120",
+      "doi": "10.1002/job.70139",
+      "source_id": "S160573970",
+      "the_study": "Researchers combined qualitative and quantitative data from working women who were pregnant to examine how remote work alters the disclosure of pregnancy at work — a stigmatized status that scholars have largely assumed becomes visible whether a woman likes it or not. More time working remotely was associated with a greater sense of control over disclosure, telling a narrower circle of colleagues, delaying the announcement, and feeling less obligation to disclose simply for the sake of transparency. After disclosure, remote work was linked to fewer physical \"reminders\" of pregnancy for others, and correspondingly less awareness, fewer accommodations offered, and fewer of the invasive comments pregnant employees commonly report.",
+      "why_it_matters": "Remote work quietly hands employees a lever over one of the most consequential disclosure decisions of their careers, which can protect them from bias and unwanted commentary — but it can also mean less support arrives, because no one knows to offer it.",
+      "story_angle_primary": "Managers should recognize that hybrid and remote arrangements shift the timing and terms of pregnancy disclosure, so accommodations and workload planning can no longer rely on noticing. The practical test: do your parental-leave and accommodation processes work when a manager learns about a pregnancy late, and are they advertised clearly enough that employees can opt into them without being visibly pregnant?",
+      "story_angle_secondary": "For anyone managing a stigmatized or simply private condition at work — pregnancy, illness, caregiving, a disability — this is a concrete illustration of how much office visibility has been driving other people's reactions, and how working from a kitchen table changes who gets to decide what colleagues know and when.",
+      "caveats": "The abstract does not report sample size or country, and the quantitative portion appears to be correlational (time working remotely associated with disclosure outcomes), so causation cannot be established; outcomes are self-reported perceptions from the pregnant employees themselves, and reduced visibility is linked to reduced accommodation as well as reduced intrusion, a tradeoff the design cannot adjudicate.",
+      "score": 56,
+      "band": "Background",
+      "evidence_type": "cross-sectional self-report",
+      "sample_size": null,
+      "journal_tier": "A",
+      "coverage_state": "",
+      "components": {
+        "evidence_type": 1,
+        "coverage_gap": null,
+        "journal_tier": 4,
+        "recency": 5,
+        "sample_size": 2,
+        "accuracy": 2
+      },
+      "verdict": "⚠️ Minor issues",
+      "verdict_notes": "Design, journal and correlational framing are handled well, and caveats are appropriately cautious. Two interpretive stretches: the abstract's \"addressing\" is rendered as \"accommodations offered,\" and the \"why it matters\" adds protection-from-bias and loss-of-support claims the abstract does not measure.",
+      "tags": [
+        "career development & mobility",
+        "remote & hybrid work"
+      ],
+      "covered_by": [],
+      "covered_articles": []
+    }
+  ],
+  "citation_table": [
+    {
+      "work_id": "W7240211120",
+      "journal": "Journal of Organizational Behavior",
+      "date": "2026-11-26",
+      "doi": "10.1002/job.70139"
+    }
+  ],
+  "trends_raw": "**New themes**\n- The new batch opens a line absent from the previous digest entirely: remote work as a tool of *information control over the self*. **\"Working from home changes who finds out you're pregnant — and when\" (W7240211120)** treats distance as something employees use strategically — narrowing the circle, delaying the announcement, escaping the obligation to disclose — rather than as a condition imposed on them. Nothing in the last run, which was wholly about leadership structure in virtual teams (**W7224124147**), touched disclosure, stigma or privacy.\n- Both runs nevertheless circle the same underlying mechanism from opposite ends: what distributed work subtracts from the shared information environment. In **W7224124147**, lean text-based channels stripped out the cues that let teams self-organize, so formal structure had to replace them. In **W7240211120**, the absence of physical cues strips out the prompts that trigger colleagues' awareness, comments and offers of accommodation. The same thinning of ambient information reads as a cost in one study and, partly, as a protection in the other.\n\n**Counterpoints**\n- The managerial implications pull against each other. Last run's finding told managers to supply more explicit structure because distributed teams can't infer it (**W7224124147**); this run's finding tells managers they will increasingly be managing things they have not been told about, and that visibility-dependent processes — noticing a pregnancy, offering accommodations unprompted — quietly stop working (**W7240211120**). Structure helps only if employees are willing to enter it; W7240211120 documents a case where many deliberately do not.\n\n**Advances**\n- No methodological advance this run. The previous digest's multi-firm, 70-team quantitative design (**W7224124147**) remains the stronger evidence base; the new study is a mixed-methods, largely correlational self-report design with no reported sample size or country (**W7240211120**), which returns this topic to the small-sample, self-report pattern flagged in earlier runs.",
+  "feature_pitch_raw": "_No cross-study feature angle identified in this batch._",
+  "pitch_ideas_raw": "- **Working from home changes who finds out you're pregnant — and when (Work ID W7240211120):** The hidden tradeoff of remote pregnancy — distance hands women control over who knows and when, shielding them from bias and intrusive commentary, but the same invisibility means accommodations and workload relief never get offered, which reframes the pregnancy-disclosure decision as a strategic one and puts the burden on employers to build opt-in support that doesn't depend on anyone noticing; strongest as a work-psychology feature in a general-interest or women's/lifestyle outlet, with a sharper HR-explainer version for the business press on redesigning accommodation and parental-leave processes for employees a manager can't see.",
+  "fact_check": {
+    "studies_reviewed": 1,
+    "verdicts_by_work": {
+      "W7240211120": "⚠️ Minor issues"
+    },
+    "summary": {
+      "total_issues": "2 (1 Minor, 1 Moderate, 0 Major)",
+      "entries_requiring_revision": "1",
+      "entries_cleared": "0"
+    },
+    "raw": "# Fact-Check Report: Career Psychology Digest — Remote & Hybrid Work — 2026-12-16\n**Checked:** 2026-12-16 | **Studies reviewed:** 1\n**Primary audience:** working professionals and managers | **Secondary audience:** general readers\n\n---\n\n### Study 1: Working from home changes who finds out you're pregnant — and when\n**Work ID:** W7240211120 | **Verdict:** ⚠️ Minor issues\n\n**Issue A. \"Addressing\" recast as accommodations** — Severity: Moderate\n\n- **As written:** \"correspondingly less awareness, fewer accommodations offered, and fewer of the invasive comments pregnant employees commonly report\"\n- **Abstract says:** \"corresponding with reduced awareness, addressing, and comments (often invasive in nature) on one's pregnant status by others\"\n- **Problem:** The abstract reports reduced \"addressing\" of one's pregnant status by others — i.e., others raising or acknowledging the pregnancy — not a measured reduction in formal accommodations. Readers (and the manager-facing angle, which assumes accommodations are at stake) could act on a finding the abstract does not report.\n- **Suggested fix:** \"Change to \"less awareness, fewer instances of others raising or addressing the pregnancy, and fewer of the invasive comments pregnant employees commonly report,\" and soften the accommodation claim in the story angle accordingly.\"\n\n**Issue B. Unmeasured benefits and costs asserted** — Severity: Minor\n\n- **As written:** \"which can protect them from bias and unwanted commentary — but it can also mean less support arrives, because no one knows to offer it\"\n- **Abstract says:** \"Results support the importance of accounting for stigma visibility and obtrusiveness in existing theories and have implications for the use of remote work or other visibility-linked strategies to address pregnancy experiences.\"\n- **Problem:** Reduced bias and reduced support are plausible inferences but are not outcomes the abstract reports measuring; only disclosure control, timing, network breadth, conspicuousness, awareness, addressing and comments are named.\n- **Suggested fix:** \"Frame as a possibility: \"which may reduce exposure to unwanted commentary, though the flip side — whether less visibility also means less support — is not something this study measured.\"\"\n\n## Issue Summary\n\n| Study # | Headline | Verdict | Notes |\n|---------|----------|---------|-------|\n| 1 | Working from home changes who finds out you're pregnant — and when | ⚠️ Minor issues | Design, journal and correlational framing are handled well, and caveats are appropriately cautious. Two interpretive stretches: the abstract's \"addressing\" is rendered as \"accommodations offered,\" and the \"why it matters\" adds protection-from-bias and loss-of-support claims the abstract does not measure. |\n\n**Total issues:** 2 (1 Minor, 1 Moderate, 0 Major)\n**Entries requiring revision:** 1\n**Entries cleared:** 0\n"
+  },
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 1,
+    "skipped_reason": "",
+    "partial_reason": ""
+  }
+}
