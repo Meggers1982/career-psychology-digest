@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-16",
+  "days_back": 60,
+  "window_from": "2026-10-17",
+  "window_to": "2026-12-16",
+  "focus": "Remote & Hybrid Work",
+  "topic": "remote & hybrid work",
+  "query": "(\"remote work\" OR telework OR telecommuting OR \"hybrid work\" OR \"work from home\" OR \"virtual work\" OR \"flexible work\" OR \"return to office\" OR \"virtual team\" OR \"flexible working\" OR \"distributed work\")",
+  "journals_searched": 42,
+  "journals_not_indexed": [],
+  "screening": {
+    "found": 13,
+    "not_research": 0,
+    "no_abstract": 2,
+    "off_topic": 0,
+    "already_covered": 5,
+    "over_journal_cap": 0,
+    "over_cap": 0,
+    "sent": 6
+  },
+  "primary_audience": "working professionals and managers",
+  "secondary_audience": "general readers",
+  "studies": [
+    {
+      "work_id": "W7252468313",
+      "headline": "In hybrid meetings, the leader's facilitation does more for the people on the screen than the people in the room",
+      "the_study": "German researchers combined a quantitative survey of 226 employees who attend hybrid meetings with qualitative interviews with 33 leaders at a public institution, looking at both follower and leader perspectives. In the survey, perceived meeting leader behavior predicted participation more strongly for remote attendees than for those physically in the room — suggesting that active facilitation is what closes the gap for dial-in colleagues. The interviews surfaced three clusters of leader behavior that support equitable hybrid meetings: facilitation-focused (such as actively inviting remote input), leadership-supporting (role modeling and norm setting), and environment-building (technology and room setup).",
+      "why_it_matters": "Hybrid meetings are where remote workers most often become second-class participants, and this evidence points to the meeting chair — not the technology budget alone — as the main lever for fixing it.",
+      "story_angle_primary": "Managers can audit their own hybrid meetings: who spoke, who was interrupted, and whether remote attendees were explicitly brought in. The study suggests deliberate facilitation disproportionately helps remote participants, so it is worth testing concrete routines — a round-robin opening, a remote-first question order, a designated in-room 'remote advocate' — and tracking whether participation actually evens out.",
+      "story_angle_secondary": "For anyone who has sat on a video call listening to a room laugh at a joke they could not hear, this is evidence that the problem is structural rather than personal — and that whoever runs the meeting has more power over your voice than you do.",
+      "caveats": "The quantitative portion is a cross-sectional, self-report survey (N=226) in which perceived leader behavior and participation come from the same respondents, so causation cannot be established and common-method bias is possible; the interview sample is 33 leaders in a single public institution in one country, limiting generalization to other sectors.",
+      "journal": "Journal of Personnel Psychology",
+      "published": "2026-12-15",
+      "doi": "10.1027/1866-5888/a000397",
+      "paper_title": "Achieving Equitable Hybrid Meetings: The Role of Meeting Leader Behavior",
+      "source_id": "S29210485"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7252468313",
+      "headline": "In hybrid meetings, the leader's facilitation does more for the people on the screen than the people in the room",
+      "verdict": "minor",
+      "notes": "Accurate on design, both sample sizes, and the three behavior clusters. Two unverifiable additions: the researchers' nationality and the characterization of the 226 respondents as employees who attend hybrid meetings.",
+      "issues": [
+        {
+          "label": "Nationality of researchers not in abstract",
+          "severity": "Minor",
+          "as_written": "German researchers combined a quantitative survey of 226 employees who attend hybrid meetings with qualitative interviews with 33 leaders at a public institution",
+          "abstract_says": "we applied a mixed-methods approach including follower as well as leader perspectives. In a quantitative study ( N = 226) ... we conducted qualitative interviews ( N = 33) with leaders from a public institution.",
+          "problem": "The abstract gives no country or author affiliation, so 'German researchers' cannot be confirmed from the abstract alone. Unverifiable from abstract only.",
+          "suggested_fix": "Drop the nationality or verify it against the author affiliations before publishing (e.g., 'Researchers combined a quantitative survey...')."
+        },
+        {
+          "label": "Description of the quantitative sample",
+          "severity": "Minor",
+          "as_written": "a quantitative survey of 226 employees who attend hybrid meetings",
+          "abstract_says": "In a quantitative study ( N = 226), we found that perceived meeting leader behavior fostered participation more strongly for remote than for on-site attendees in hybrid meetings.",
+          "problem": "The abstract does not state that the 226 participants were employees, nor how they were recruited; it only labels them as attendees in a quantitative study. Unverifiable from abstract only.",
+          "suggested_fix": "Write 'a quantitative study of 226 hybrid-meeting attendees' or confirm the sample description from the full text."
+        },
+        {
+          "label": "Country claim in caveats",
+          "severity": "Minor",
+          "as_written": "the interview sample is 33 leaders in a single public institution in one country, limiting generalization to other sectors",
+          "abstract_says": "we conducted qualitative interviews ( N = 33) with leaders from a public institution.",
+          "problem": "The abstract names no country, so the 'in one country' detail is an inference. The single-institution limitation itself is correctly flagged.",
+          "suggested_fix": "Trim to 'a single public institution' unless the country is confirmed from the full text."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 1,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- This is now two runs in a row pointing at the formal leader as the load-bearing element of distributed work. **\"In hybrid meetings, the leader's facilitation does more for the people on the screen than the people in the room\" (W7252468313)** and **\"In scattered virtual teams, being a directive boss is what unlocks shared leadership\" (W7224124147)** agree on the mechanism: when the shared information environment is thin, somebody has to actively supply structure, and it is the person with formal authority who does it. Last run it was roles, norms and decision rules; this run it is turn-taking, explicit invitations to speak, and room setup.\n- Both also locate the biggest payoff where connection is weakest. W7224124147 found the strongest structural effect in the most geographically scattered, text-mediated teams; W7252468313 found perceived leader behavior predicted participation more strongly for remote attendees than for those in the room. The pattern across the two: leadership behavior matters most for the people furthest from the center of gravity.\n\n**Advances**\n- W7252468313 moves the question from *whether* leaders matter in distributed settings to *what specifically they do*, naming three behavior clusters — facilitation-focused, leadership-supporting, environment-building — and separating the facilitation lever from the technology lever. W7224124147 established the directive-leadership-to-shared-leadership link but treated leader behavior as a fairly broad construct.\n- It also narrows the unit of analysis usefully. The prior study worked at team level over 10 weeks; this one zooms into the hybrid meeting itself, which is the concrete setting where remote disadvantage is visible and where a manager can actually intervene tomorrow.\n\n**Counterpoints**\n- The two studies do not resolve the open tension carried in memory between formal direction and peer-generated support. W7252468313 arguably sharpens it in the leader's favor: in hybrid meetings the chair appears to have more influence over a remote colleague's voice than that colleague's peers do, which sits awkwardly against the earlier thread where teammate compassion and bottom-up psychological safety did the heavy lifting.\n\n**New themes**\n- Physical room design and technology setup enter the evidence base as a leadership responsibility rather than a facilities one (\"environment-building,\" W7252468313). Nothing in the previous digest treated the material setup of hybrid work as something managers own.",
+    "feature_pitch": "_No cross-study feature angle identified in this batch._",
+    "pitch_ideas": "- **In hybrid meetings, the leader's facilitation does more for the people on the screen than the people in the room (Work ID W7252468313):** The practical, testable manager piece — hybrid meeting equity is a chairing problem before it is an AV-budget problem, with concrete routines to try (remote-first question order, round-robin openings, an in-room \"remote advocate\") and a simple self-audit of who spoke and who got interrupted; for a manager-audience column or leadership explainer in the business press, with a general-interest version for remote workers who have spent two years assuming their silence on calls was a personal failing rather than a structural one — a natural fit for a work-psychology piece in a general-interest or women's/lifestyle outlet, where hybrid schedules and caregiving overlap heavily."
+  }
+}

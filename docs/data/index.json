@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 56,
+  "run_count": 57,
   "topics": [
     "ai & the future of work",
     "career development & mobility",
@@ -27,6 +27,16 @@
       "total_issues": "2 (1 Minor, 1 Moderate, 0 Major)",
       "lead_count": 0,
       "top_score": 56
+    },
+    {
+      "id": "career-psychology-digest-remote-hybrid-work-2026-12-16-part-2",
+      "title": "Career Psychology Digest — Remote & Hybrid Work — 2026-12-16 (Part 2)",
+      "topic": "remote & hybrid work",
+      "run_date": "2026-12-16",
+      "study_count": 1,
+      "total_issues": "3 (3 Minor, 0 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 51
     },
     {
       "id": "career-psychology-digest-hiring-selection-2026-12-15",
