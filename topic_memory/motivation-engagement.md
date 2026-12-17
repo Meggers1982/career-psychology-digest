@@ -1,24 +1,24 @@
 # Topic Memory: Motivation & Engagement
-_Last updated: 2026-12-02_
+_Last updated: 2026-12-17_
 
 ## Established findings
-- Leader behavior rebounds on the leader through parallel energizing and depleting paths; the moderator is now external as well as internal: vigilance (W7213501285, 2026-09), authoritarian pride vs. guilt (W7220455658, 2026-10), unreciprocated self-sacrifice → breach → withdrawal (W7238874146, 2026-11), narcissism channeled through team identification (W7161517109, 2026-11).
-- Individual psychological resources buffer bad conditions partially and never repair them: grit/growth mindset (W7223396210, 2026-10), calling and meaningful work as stressor-specific buffers (W7234835173, 2026-11).
-- Basic psychological needs remain the dominant engagement mechanism, with autonomy and competence doing more work than relatedness: communal climate (W7223944176, 2026-10), 1:1 meeting quality (W7233565259, 2026-11), need frustration and meaninglessness (W7223396210).
-- In-role competence does not protect standing; relational and informal signals do: masculinity contest culture (W7224327719, 2026-10), political skill via citizenship (W7172502435, 2026-08), self-monitoring (W7202110265, 2026-08).
-- Engagement and work attitudes are within-person states with real temporal structure, now documented from days to three years: daily assertiveness (W7214632122), monthly authentic expression (W7220736490), coordination-demand diaries (W7240082158, 2026-11), satisfaction↔personality continuous-time meta-analysis (W7161175191, 2026-12).
-- Evidence-quality caution persists: single-country self-report panels (China, Turkey, Poland, Germany), vignette and scenario experiments, small team-level Ns, and newly built unvalidated scales.
+- Leader behavior rebounds on the leader, through internal conflicts and external moderators alike: vigilance (W7213501285, 2026-09), pride vs. guilt (W7220455658, 2026-10), unreciprocated self-sacrifice → withdrawal (W7238874146, 2026-11), narcissism via team identification (W7161517109, 2026-11), prosocial motivation blocked by reputation concerns (W7249678953, 2026-12).
+- Basic psychological needs remain the dominant engagement mechanism, with competence and autonomy outperforming relatedness: W7223944176 (2026-10), W7233565259 (2026-11), AI competence frustration → quiet quitting (W7251680932, 2026-12).
+- Individual psychological resources buffer bad conditions selectively and never repair them: grit/growth mindset (W7223396210), calling (W7234835173), challenge appraisal raising performance but not satisfaction (W7165911143, 2026-11).
+- Engagement is a within-person state with real temporal structure, now documented days to years: diaries (W7240082158, W7251571109, W7165862203, W7165911143), satisfaction↔personality continuous-time meta-analysis (W7161175191).
+- Evidence-quality caution persists: single-country self-report panels, scenario experiments, small Ns, abstracts omitting sample/country, same-source predictor and performance measures.
 
 ## Emerging threads
-- Unwritten rules as the operative evaluation criteria, now with a validated measure: promotion hidden rules → procedural injustice → turnover (W7240212379, 2026-11); earlier AI-policy silence (W7214926983), display rules (W7220736490), informal embeddedness (W7224327719).
-- Money and macroeconomics re-enter motivation research: pay-range transparency's two-sided demotivation (W7236295183, 2026-11), hyperinflation and shared vs. private hardship (W7240038559, 2026-11), macro stressors → financial worry → exhaustion with faster-than-expected adaptation (W7166576707, 2026-11), equifinal incentive bundles (W7234890103, 2026-11).
-- Self-directed careers and job crafting cut both ways — building fit and earnings (W7225452387, W7225660763, 2026-11) or serving as concealment under double stigma (W7234186538, 2026-11).
-- Retention of non-standard/non-traditional workers as a bargain whose terms shifted: freelancer evaluation (W7213352600), scale-up equity vs. fit and ties (W7240255710, 2026-11).
-- Home-to-work crossover as a motivation input: partner leisure crafting → cognitive flexibility → creativity (W7240930485, 2026-11).
-- Mental health as impaired presence rather than absence (W7203605351, 2026-11); the earlier physiology/wearables thread (W7220837475, W7202070440) had no new entry — drop if absent again.
-- Generative AI absent this run after entering last run (W7214926983) — watch whether it returns.
+- The perceptual fix as substitute for job redesign, now with randomized evidence: cognitive crafting RCT in subway drivers (W7140107133, 2026-11), action- vs. state-oriented rumination (W7251571109), approach-crafting meta-analysis (W7225452387).
+- Agency is unequally distributed: ableism forecloses meaningful work and the capacity to negotiate (W7234619269, 2026-11); crafting as concealment under double stigma (W7234186538); contrast with self-direction paying off (W7225660763).
+- Generative AI returned after a run's absence, now as a measured mechanism — attributional ambiguity over credit for AI-assisted output (W7251680932); earlier AI-policy silence (W7214926983).
+- Unwritten rules as the operative evaluation criteria, with a validated measure (W7240212379); no new entry this run.
+- Money and macroeconomics entered strongly in 2026-11 (W7236295183, W7240038559, W7166576707, W7234890103, W7240255710) then vanished this run — watch whether it returns or was a one-window cluster.
+- Health behaviors and daily energy as motivation inputs (W7165862203) — behavioral successor to the dormant physiology/wearables thread.
+- Monitored "bad behavior" splitting into distinct behaviors: cyberloafing as learning vs. coasting via authentic vs. hubristic pride (W7242211070, 2026-12).
 
 ## Feature ideas already pitched
-- 2026-10-03: "The collapse of workplace measurement" — hiring tests and performance ratings measure something other than performance (W7203815879, W7207756322, W7202110265, W7212286790); MIT SMR, The Atlantic, Business Insider, Wired.
-- 2026-11-02: "Workplaces run on unwritten rules" — ambiguity defaults judgment to trust and social standing (W7214926983, W7224327719, W7213352600, W7220736490); HBR, Fast Company, The Atlantic, Business Insider.
-- 2026-12-02: "Money is back at the center of motivation" — pay transparency ceilings, shared vs. private hardship, equifinal incentive bundles, selective golden handcuffs (W7236295183, W7240038559, W7166576707, W7234890103, W7240255710); WSJ Work & Careers, MIT SMR, Fortune, Refinery29.
+- 2026-10-03: "The collapse of workplace measurement" (W7203815879, W7207756322, W7202110265, W7212286790); MIT SMR, The Atlantic, Business Insider, Wired.
+- 2026-11-02: "Workplaces run on unwritten rules" (W7214926983, W7224327719, W7213352600, W7220736490); HBR, Fast Company, The Atlantic, Business Insider.
+- 2026-12-02: "Money is back at the center of motivation" (W7236295183, W7240038559, W7166576707, W7234890103, W7240255710); WSJ Work & Careers, MIT SMR, Fortune, Refinery29.
+- 2026-12-17: "The perceptual fix — mindset as a substitute for job design, and who it leaves out" (W7140107133, W7251571109, W7165911143, W7251680932, W7234619269); The Atlantic, HBR, Fast Company, Stylist.
